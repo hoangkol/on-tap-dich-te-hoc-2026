@@ -1,12 +1,12 @@
-const CACHE_NAME = 'dth-2026-cache-v20261126d';
+const CACHE_NAME = 'dth-2026-cache-v20261126e';
 
 const PRECACHE_ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './css/style.css?v=20261126d',
-  './js/app.js?v=20261126d',
-  './js/calculator.js?v=20261126d',
+  './css/style.css?v=20261126e',
+  './js/app.js?v=20261126e',
+  './js/calculator.js?v=20261126e',
   './js/lessons.js',
   './js/questions-part1.js',
   './js/questions-part2.js',

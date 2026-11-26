@@ -11,7 +11,7 @@ import {
 } from './lessons.js';
 import { QUESTIONS_PART_1 } from './questions-part1.js';
 import { QUESTIONS_PART_2 } from './questions-part2.js';
-import { renderCalculator } from './calculator.js?v=20261126d';
+import { renderCalculator } from './calculator.js?v=20261126e';
 
 const ALL_QUESTIONS = [...QUESTIONS_PART_1, ...QUESTIONS_PART_2];
 const QUESTION_MAP = new Map(ALL_QUESTIONS.map((q) => [q.id, q]));

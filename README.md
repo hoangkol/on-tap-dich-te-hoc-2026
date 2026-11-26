@@ -3,7 +3,7 @@
 Trang web ôn tập trắc nghiệm tương tác môn **Dịch tễ học**, biên soạn bám sát *Bài giảng Dịch tễ học (2026)* của **Thầy Thái Quang Hùng – Bộ môn Dịch tễ học**.
 
 ## Tính năng chính
-- **Ôn theo bài (8 chuyên đề · 240 câu trắc nghiệm):**
+- **Ôn theo bài (8 chuyên đề · 400 câu trắc nghiệm):**
   - Đầy đủ 5 dạng câu hỏi: *Tình huống bài giảng*, *Chọn phương pháp*, *Công thức*, *Bài tập tính toán* và *Lý thuyết*.
   - Tích hợp toàn bộ bài tập tình huống & số liệu từ slide bài giảng và câu hỏi mở rộng bám sát mục tiêu học tập.
   - Hỗ trợ chế độ làm **Từng câu** (kèm phím tắt `1–4`, `N`, `P`, `S`) và chế độ **Danh sách** (hiện sẵn đáp án để đọc ôn nhanh).

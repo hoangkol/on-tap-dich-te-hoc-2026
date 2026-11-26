@@ -7,9 +7,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Theo tháp mức độ bằng chứng khoa học trong bài giảng (Trang 69), thứ tự tăng dần giá trị bằng chứng của các thiết kế nghiên cứu nào sau đây là ĐÚNG?",
     "options": [
       "Cắt ngang → Bệnh chứng → Thuần tập → Thử nghiệm lâm sàng ngẫu nhiên (RCT) → Tổng quan hệ thống / Phân tích gộp",
+      "Thử nghiệm trên súc vật → Bệnh chứng → Cắt ngang → Thuần tập → RCT",
       "Bệnh chứng → Cắt ngang → Thử nghiệm lâm sàng → Thuần tập → Báo cáo ca bệnh",
-      "Báo cáo loạt ca → Thuần tập → Cắt ngang → Bệnh chứng → RCT",
-      "Thử nghiệm trên súc vật → Bệnh chứng → Cắt ngang → Thuần tập → RCT"
+      "Báo cáo loạt ca → Thuần tập → Cắt ngang → Bệnh chứng → RCT"
     ],
     "answer": 0,
     "explanation": "Tháp bằng chứng (Trang 69): In vitro → Động vật → Ý kiến chuyên gia → Báo cáo ca → Loạt ca → Cắt ngang → Bệnh chứng → Thuần tập → RCT → Tổng quan hệ thống / Meta-analysis."
@@ -36,10 +36,10 @@ export const QUESTIONS_PART_2 = [
     "type": "method",
     "question": "Phân biệt ba loại nghiên cứu thuần tập theo chiều thời gian (Tiến cứu, Hồi cứu, Hai chiều – Trang 71–72): Đặc trưng của Nghiên cứu thuần tập hồi cứu là gì?",
     "options": [
-      "Đo lường bệnh và phơi nhiễm đồng thời tại một thời điểm duy nhất",
       "Xuất phát từ nhóm bệnh nhân hiện có và hỏi ngược tiền sử phơi nhiễm",
+      "Bắt đầu từ hôm nay và chờ 20 năm sau mới có ca bệnh",
       "Tại thời điểm bắt đầu nghiên cứu (t₁), cả phơi nhiễm (E) trong quá khứ lẫn kết cục bệnh (D) đều đã xảy ra; nhà nghiên cứu xếp nhóm dựa trên hồ sơ phơi nhiễm quá khứ (t₀) và truy tìm bệnh đến hiện tại",
-      "Bắt đầu từ hôm nay và chờ 20 năm sau mới có ca bệnh"
+      "Đo lường bệnh và phơi nhiễm đồng thời tại một thời điểm duy nhất"
     ],
     "answer": 2,
     "explanation": "Khác với bệnh chứng (xuất phát từ bệnh D), thuần tập hồi cứu vẫn xuất phát từ PHƠI NHIỄM trong quá khứ (E+/E− qua hồ sơ cũ tại t₀) rồi truy tìm kết cục bệnh xảy ra đến thời điểm bắt đầu nghiên cứu."
@@ -51,9 +51,9 @@ export const QUESTIONS_PART_2 = [
     "type": "method",
     "question": "Khi yếu tố phơi nhiễm cần nghiên cứu là HIẾM trong cộng đồng (ví dụ tiếp xúc hóa chất độc hại trong nhà máy hoặc phóng xạ nghề nghiệp), ta nên chọn nhóm phơi nhiễm ở đâu?",
     "options": [
+      "Không thể thực hiện nghiên cứu thuần tập đối với phơi nhiễm hiếm",
       "Lấy mẫu ngẫu nhiên trong dân số chung",
       "Chỉ chọn bệnh nhân nằm tại khoa hồi sức tích cực",
-      "Không thể thực hiện nghiên cứu thuần tập đối với phơi nhiễm hiếm",
       "Chọn nhóm đặc biệt có tỷ lệ phơi nhiễm cao (ví dụ công nhân nhà máy, quân nhân từng tiếp xúc)"
     ],
     "answer": 3,
@@ -81,10 +81,10 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Khi sử dụng \"Nhóm so sánh bên ngoài\" là dân số chung để đối chiếu với một nhóm công nhân phơi nhiễm nghề nghiệp, hiện tượng sai lệch đặc trưng nào thường làm giảm tỷ suất chết quan sát ở nhóm công nhân so với dân số chung?",
     "options": [
-      "Ngụy biện sinh thái",
-      "Hiệu ứng công nhân khỏe mạnh (Healthy worker effect)",
       "Hiệu ứng Hawthorne",
-      "Sai lệch hồi tưởng"
+      "Hiệu ứng công nhân khỏe mạnh (Healthy worker effect)",
+      "Sai lệch hồi tưởng",
+      "Ngụy biện sinh thái"
     ],
     "answer": 1,
     "explanation": "Trang 74: Khi dùng dân số chung làm nhóm so sánh bên ngoài cho một đoàn hệ lao động, dễ gặp \"hiệu ứng công nhân khỏe mạnh\" (người đi làm khỏe mạnh hơn mặt bằng dân số chung gồm cả người ốm đau), dẫn đến ước lượng non nguy cơ."
@@ -125,10 +125,10 @@ export const QUESTIONS_PART_2 = [
       ]
     },
     "options": [
+      "RR = 2,10",
       "RR = 1,41",
-      "RR = 0,72",
       "RR = 1,38",
-      "RR = 2,10"
+      "RR = 0,72"
     ],
     "answer": 2,
     "explanation": "r₁ = 27/482 = 0,0560; r₀ = 77/1.908 = 0,0404. RR = r₁/r₀ = 0,0560 / 0,0404 = 1,388 ≈ 1,38."
@@ -156,9 +156,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Trong nghiên cứu thuần tập tiến cứu, tỷ lệ mất dấu theo dõi (loss to follow-up) vượt quá ngưỡng nào được nêu trong bài giảng (Trang 78) sẽ ảnh hưởng đáng kể đến tính giá trị của kết quả?",
     "options": [
       "> 10%",
-      "> 50%",
       "> 1%",
-      "> 5%"
+      "> 5%",
+      "> 50%"
     ],
     "answer": 0,
     "explanation": "Trang 78 (Điểm yếu của nghiên cứu thuần tập): \"Dễ bị mất dấu theo dõi (nếu > 10% sẽ ảnh hưởng)\"."
@@ -170,10 +170,10 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Ưu điểm vượt trội nào sau đây KHÔNG thuộc về nghiên cứu thuần tập?",
     "options": [
-      "Trình tự thời gian của mối quan hệ nhân–quả rõ ràng (E có trước D)",
+      "Thay thế cho nghiên cứu can thiệp khi yếu tố phơi nhiễm mang tính độc hại (phi đạo đức)",
       "Rất hiệu quả, nhanh chóng và ít tốn kém khi nghiên cứu các BỆNH HIẾM có thời gian tiềm ẩn dài",
-      "Đo lường trực tiếp nguy cơ mắc bệnh (CI) và tỷ suất mới mắc (ID)",
-      "Thay thế cho nghiên cứu can thiệp khi yếu tố phơi nhiễm mang tính độc hại (phi đạo đức)"
+      "Trình tự thời gian của mối quan hệ nhân–quả rõ ràng (E có trước D)",
+      "Đo lường trực tiếp nguy cơ mắc bệnh (CI) và tỷ suất mới mắc (ID)"
     ],
     "answer": 1,
     "explanation": "Nghiên cứu thuần tập KHÔNG phù hợp cho bệnh hiếm (vì phải theo dõi cỡ mẫu khổng lồ rất lâu để chờ đủ ca bệnh); ngược lại, thuần tập rất hợp cho PHƠI NHIỄM HIẾM và có thể khảo sát nhiều hậu quả cùng lúc."
@@ -223,9 +223,9 @@ export const QUESTIONS_PART_2 = [
       ]
     },
     "options": [
-      "Thử nghiệm lâm sàng ngẫu nhiên; Phơi nhiễm: Xe A; Kết cuộc: Tuổi < 25",
       "Nghiên cứu bệnh chứng; Phơi nhiễm: Tai nạn; Kết cuộc: Loại xe",
       "Nghiên cứu cắt ngang; Phơi nhiễm: Tuổi lái xe; Kết cuộc: Doanh số bán xe",
+      "Thử nghiệm lâm sàng ngẫu nhiên; Phơi nhiễm: Xe A; Kết cuộc: Tuổi < 25",
       "Nghiên cứu thuần tập tiến cứu; Phơi nhiễm: Loại xe sử dụng (xe B vs xe A); Kết cuộc: Tai nạn giao thông sau 1 năm"
     ],
     "answer": 3,
@@ -239,9 +239,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Từ số liệu bài toán Xe B vs Xe A ở trên: RR thô (cRR) của xe B so với xe A là 2,10. Khi phân tầng theo tuổi, RR tầng < 25 tuổi là 1,02; RR tầng 25+ tuổi là 1,36 và RR hiệu chỉnh Mantel–Haenszel (RR_MH) = 1,13. Nên báo cáo giá trị RR nào và vì sao?",
     "options": [
       "Báo cáo RR hiệu chỉnh (RR_MH = 1,13) vì |cRR − adRR| / adRR = |2,10 − 1,13| / 1,13 = 85,8% > 10%, chứng tỏ Tuổi là yếu tố gây nhiễu mạnh",
+      "Không báo cáo số nào vì hai tầng có RR bằng 1",
       "Báo cáo RR thô = 2,10 vì cỡ mẫu toàn phần lớn hơn từng tầng",
-      "Báo cáo RR_MH = 1,02 vì đây là tầng có nhiều tai nạn hơn",
-      "Không báo cáo số nào vì hai tầng có RR bằng 1"
+      "Báo cáo RR_MH = 1,02 vì đây là tầng có nhiều tai nạn hơn"
     ],
     "answer": 0,
     "explanation": "Trang 81–82: Xe B có nhiều người trẻ < 25 tuổi (400/800) hơn xe A (120/800), mà tuổi trẻ lại hay bị tai nạn hơn → Tuổi gây nhiễu thổi phồng RR thô lên 2,10. Độ lệch tương đối = 85,8% > 10% → Phải báo cáo RR_MH = 1,13!"
@@ -268,10 +268,10 @@ export const QUESTIONS_PART_2 = [
     "type": "formula",
     "question": "Trong quy trình kiểm soát nhiễu bằng phân tầng (Trang 81–82), điều kiện nhận diện biến C là yếu tố gây nhiễu dựa trên độ thay đổi tương đối (%Δ) giữa số đo thô và số đo hiệu chỉnh là:",
     "options": [
-      "Measure_crude − Measure_adj = 0",
       "%Δ = |Measure_crude − Measure_adj| < 1%",
+      "Measure_crude × Measure_adj > 10",
       "%Δ = |Measure_crude − Measure_adj| / Measure_adj ≥ 10%",
-      "Measure_crude × Measure_adj > 10"
+      "Measure_crude − Measure_adj = 0"
     ],
     "answer": 2,
     "explanation": "Trang 82: %Δ = |Measure_crude − Measure_adj| / Measure_adj. Quy ước: nếu %Δ < 10% → không phải confounder; nếu %Δ ≥ 10% → được coi là confounder."
@@ -283,9 +283,9 @@ export const QUESTIONS_PART_2 = [
     "type": "calc",
     "question": "Ví dụ bài giảng (Trang 83 - Cỡ mẫu NC thuần tập): Nghiên cứu mối liên quan giữa mẹ mang thai hít khói thuốc và sinh con nhẹ cân (< 2.500 g). Tỷ lệ sinh nhẹ cân ở nhóm không phơi nhiễm p₂ = 5%, nhóm phơi nhiễm nguy cơ gấp 3 lần (p₁ = 15%), α = 0,05 (Z = 1,96), sai lầm loại II β = 0,10 (Power = 90%, Z = 1,282). Cỡ mẫu tối thiểu cho MỖI NHÓM là:",
     "options": [
+      "n = 374 người mỗi nhóm",
       "n = 94 người mỗi nhóm",
       "n = 263 người mỗi nhóm",
-      "n = 374 người mỗi nhóm",
       "n = 187 người mỗi nhóm"
     ],
     "answer": 3,
@@ -313,10 +313,10 @@ export const QUESTIONS_PART_2 = [
     "type": "formula",
     "question": "Trong công thức cỡ mẫu nghiên cứu thuần tập (Trang 82), các giá trị Z_(1−β) tương ứng với độ mạnh (Power = 1 − β) lần lượt là 0,80 ; 0,85 ; 0,90 ; 0,95 là:",
     "options": [
-      "7,9 ; 10,5 ; 13,0 ; 17,8",
-      "0,842 ; 1,036 ; 1,282 ; 1,645",
       "1,645 ; 1,960 ; 2,326 ; 2,576",
-      "0,500 ; 0,842 ; 1,036 ; 1,282"
+      "0,842 ; 1,036 ; 1,282 ; 1,645",
+      "0,500 ; 0,842 ; 1,036 ; 1,282",
+      "7,9 ; 10,5 ; 13,0 ; 17,8"
     ],
     "answer": 1,
     "explanation": "Bảng trang 82: Power 0,80 → 0,842; 0,85 → 1,036; 0,90 → 1,282; 0,95 → 1,645 (vì đây là Z một phía cho β)."
@@ -328,10 +328,10 @@ export const QUESTIONS_PART_2 = [
     "type": "method",
     "question": "Nếu một nhà nghiên cứu muốn khảo sát đồng thời TẤT CẢ các hậu quả sức khỏe lâu dài (nhồi máu cơ tim, đột quỵ, đái tháo đường, ung thư phổi) của thói quen hút thuốc lá điện tử trong 10 năm tới, thiết kế nào thích hợp nhất?",
     "options": [
+      "Báo cáo 1 ca bệnh",
       "Nghiên cứu bệnh chứng",
-      "Nghiên cứu tương quan",
       "Nghiên cứu thuần tập tiến cứu",
-      "Báo cáo 1 ca bệnh"
+      "Nghiên cứu tương quan"
     ],
     "answer": 2,
     "explanation": "Thuần tập cho phép xuất phát từ một yếu tố phơi nhiễm (hút thuốc lá điện tử) và theo dõi phát hiện ĐỒNG THỜI NHIỀU HẬU QUẢ (bệnh) khác nhau theo thời gian (ngược lại, bệnh chứng xuất phát từ 1 bệnh và khảo sát nhiều phơi nhiễm)."
@@ -359,9 +359,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Khi thu thập số liệu trong nghiên cứu thuần tập, hai nhóm (phơi nhiễm và không phơi nhiễm) cần được áp dụng phương pháp theo dõi và chẩn đoán kết cục như thế nào để tránh sai lệch thông tin?",
     "options": [
       "Áp dụng quy trình và công cụ thu thập số liệu giống hệt nhau cho cả hai nhóm PN và không PN",
-      "Dùng nguồn số liệu sơ cấp cho nhóm PN và nguồn thứ cấp cho nhóm chứng",
       "Nhóm phơi nhiễm cần được xét nghiệm kỹ và thường xuyên hơn nhóm không phơi nhiễm",
-      "Chỉ phỏng vấn nhóm có biểu hiện bệnh"
+      "Chỉ phỏng vấn nhóm có biểu hiện bệnh",
+      "Dùng nguồn số liệu sơ cấp cho nhóm PN và nguồn thứ cấp cho nhóm chứng"
     ],
     "answer": 0,
     "explanation": "Trang 75: \"Áp dụng giống nhau cho cả hai nhóm: PN và không PN\". Nếu theo dõi nhóm PN kỹ hơn sẽ làm phát hiện nhiều ca bệnh giả tạo hơn → sai lệch quan sát/chẩn đoán."
@@ -373,10 +373,10 @@ export const QUESTIONS_PART_2 = [
     "type": "calc",
     "question": "Một nghiên cứu thuần tập theo dõi 5 năm trên 1.000 người chưa mắc tăng huyết áp (400 người ăn mặn và 600 người không ăn mặn). Kết quả có 60 ca mới mắc tăng huyết áp ở nhóm ăn mặn và 30 ca ở nhóm không ăn mặn. Tính RR và AR (trong 5 năm):",
     "options": [
-      "RR = 2,0 ; AR = 5% (50/1.000)",
+      "RR = 1,5 ; AR = 10% (100/1.000)",
       "RR = 3,0 ; AR = 10% (100/1.000)",
-      "RR = 3,0 ; AR = 15% (150/1.000)",
-      "RR = 1,5 ; AR = 10% (100/1.000)"
+      "RR = 2,0 ; AR = 5% (50/1.000)",
+      "RR = 3,0 ; AR = 15% (150/1.000)"
     ],
     "answer": 1,
     "explanation": "r₁ = 60/400 = 0,15 (15%); r₀ = 30/600 = 0,05 (5%). RR = 0,15/0,05 = 3,0. AR = 0,15 − 0,05 = 0,10 (10% hay 100/1.000 trong 5 năm)."
@@ -403,9 +403,9 @@ export const QUESTIONS_PART_2 = [
     "type": "case",
     "question": "Một bệnh viện muốn tận dụng hồ sơ quản lý thai sản lưu trữ đầy đủ từ 2015–2020 để phân nhóm các thai phụ đã từng được chẩn đoán tiền sản giật (E+) và không tiền sản giật (E−) năm 2015, rồi đối chiếu hồ sơ bệnh án tim mạch từ 2015–2025 để xem tỷ suất tăng huyết áp mạn tính sau sinh. Đây là thiết kế nào?",
     "options": [
-      "Thử nghiệm lâm sàng có nhóm chứng",
       "Nghiên cứu bệnh chứng",
       "Nghiên cứu cắt ngang lặp lại",
+      "Thử nghiệm lâm sàng có nhóm chứng",
       "Thuần tập hồi cứu"
     ],
     "answer": 3,
@@ -419,9 +419,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Hạn chế đặc trưng khi thực hiện nghiên cứu thuần tập HỒI CỨU sử dụng số liệu thứ cấp (như bệnh án cũ, sổ chấm công) là gì? (Trang 75 & 78)",
     "options": [
       "Phụ thuộc vào tính sẵn có và độ đầy đủ của số liệu cũ; dễ xếp lộn nhóm và thiếu thông tin về các biến nhiễu",
+      "Không xác định được phơi nhiễm có trước bệnh",
       "Tốn thời gian chờ đợi hàng chục năm để bệnh xuất hiện",
-      "Không tính được tỷ suất mới mắc",
-      "Không xác định được phơi nhiễm có trước bệnh"
+      "Không tính được tỷ suất mới mắc"
     ],
     "answer": 0,
     "explanation": "Trang 75 & 78: Số liệu thứ cấp trong thuần tập hồi cứu có thể không sẵn có, dễ xếp lộn nhóm phơi nhiễm và khó thu thập đủ biến số gây nhiễu."
@@ -448,10 +448,10 @@ export const QUESTIONS_PART_2 = [
     "type": "case",
     "question": "Trong Nghiên cứu thuần tập 2 chiều (Ambidirectional cohort study – Trang 72), nhà nghiên cứu kết hợp theo dõi như thế nào?",
     "options": [
-      "Vừa can thiệp thuốc vừa không dùng nhóm chứng",
       "Lấy nửa mẫu làm bệnh chứng, nửa mẫu làm cắt ngang",
+      "Đo bệnh trước rồi mới đo phơi nhiễm sau",
       "Đánh giá phơi nhiễm trong quá khứ để tìm bệnh đến hiện tại (hồi cứu), đồng thời tiếp tục theo dõi đoàn hệ đó vào tương lai (tiến cứu)",
-      "Đo bệnh trước rồi mới đo phơi nhiễm sau"
+      "Vừa can thiệp thuốc vừa không dùng nhóm chứng"
     ],
     "answer": 2,
     "explanation": "Sơ đồ trang 72: Ambidirectional cohort vừa truy hồi dữ liệu phơi nhiễm và bệnh từ quá khứ đến thời điểm bắt đầu, vừa tiếp tục theo dõi xuôi chiều về tương lai."
@@ -463,9 +463,9 @@ export const QUESTIONS_PART_2 = [
     "type": "calc",
     "question": "Trong ví dụ bài giảng về cỡ mẫu thuần tập (Trang 83: p₂ = 0,05, p₁ = 0,15), nếu người nghiên cứu giữ nguyên p₁, p₂ và α = 0,05, nhưng giảm độ mạnh của nghiên cứu (Power) từ 90% xuống còn 80% (Z_(1−β) giảm từ 1,282 xuống 0,842), thì cỡ mẫu cần thiết sẽ thay đổi ra sao?",
     "options": [
+      "Giảm một nửa còn đúng 93 mỗi nhóm",
       "Tăng lên lớn hơn 187 mỗi nhóm",
       "Giữ nguyên bằng 187 mỗi nhóm",
-      "Giảm một nửa còn đúng 93 mỗi nhóm",
       "Giảm xuống nhỏ hơn 187 mỗi nhóm (còn khoảng 141 mỗi nhóm)"
     ],
     "answer": 3,
@@ -493,13 +493,313 @@ export const QUESTIONS_PART_2 = [
     "type": "case",
     "question": "Một nghiên cứu thuần tập thu được RR_thô = 1,80. Sau khi phân tầng theo độ tuổi, tính được RR_MH = 1,72. Kết luận đúng theo quy tắc %Δ là:",
     "options": [
-      "Nghiên cứu mắc sai lệch chọn lựa nặng",
-      "%Δ = |1,80 − 1,72| / 1,72 = 4,65% < 10%, nên tuổi KHÔNG phải là yếu tố gây nhiễu đáng kể trong nghiên cứu này",
       "Tuổi chắc chắn là yếu tố gây nhiễu mạnh, phải loại bỏ kết quả nghiên cứu",
-      "Phải nhân 1,80 với 1,72 để ra RR cuối cùng"
+      "%Δ = |1,80 − 1,72| / 1,72 = 4,65% < 10%, nên tuổi KHÔNG phải là yếu tố gây nhiễu đáng kể trong nghiên cứu này",
+      "Phải nhân 1,80 với 1,72 để ra RR cuối cùng",
+      "Nghiên cứu mắc sai lệch chọn lựa nặng"
     ],
     "answer": 1,
     "explanation": "%Δ = |1,80 − 1,72| / 1,72 = 0,08 / 1,72 = 4,65% < 10%. Theo quy ước trang 82: Nếu %Δ < 10% → không phải confounder."
+  },
+  {
+    "id": "b5-31",
+    "lesson": 5,
+    "source": "slide",
+    "type": "recall",
+    "question": "Nghiên cứu tim mạch Framingham (Trang 74) bắt đầu năm 1948 trên 5.209 người trưởng thành đã phát hiện những yếu tố nguy cơ/bảo vệ kinh điển nào qua các thập niên?",
+    "options": [
+      "Khẳng định HDL-cholesterol cao làm tăng đột quỵ",
+      "Chỉ duy nhất nhóm máu ABO liên quan nhồi máu cơ tim",
+      "Thập niên 1960: Hút thuốc, tăng Cholesterol, tăng huyết áp, béo phì tăng nguy cơ & vận động thể lực giảm nguy cơ; 1970: THA tăng đột quỵ, hậu mãn kinh tăng nguy cơ; 1980: HDL cao giảm nguy cơ tim mạch",
+      "Khẳng định phụ nữ tiền mãn kinh có nguy cơ tim mạch cao hơn nam giới"
+    ],
+    "answer": 2,
+    "explanation": "Trang 74 tóm tắt các phát hiện lịch sử của Framingham thập niên 1960, 1970, 1980 và đến nay đã theo dõi tới thế hệ thứ 3."
+  },
+  {
+    "id": "b5-32",
+    "lesson": 5,
+    "source": "slide",
+    "type": "calc",
+    "question": "Bài tập bài giảng (Trang 79 - Tình huống 1): Theo dõi 300 phụ nữ mang thai CÓ hút thuốc lá thấy tỷ lệ sinh trẻ nhẹ cân là 10%; theo dõi 300 phụ nữ mang thai KHÔNG hút thuốc lá thấy tỷ lệ sinh trẻ nhẹ cân là 5%. Tính RR, AR và nêu khuyến cáo phù hợp:",
+    "options": [
+      "RR = 0,5 ; AR = −5% → Hút thuốc là yếu tố bảo vệ",
+      "RR = 5,0 ; AR = 10% → Chỉ tính được OR",
+      "RR = 1,5 ; AR = 2% → Không liên quan",
+      "RR = 2,0 ; AR = 5% (50/1.000 ca) → Khuyến cáo phụ nữ mang thai không hút thuốc lá để giảm một nửa nguy cơ sinh con nhẹ cân"
+    ],
+    "answer": 3,
+    "explanation": "r₁ = 10% = 0,10; r₀ = 5% = 0,05. RR = 0,10/0,05 = 2,0; AR = 0,10 − 0,05 = 0,05 (5%); AR% = 50%."
+  },
+  {
+    "id": "b5-33",
+    "lesson": 5,
+    "source": "slide",
+    "type": "calc",
+    "question": "Trong bài tập Xe B vs Xe A phân tầng theo tuổi (Trang 81), tính tỷ lệ tai nạn ở Xe B và Xe A trong từng tầng Tuổi < 25 (Xe B: 170/400; Xe A: 50/120) và Tuổi 25+ (Xe B: 40/400; Xe A: 50/680) để kiểm chứng RR từng tầng:",
+    "options": [
+      "Tầng < 25: 42,5% vs 41,7% (RR₁ = 1,02) ; Tầng 25+: 10,0% vs 7,35% (RR₂ = 1,36)",
+      "Tầng < 25: 42,5% vs 7,35% (RR₁ = 5,78) ; Tầng 25+: 10,0% vs 41,7% (RR₂ = 0,24)",
+      "Cả hai tầng đều có RR = 2,10",
+      "Tầng < 25: 26,3% vs 12,5% (RR₁ = 2,10) ; Tầng 25+: 42,5% vs 10,0% (RR₂ = 4,25)"
+    ],
+    "answer": 0,
+    "explanation": "Trang 81: Tuổi < 25: r₁ = 170/400 = 0,425, r₀ = 50/120 = 0,4167 → RR₁ = 1,02. Tuổi 25+: r₁ = 40/400 = 0,10, r₀ = 50/680 = 0,0735 → RR₂ = 1,36."
+  },
+  {
+    "id": "b5-34",
+    "lesson": 5,
+    "source": "slide",
+    "type": "recall",
+    "question": "Trong quy trình kiểm soát nhiễu bằng phân tầng (Trang 81 – Chuẩn bị & nhận diện), ba bước thứ tự thực hiện tại phần B (\"Phương pháp cơ bản: PHÂN TẦNG\") là:",
+    "options": [
+      "(1) Chuyển sang nghiên cứu bệnh chứng; (2) Tính OR ghép cặp b/c",
+      "(1) Tính measure theo từng tầng RRᵢ hoặc ORᵢ; (2) Tính measure chung điều chỉnh bằng Mantel–Haenszel (RR_MH hoặc OR_MH); (3) So sánh giá trị thô (crude) với giá trị điều chỉnh (MH) qua %Δ",
+      "(1) Chia đôi mẫu ngẫu nhiên; (2) Tính Z; (3) Kết luận p < 0,05",
+      "(1) Bỏ bớt 1 tầng có cỡ mẫu lớn; (2) Lấy trung bình cộng đơn giản; (3) Tính CFR"
+    ],
+    "answer": 1,
+    "explanation": "Trang 81 mục B: (1) Tính measure từng tầng, (2) Tính RR_MH hoặc OR_MH, (3) So sánh crude vs MH bằng %Δ."
+  },
+  {
+    "id": "b5-35",
+    "lesson": 5,
+    "source": "slide",
+    "type": "recall",
+    "question": "Khi sử dụng Nhóm so sánh bên ngoài là Dân số chung (Trang 74), những hạn chế nào cần phải lường trước?",
+    "options": [
+      "Không có bất kỳ số liệu tử vong nào trong dân số chung",
+      "Bắt buộc phải đo trực tiếp huyết áp cho cả toàn quốc",
+      "Khả năng ước lượng non nguy cơ, hiệu ứng công nhân khỏe mạnh, và khó thu thập thông tin về các biến số gây nhiễu (dù dữ kiện chết/ung thư sẵn có)",
+      "Luôn thổi phồng tỷ suất tử vong của công nhân cao hơn thật"
+    ],
+    "answer": 2,
+    "explanation": "Trang 74 liệt kê 4 ý cho Nhóm so sánh bên ngoài (Dân số chung): Dữ kiện sẵn có (chết, ung thư); Khả năng ước lượng non; Hiệu ứng công nhân khỏe mạnh; Biến số gây nhiễu khó thu thập."
+  },
+  {
+    "id": "b5-36",
+    "lesson": 5,
+    "source": "slide",
+    "type": "recall",
+    "question": "Trong bảng tổng kết lý giải kết quả nghiên cứu thuần tập (Trang 78), ba yếu tố phải xem xét lần lượt và công cụ tương ứng để kiểm soát/đánh giá là:",
+    "options": [
+      "Tỉ số, tỉ lệ và tỉ suất",
+      "Mù đơn, mù đôi và mù ba",
+      "Chỉ có duy nhất sai lệch hồi tưởng",
+      "Cơ hội/Chance (Kiểm định thống kê); Yếu tố gây nhiễu/Confounder (Phân tầng); Sai lệch/Bias (Xếp lộn nhóm PN, mất dấu)"
+    ],
+    "answer": 3,
+    "explanation": "Trang 78: Cơ hội (Kiểm định thống kê), Yếu tố gây nhiễu (Phân tầng), Sai lệch (xếp lộn nhóm PN, mất dấu)."
+  },
+  {
+    "id": "b5-37",
+    "lesson": 5,
+    "source": "exam",
+    "type": "calc",
+    "question": "Tính cỡ mẫu nghiên cứu thuần tập (Trang 82): So sánh tỷ lệ mắc bệnh giữa nhóm phơi nhiễm dự kiến p₁ = 0,20 và nhóm không phơi nhiễm p₂ = 0,10, với α = 0,05 (Z = 1,96) và độ mạnh Power = 80% (Z_(1−β) = 0,842). Cỡ mẫu tối thiểu cho MỖI NHÓM là:",
+    "options": [
+      "n = 200 mỗi nhóm",
+      "n = 120 mỗi nhóm",
+      "n = 329 mỗi nhóm",
+      "n = 187 mỗi nhóm"
+    ],
+    "answer": 0,
+    "explanation": "P̄ = (0,20+0,10)/2 = 0,15. n = [1,96√(2×0,15×0,85) + 0,842√(0,20×0,80 + 0,10×0,90)]² / (0,20 − 0,10)² = [0,9898 + 0,4210]² / 0,01 = 199,04 ≈ 200 mỗi nhóm."
+  },
+  {
+    "id": "b5-38",
+    "lesson": 5,
+    "source": "exam",
+    "type": "calc",
+    "question": "Với cùng bài toán thuần tập trên (p₁ = 0,20; p₂ = 0,10; α = 0,05), nếu nhà nghiên cứu muốn tăng độ mạnh Power lên 95% (Z_(1−β) = 1,645), cỡ mẫu tối thiểu cho mỗi nhóm tăng lên bao nhiêu?",
+    "options": [
+      "n = 200 mỗi nhóm",
+      "n = 329 mỗi nhóm",
+      "n = 263 mỗi nhóm",
+      "n = 450 mỗi nhóm"
+    ],
+    "answer": 1,
+    "explanation": "n = [1,96√(2×0,15×0,85) + 1,645√(0,16 + 0,09)]² / 0,01 = [0,9898 + 0,8225]² / 0,01 = 328,44 ≈ 329 người mỗi nhóm."
+  },
+  {
+    "id": "b5-39",
+    "lesson": 5,
+    "source": "exam",
+    "type": "method",
+    "question": "Một nhóm điều tra muốn biết liệu những người từng bị phơi nhiễm phóng xạ sau sự cố nhà máy điện (một phơi nhiễm rất hiếm gặp trong cộng đồng) có tăng tỷ suất ung thư tuyến giáp, ung thư máu và đục thủy tinh thể sau 15 năm không. Thiết kế tối ưu nhất là:",
+    "options": [
+      "Báo cáo 1 ca bệnh",
+      "Nghiên cứu tương quan theo tỉnh",
+      "Nghiên cứu thuần tập (xuất phát từ nhóm phơi nhiễm đặc biệt – công nhân/cư dân vùng sự cố và nhóm không phơi nhiễm tương đương)",
+      "Nghiên cứu cắt ngang một lần"
+    ],
+    "answer": 2,
+    "explanation": "Thuần tập là thiết kế ưu việt nhất khi PHƠI NHIỄM HIẾM và cần theo dõi ĐỒNG THỜI NHIỀU HẬU QUẢ sức khỏe."
+  },
+  {
+    "id": "b5-40",
+    "lesson": 5,
+    "source": "exam",
+    "type": "case",
+    "question": "Trong một nghiên cứu thuần tập theo dõi 1.000 người ban đầu (500 E+, 500 E−) trong 10 năm, kết quả chỉ còn theo dõi được 380 người ở nhóm E+ (mất dấu 24%) và 480 người ở nhóm E− (mất dấu 4%). Vấn đề phương pháp luận nghiêm trọng nhất ở đây là gì?",
+    "options": [
+      "Sai lệch do dùng mẫu số năm-người",
+      "Sai số cơ hội do cỡ mẫu ban đầu không tròn số",
+      "Không có vấn đề gì vì vẫn còn 860 người",
+      "Sai lệch chọn lựa do mất dấu theo dõi quá cao (> 10%) và chênh lệch giữa hai nhóm, đe dọa tính giá trị của RR"
+    ],
+    "answer": 3,
+    "explanation": "Tỷ lệ mất dấu > 10% (nhất là mất dấu khác biệt giữa nhóm E+ 24% và E− 4%) dễ gây sai lệch lựa chọn nghiêm trọng trong nghiên cứu thuần tập."
+  },
+  {
+    "id": "b5-41",
+    "lesson": 5,
+    "source": "exam",
+    "type": "case",
+    "question": "Trong nghiên cứu thuần tập tìm mối liên quan giữa Béo phì và Nhồi máu cơ tim, nếu có người đề xuất phân tầng theo \"Tăng huyết áp\" để kiểm soát nhiễu. Tuy nhiên Tăng huyết áp nằm trên con đường cơ chế bệnh sinh: Béo phì → Tăng huyết áp → Nhồi máu cơ tim. Vậy Tăng huyết áp là gì?",
+    "options": [
+      "Yếu tố trung gian (không phải yếu tố gây nhiễu; không nên hiệu chỉnh như nhiễu thông thường)",
+      "Yếu tố gây nhiễu điển hình cần ghép cặp",
+      "Sai lệch hồi tưởng",
+      "Sai số ngẫu nhiên do cỡ mẫu nhỏ"
+    ],
+    "answer": 0,
+    "explanation": "Theo tiêu chuẩn trang 81 & 125: Biến nhiễu KHÔNG được nằm trên đường nhân quả E → D. Nếu hiệu chỉnh biến trung gian sẽ làm mất/che lấp tác động thật của E lên D."
+  },
+  {
+    "id": "b5-42",
+    "lesson": 5,
+    "source": "exam",
+    "type": "calc",
+    "question": "Một nghiên cứu thuần tập ghi nhận RR_thô = 3,00. Khi phân tầng theo giới tính, thu được RR_MH = 2,10. Tính độ thay đổi tương đối %Δ và cho biết giới tính có phải là yếu tố gây nhiễu không:",
+    "options": [
+      "%Δ = |3,00 − 2,10| / 3,00 = 30% nhưng vẫn báo cáo RR_thô",
+      "%Δ = |3,00 − 2,10| / 2,10 = 42,9% ≥ 10% → Có yếu tố gây nhiễu, phải báo cáo RR_MH = 2,10",
+      "Không thể kết luận vì chưa tính OR",
+      "%Δ = 0,90% < 10% → Không phải nhiễu"
+    ],
+    "answer": 1,
+    "explanation": "Công thức trang 82: %Δ = |Measure_crude − Measure_adj| / Measure_adj = |3,00 − 2,10| / 2,10 = 0,90 / 2,10 = 42,86% ≥ 10% → Giới tính là yếu tố gây nhiễu."
+  },
+  {
+    "id": "b5-43",
+    "lesson": 5,
+    "source": "exam",
+    "type": "calc",
+    "question": "Nghiên cứu đoàn hệ về xơ gan ở người nhiễm viêm gan virus B: Nhóm nhiễm VGB (400 người) theo dõi 5 năm có 32 ca xơ gan; Nhóm không nhiễm VGB (800 người) theo dõi 5 năm có 8 ca xơ gan. Tính nguy cơ tích lũy 5 năm ở 2 nhóm và RR:",
+    "options": [
+      "r₁ = 3,2% ; r₀ = 0,8% ; RR = 4,0",
+      "r₁ = 4,0% ; r₀ = 1,0% ; RR = 4,0",
+      "r₁ = 8,0% ; r₀ = 1,0% ; RR = 8,0",
+      "r₁ = 8,0% ; r₀ = 2,0% ; RR = 4,0"
+    ],
+    "answer": 2,
+    "explanation": "r₁ = 32/400 = 0,08 (8%); r₀ = 8/800 = 0,01 (1%). RR = 0,08 / 0,01 = 8,0."
+  },
+  {
+    "id": "b5-44",
+    "lesson": 5,
+    "source": "exam",
+    "type": "recall",
+    "question": "So sánh về \"tính phù hợp giữa bệnh hiếm và phơi nhiễm hiếm\": Nghiên cứu thuần tập và Nghiên cứu bệnh chứng trái ngược nhau như thế nào?",
+    "options": [
+      "Thuần tập phù hợp bệnh hiếm; Bệnh chứng phù hợp phơi nhiễm hiếm",
+      "Cả hai đều phù hợp với bệnh cực hiếm như nhau",
+      "Cả hai đều không nghiên cứu được phơi nhiễm hiếm",
+      "Thuần tập phù hợp PHƠI NHIỄM HIẾM, kém hiệu quả với bệnh hiếm; Bệnh chứng phù hợp BỆNH HIẾM, kém hiệu quả với phơi nhiễm hiếm"
+    ],
+    "answer": 3,
+    "explanation": "Đây là nguyên tắc chọn thiết kế cực kỳ hay thi: Thuần tập chọn theo phơi nhiễm (rất hợp khi phơi nhiễm hiếm ở nhóm đặc biệt); Bệnh chứng chọn theo bệnh (rất hợp khi bệnh hiếm)."
+  },
+  {
+    "id": "b5-45",
+    "lesson": 5,
+    "source": "exam",
+    "type": "method",
+    "question": "Một người mới nhập viện điều trị nhồi máu cơ tim được đưa nhầm vào nhóm \"chưa có bệnh tim mạch\" ở thời điểm xuất phát t₀ của nghiên cứu thuần tập. Sai sót này gây ra loại sai lệch nào?",
+    "options": [
+      "Sai lệch phân loại / xếp lộn nhóm (nếu xếp nhầm tình trạng bệnh hoặc nhóm phơi nhiễm lúc ban đầu)",
+      "Sai lệch do không chuẩn hóa gián tiếp",
+      "Sai số cơ hội do Z = 1,96",
+      "Hiệu ứng công nhân khỏe mạnh"
+    ],
+    "answer": 0,
+    "explanation": "Nếu tại t₀ không sàng lọc loại trừ kỹ những người đã mắc bệnh hoặc xếp lộn nhóm PN, sẽ gây sai lệch phân loại (misclassification bias)."
+  },
+  {
+    "id": "b5-46",
+    "lesson": 5,
+    "source": "exam",
+    "type": "case",
+    "question": "Trong nghiên cứu thuần tập về chế độ ăn giàu chất xơ và nguy cơ ung thư đại trực tràng, các đối tượng khỏe mạnh lúc ban đầu được đo khẩu phần ăn bằng nhật ký 7 ngày (tiến cứu) rồi theo dõi 12 năm. Cách thu thập số liệu phơi nhiễm này thuộc nguồn nào và ưu điểm gì so với bệnh chứng?",
+    "options": [
+      "Số liệu dễ gây sai lệch hồi tưởng hơn bệnh chứng",
+      "Số liệu sơ cấp đo trước khi phát bệnh, giúp loại trừ sai lệch hồi tưởng do bệnh nhân nhớ nhầm sau khi biết mình bị ung thư",
+      "Số liệu thứ cấp lấy từ giấy chứng tử",
+      "Số liệu sinh thái tổng hợp theo quốc gia"
+    ],
+    "answer": 1,
+    "explanation": "Thuần tập tiến cứu đo phơi nhiễm bằng số liệu sơ cấp trước khi bệnh xuất hiện nên tránh được sai lệch hồi tưởng và đảm bảo trình tự thời gian nhân–quả rõ ràng."
+  },
+  {
+    "id": "b5-47",
+    "lesson": 5,
+    "source": "exam",
+    "type": "calc",
+    "question": "Theo dõi đoàn hệ theo thời gian-người: Nhóm uống rượu nhiều có 18 ca viêm tụy cấp trên 3.000 năm-người; Nhóm không uống rượu có 12 ca trên 6.000 năm-người. Tính Rate Ratio (RR) và số ca tăng thêm trên 1.000 năm-người (AR):",
+    "options": [
+      "RR = 1,5 ; AR = 2,0 / 1.000 năm-người",
+      "RR = 3,0 ; AR = 6,0 / 1.000 năm-người",
+      "RR = 3,0 ; AR = 4,0 / 1.000 năm-người",
+      "RR = 2,0 ; AR = 4,0 / 1.000 năm-người"
+    ],
+    "answer": 2,
+    "explanation": "r₁ = 18/3.000 = 6/1.000 năm-người; r₀ = 12/6.000 = 2/1.000 năm-người. RR = 6/2 = 3,0; AR = 6 − 2 = 4,0 / 1.000 năm-người."
+  },
+  {
+    "id": "b5-48",
+    "lesson": 5,
+    "source": "exam",
+    "type": "recall",
+    "question": "Nghiên cứu sức khỏe điều dưỡng (Nurses’ Health Study, bắt đầu năm 1976) được nêu trong slide trang 71 thuộc loại thiết kế nào?",
+    "options": [
+      "Báo cáo loạt ca bệnh hiếm",
+      "Thử nghiệm thực địa không nhóm chứng",
+      "Nghiên cứu tương quan sinh thái",
+      "Nghiên cứu thuần tập (Cohort study)"
+    ],
+    "answer": 3,
+    "explanation": "Trang 71 liệt kê 3 nghiên cứu thuần tập kinh điển: Nghiên cứu sức khỏe điều dưỡng (1976), Nghiên cứu tim mạch Framingham (1948), Nghiên cứu thuần tập 2000."
+  },
+  {
+    "id": "b5-49",
+    "lesson": 5,
+    "source": "exam",
+    "type": "case",
+    "question": "Khi phân tích kết quả một nghiên cứu thuần tập trên công nhân hầm mỏ, bạn thấy tất cả công nhân được đưa vào nghiên cứu đều khỏe mạnh lúc tuyển dụng. Nếu dùng dân số chung cả nước làm nhóm đối chứng bên ngoài và thấy SMR tử vong chung của thợ mỏ = 0,85, bạn cần nghĩ ngay đến khả năng nào?",
+    "options": [
+      "Hiệu ứng công nhân khỏe mạnh che lấp một phần nguy cơ nghề nghiệp thật sự (vì người lao động khỏe hơn mặt bằng dân số chung)",
+      "Do dùng phân bổ ngẫu nhiên",
+      "Làm việc trong hầm mỏ giúp kéo dài tuổi thọ",
+      "Do tính nhầm công thức của OR"
+    ],
+    "answer": 0,
+    "explanation": "Hiệu ứng công nhân khỏe mạnh thường làm tỷ suất tử vong ở nhóm lao động thấp hơn dân số chung (SMR < 1), dễ gây ước lượng non tác hại nghề nghiệp."
+  },
+  {
+    "id": "b5-50",
+    "lesson": 5,
+    "source": "exam",
+    "type": "method",
+    "question": "Khi bạn có hai nhóm đoàn hệ (có phơi nhiễm và không phơi nhiễm) nhưng số lượng đối tượng vào ra và thời gian theo dõi của từng cá thể rất khác nhau, bạn phải lập bảng 2×2 phân tích theo chỉ số nào?",
+    "options": [
+      "Tỷ lệ hiện mắc thời điểm tại cuối năm",
+      "Tỷ suất mật độ mới mắc theo Tổng thời gian-người (PY₁ và PY₀) để tính Rate Ratio (RR)",
+      "Tỷ số số chênh ghép cặp b/c",
+      "Tỷ suất chết trẻ em IMR"
+    ],
+    "answer": 1,
+    "explanation": "Khi thời gian theo dõi từng người không đồng nhất (dân số mở), bắt buộc dùng mẫu số thời gian-người (Person-Years / Person-Days) để tính Rate và Rate Ratio."
   },
   {
     "id": "b6-01",
@@ -508,10 +808,10 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Hai đặc điểm chính định danh bản chất của Nghiên cứu bệnh chứng (Case-Control Study – Trang 84) là gì?",
     "options": [
-      "Đi từ Nguyên nhân → Hậu quả và không cần nhóm chứng",
       "Đo bệnh và phơi nhiễm đồng thời tại một thời điểm và tính PR",
+      "Phân bổ ngẫu nhiên thuốc mới và giả dược cho bệnh nhân",
       "Đi từ Hậu quả → Nguyên nhân và cần ít nhất một nhóm chứng để ủng hộ hay bác bỏ mối liên quan nhân quả",
-      "Phân bổ ngẫu nhiên thuốc mới và giả dược cho bệnh nhân"
+      "Đi từ Nguyên nhân → Hậu quả và không cần nhóm chứng"
     ],
     "answer": 2,
     "explanation": "Trang 84–85: NC bệnh chứng là nghiên cứu Quan sát – Phân tích, xuất phát từ nhóm CÓ bệnh (D+) và KHÔNG bệnh (D−), đi từ Hậu quả → Nguyên nhân, so sánh tỷ lệ phơi nhiễm P(E+|D+) với P(E+|D−)."
@@ -523,9 +823,9 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Nghiên cứu bệnh chứng kinh điển năm 1971 của Herbst và cộng sự đã phát hiện mối liên quan giữa yếu tố phơi nhiễm nào ở người mẹ và bệnh lý nào hiếm gặp ở con gái?",
     "options": [
+      "Hút thuốc lá → Ung thư phổi (Doll & Hill 1950)",
       "Dùng băng vệ sinh → Hội chứng sốc nhiễm độc (Davis 1978)",
       "Uống cà phê → Ung thư tuyến tụy (MacMahon 1981)",
-      "Hút thuốc lá → Ung thư phổi (Doll & Hill 1950)",
       "Sử dụng Diethylstilbestrol (DES) trong thai kỳ → Ung thư âm đạo (Herbst 1971)"
     ],
     "answer": 3,
@@ -553,10 +853,10 @@ export const QUESTIONS_PART_2 = [
     "type": "method",
     "question": "Khi chọn nhóm bệnh trong nghiên cứu bệnh chứng (Trang 87), nên ưu tiên chọn \"ca bệnh mới mắc\" (incident cases) hay \"ca bệnh hiện mắc\" (prevalent cases), và cần lưu ý tiêu chuẩn hợp lệ gì?",
     "options": [
-      "Ưu tiên ca hiện mắc lâu năm vì dễ phỏng vấn",
-      "Ưu tiên ca mới mắc (tránh sai lệch do thời gian sống sót và biến đổi thói quen sau chẩn đoán), xác lập định nghĩa bệnh cụ thể từ trước và chỉ đưa vào những ca có khả năng phơi nhiễm",
       "Chọn bất kỳ bệnh nhân nào miễn là đến phòng khám vào thứ Hai",
-      "Không cần định nghĩa tiêu chuẩn chẩn đoán bệnh trước khi thu thập số liệu"
+      "Ưu tiên ca mới mắc (tránh sai lệch do thời gian sống sót và biến đổi thói quen sau chẩn đoán), xác lập định nghĩa bệnh cụ thể từ trước và chỉ đưa vào những ca có khả năng phơi nhiễm",
+      "Không cần định nghĩa tiêu chuẩn chẩn đoán bệnh trước khi thu thập số liệu",
+      "Ưu tiên ca hiện mắc lâu năm vì dễ phỏng vấn"
     ],
     "answer": 1,
     "explanation": "Trang 87: Cần định nghĩa bệnh xác lập trước, cụ thể; chọn ca mới mắc tốt hơn hiện mắc; đảm bảo hợp lệ (ví dụ nghiên cứu thuốc ngừa thai gây UT nội mạc tử cung thì không chọn phụ nữ đã cắt tử cung vào nhóm chứng)."
@@ -568,10 +868,10 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Nguyên tắc cốt lõi khi lựa chọn NHÓM CHỨNG trong nghiên cứu bệnh chứng (Trang 88) được phát biểu như thế nào?",
     "options": [
+      "Nhóm chứng phải hoàn toàn khỏe mạnh tuyệt đối và khác biệt về tuổi với nhóm bệnh",
       "Nhóm chứng nên chọn các bệnh nhân có cùng yếu tố phơi nhiễm với nhóm bệnh",
-      "Nhóm chứng phải có cỡ mẫu nhỏ hơn nhóm bệnh ít nhất 2 lần",
       "Nếu một người trong nhóm chứng phát triển căn bệnh đang nghiên cứu, họ chắc chắn sẽ được đưa vào làm \"ca bệnh\" trong chính nghiên cứu này",
-      "Nhóm chứng phải hoàn toàn khỏe mạnh tuyệt đối và khác biệt về tuổi với nhóm bệnh"
+      "Nhóm chứng phải có cỡ mẫu nhỏ hơn nhóm bệnh ít nhất 2 lần"
     ],
     "answer": 2,
     "explanation": "Trang 88: Nhóm chứng phải đến từ cùng quần thể nguồn với nhóm bệnh, có cùng tiêu chí đưa vào/loại ra: nếu mắc bệnh nghiên cứu thì chắc chắn họ sẽ trở thành ca bệnh của nghiên cứu này."
@@ -599,9 +899,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Trong nghiên cứu bệnh chứng, tỷ lệ Bệnh : Chứng thông thường là 1 : 1, nhưng khi gặp BỆNH HIẾM (khó kiếm đủ ca bệnh) người ta thường tăng số chứng lên tỷ lệ nào để tăng lực mẫu hiệu quả? (Trang 89)",
     "options": [
       "1 : 2 đến 1 : 4",
-      "4 : 1",
       "1 : 20",
-      "1 : 100"
+      "1 : 100",
+      "4 : 1"
     ],
     "answer": 0,
     "explanation": "Trang 89: Tỉ số Bệnh : Chứng chuẩn là 1 : 1; nếu bệnh hiếm thì chọn 1 : 2 (tối đa khoảng 1 : 4, vì tăng hơn 4 chứng cho 1 bệnh gần như không tăng thêm lực thống kê đáng kể)."
@@ -633,10 +933,10 @@ export const QUESTIONS_PART_2 = [
       ]
     },
     "options": [
-      "OR = 2,2",
+      "OR = 4,4",
       "OR = 13,8",
-      "OR = 8,25",
-      "OR = 4,4"
+      "OR = 2,2",
+      "OR = 8,25"
     ],
     "answer": 1,
     "explanation": "Lưu ý: Trên slide trang 91, văn bản viết \"10/60 (16,6%) sản phụ không bị UT CTC có HPV (+)\" nhưng trong bảng nhỏ bên dưới lại ghi nhầm b=8, d=50 (tổng 58) để tính OR = (22×50)/(8×10) = 1.100/80 = 13,75 ≈ 13,8 (nếu đúng b=10, d=50 thì OR = 11,0). Đáp án chuẩn theo slide là OR = 13,8 (KTC 95%: 4,3–45,5)."
@@ -663,9 +963,9 @@ export const QUESTIONS_PART_2 = [
     "type": "case",
     "question": "Bài tập bài giảng (Trang 92): Leprosy (bệnh phong) là bệnh lây do Mycobacterium leprae có thời gian ủ bệnh kéo dài nhiều năm và số mới mắc rất thấp (chỉ 108 ca mới/năm tại quốc gia A). Để đánh giá sự kết hợp một số yếu tố phơi nhiễm với bệnh phong, bạn chọn thiết kế nào?",
     "options": [
-      "Nghiên cứu cắt ngang",
       "Nghiên cứu thuần tập",
       "Nghiên cứu can thiệp",
+      "Nghiên cứu cắt ngang",
       "Nghiên cứu bệnh chứng"
     ],
     "answer": 3,
@@ -679,9 +979,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Bài tập bài giảng (Trang 92 - Nghiên cứu bệnh chứng tại Đắk Lắk): Chọn 500 bà mẹ sinh non (90 người có phơi nhiễm thuốc trừ sâu khi mang thai) và 1.000 bà mẹ không sinh non làm chứng (50 người phơi nhiễm thuốc trừ sâu). Tính OR và phiên giải kết quả:",
     "options": [
       "OR = 4,17 → Bà mẹ sinh non có odds từng phơi nhiễm thuốc trừ sâu trong thai kỳ cao gấp 4,17 lần bà mẹ không sinh non",
+      "OR = 3,60 → Nguy cơ sinh non tăng 3,6 lần",
       "OR = 1,80 → Thuốc trừ sâu không liên quan sinh non",
-      "OR = 0,24 → Thuốc trừ sâu là yếu tố bảo vệ",
-      "OR = 3,60 → Nguy cơ sinh non tăng 3,6 lần"
+      "OR = 0,24 → Thuốc trừ sâu là yếu tố bảo vệ"
     ],
     "answer": 0,
     "explanation": "Bảng 2×2: a = 90, c = 500 − 90 = 410; b = 50, d = 1.000 − 50 = 950. OR = (a×d)/(b×c) = (90×950)/(50×410) = 85.500 / 20.500 = 4,17."
@@ -708,10 +1008,10 @@ export const QUESTIONS_PART_2 = [
     "type": "case",
     "question": "Bài tập bài giảng (Trang 92 & 126): Một BS chọn 42 người bệnh viêm loét DDTT (22 nam) và 62 người không bệnh (22 nam), hỏi tiền sử hút thuốc lá thấy 28/42 người bệnh và 17/62 người chứng từng hút thuốc, rồi kết luận \"người hút thuốc có nguy cơ bị VLDDTT gấp 5 lần người không hút\". Nhận xét nào đúng về kết luận này?",
     "options": [
-      "Kết luận hoàn toàn chính xác, không có vấn đề phương pháp luận",
       "Sai vì cỡ mẫu phải bằng 1.000 mới tính được OR",
+      "Sai vì 28/42 và 17/62 cho OR = 1,65 chứ không phải ≈ 5",
       "Chưa chính xác vì hai điểm: (1) Thiết kế bệnh chứng chỉ tính được OR (= 5,29) chứ không tính trực tiếp nguy cơ RR; (2) Có NHIỄU GIỚI TÍNH rõ rệt do tỷ lệ nam ở nhóm bệnh (22/42 = 52,4%) cao hơn hẳn nhóm chứng (22/62 = 35,5%) trong khi nam hút thuốc nhiều hơn nữ",
-      "Sai vì 28/42 và 17/62 cho OR = 1,65 chứ không phải ≈ 5"
+      "Kết luận hoàn toàn chính xác, không có vấn đề phương pháp luận"
     ],
     "answer": 2,
     "explanation": "Tính thô: OR = (28×45)/(14×17) = 5,29 (≈ 5). Tuy nhiên: (1) NC bệnh chứng đo OR chứ không đo nguy cơ trực tiếp RR, (2) Phân bố giới giữa bệnh (52,4% nam) và chứng (35,5% nam) mất cân đối nghiêm trọng → Cần phân tầng/hiệu chỉnh theo giới!"
@@ -723,9 +1023,9 @@ export const QUESTIONS_PART_2 = [
     "type": "case",
     "question": "Bài tập bài giảng (Trang 93 & 123): Một BS sản khoa chọn 30 phụ nữ thuyên tắc tĩnh mạch (TTTM) mà ông biết họ có uống thuốc ngừa thai (UTNT) và 30 phụ nữ không TTTM làm nhóm so sánh; sau đó tập trung khai thác kỹ tiền sử UTNT ở nhóm TTTM và ít quan tâm ở nhóm chứng. Kết quả: nhóm TTTM có 15 người UTNT, nhóm chứng có 5 người UTNT. OR bằng bao nhiêu và có những sai phạm (bias) nào xảy ra?",
     "options": [
+      "OR = 3,0 ; Chỉ mắc sai số cơ hội do cỡ mẫu nhỏ",
       "OR = 5,0 ; Hoàn toàn không có sai lệch nào",
       "OR = 9,0 ; Chỉ mắc nhiễu tuổi",
-      "OR = 3,0 ; Chỉ mắc sai số cơ hội do cỡ mẫu nhỏ",
       "OR = 5,0 ; Sai lệch lựa chọn (chọn ca bệnh vì biết phơi nhiễm) và Sai lệch thông tin/quan sát (hỏi kỹ nhóm bệnh hơn nhóm chứng)"
     ],
     "answer": 3,
@@ -788,10 +1088,10 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Ưu điểm lớn nhất khiến Nghiên cứu bệnh chứng vượt trội hơn Thuần tập trong một số bối cảnh nghiên cứu là gì? (Trang 91)",
     "options": [
-      "Tính trực tiếp được tỷ lệ mới mắc và tỷ suất mật độ mới mắc",
-      "Nhanh, ít tốn kém, cỡ mẫu nhỏ, rất hữu ích cho BỆNH HIẾM, bệnh có thời kỳ tiềm ẩn dài và khảo sát cùng lúc nhiều nguyên nhân",
       "Không bao giờ mắc sai lệch hồi tưởng",
-      "Rất hiệu quả để nghiên cứu các phơi nhiễm hiếm"
+      "Nhanh, ít tốn kém, cỡ mẫu nhỏ, rất hữu ích cho BỆNH HIẾM, bệnh có thời kỳ tiềm ẩn dài và khảo sát cùng lúc nhiều nguyên nhân",
+      "Rất hiệu quả để nghiên cứu các phơi nhiễm hiếm",
+      "Tính trực tiếp được tỷ lệ mới mắc và tỷ suất mật độ mới mắc"
     ],
     "answer": 1,
     "explanation": "Trang 91: Ưu điểm của NC bệnh chứng: thực hiện nhanh, ít tốn, không đòi hỏi cỡ mẫu lớn, hữu ích cho bệnh hiếm, bệnh thời kỳ tiềm ẩn dài, khảo sát nhiều nguyên nhân. Nhược điểm: không hợp phơi nhiễm hiếm, không tính được số mới mắc, khó rõ quan hệ thời gian, dễ sai lệch hồi tưởng và lựa chọn."
@@ -803,10 +1103,10 @@ export const QUESTIONS_PART_2 = [
     "type": "formula",
     "question": "Trong công thức tính cỡ mẫu cho Nghiên cứu bệnh chứng (Trang 94), khi biết tỷ lệ phơi nhiễm ở nhóm chứng là p₀ và tỷ số số chênh kỳ vọng là OR, tỷ lệ phơi nhiễm ước tính ở nhóm bệnh p₁ được tính theo công thức nào?",
     "options": [
+      "p₁ = p₀ × OR",
       "p₁ = (p₀ + OR) / 2",
-      "p₁ = 1 − p₀ × OR",
       "p₁ = (p₀ × OR) / [1 + p₀(OR − 1)]",
-      "p₁ = p₀ × OR"
+      "p₁ = 1 − p₀ × OR"
     ],
     "answer": 2,
     "explanation": "Trang 94: Từ định nghĩa OR = [p₁/(1−p₁)] / [p₀/(1−p₀)], giải ra p₁ = (p₀·OR) / [1 + p₀(OR − 1)]."
@@ -834,9 +1134,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Trong một nghiên cứu bệnh chứng tìm hiểu mối liên quan giữa chế độ ăn thực phẩm chế biến sẵn và dị tật bẩm sinh, các bà mẹ sinh con bị dị tật thường cố gắng nhớ lại rất kỹ mọi thứ đã ăn trong thai kỳ và dễ khai báo có ăn nhiều hơn so với các bà mẹ sinh con khỏe mạnh. Đây là loại sai lệch nào?",
     "options": [
       "Sai lệch hồi tưởng (Recall bias)",
-      "Hiệu ứng công nhân khỏe mạnh",
       "Sai lệch mất dấu theo dõi",
-      "Hiệu ứng Hawthorne"
+      "Hiệu ứng Hawthorne",
+      "Hiệu ứng công nhân khỏe mạnh"
     ],
     "answer": 0,
     "explanation": "Sai lệch hồi tưởng xảy ra đặc trưng trong nghiên cứu bệnh chứng khi nhóm bệnh nhớ và báo cáo tiền sử phơi nhiễm khác hệ thống so với nhóm chứng (người khỏe thường ít chú ý nhớ lại các yếu tố nghi ngờ)."
@@ -848,10 +1148,10 @@ export const QUESTIONS_PART_2 = [
     "type": "method",
     "question": "Nếu một bệnh viện muốn tìm hiểu nguyên nhân của một bệnh ung thư rất hiếm gặp (tần suất 2 ca/1 triệu dân/năm) có liên quan đến nhiều yếu tố môi trường, thói quen sinh hoạt khác nhau, thiết kế nghiên cứu nào phù hợp và khả thi nhất?",
     "options": [
-      "Nghiên cứu cắt ngang trên cộng đồng",
+      "Nghiên cứu thuần tập tiến cứu",
       "Nghiên cứu bệnh chứng",
-      "Thử nghiệm thực địa",
-      "Nghiên cứu thuần tập tiến cứu"
+      "Nghiên cứu cắt ngang trên cộng đồng",
+      "Thử nghiệm thực địa"
     ],
     "answer": 1,
     "explanation": "Bệnh cực hiếm và đa yếu tố phơi nhiễm nghi ngờ → Nghiên cứu bệnh chứng là thiết kế khả thi và tối ưu nhất (có thể ghép tỷ lệ 1 bệnh : 3–4 chứng)."
@@ -878,9 +1178,9 @@ export const QUESTIONS_PART_2 = [
     "type": "calc",
     "question": "Một nghiên cứu bệnh chứng trên 100 ca bệnh và 100 ca chứng có a = 40 (bệnh, E+), c = 60 (bệnh, E−), b = 20 (chứng, E+), d = 80 (chứng, E−). Tính OR và phương sai v = 1/a + 1/b + 1/c + 1/d để lập Khoảng tin cậy 95%:",
     "options": [
-      "OR = 2,00 ; v = 0,0500 → 95% CI ≈ 1,29 – 3,10",
       "OR = 2,67 ; v = 0,2500 → 95% CI ≈ 1,00 – 7,12",
       "OR = 0,38 ; v = 0,1042 → 95% CI ≈ 0,20 – 0,70",
+      "OR = 2,00 ; v = 0,0500 → 95% CI ≈ 1,29 – 3,10",
       "OR = 2,67 ; v = 0,1042 → 95% CI ≈ 1,42 – 5,02"
     ],
     "answer": 3,
@@ -894,9 +1194,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Khi nào thì Tỷ số số chênh (OR) trong nghiên cứu bệnh chứng là một ước lượng xấp xỉ tốt cho Nguy cơ tương đối (RR)?",
     "options": [
       "Khi bệnh hiếm gặp trong quần thể (thường tỷ lệ mắc < 10%) và nhóm bệnh/chứng đại diện tốt",
+      "Khi bệnh có tỷ lệ mắc rất phổ biến (> 50%)",
       "Khi cỡ mẫu chứng nhỏ hơn nhóm bệnh",
-      "OR luôn luôn bằng chính xác RR ở mọi tần số bệnh",
-      "Khi bệnh có tỷ lệ mắc rất phổ biến (> 50%)"
+      "OR luôn luôn bằng chính xác RR ở mọi tần số bệnh"
     ],
     "answer": 0,
     "explanation": "Minh họa ở trang 86 (520/10.000 = 5,2%): RR = 5,0 và OR = 5,4 rất gần nhau khi bệnh hiếm; khi bệnh phổ biến, OR phóng đại độ mạnh hơn RR (xa 1 hơn RR)."
@@ -923,10 +1223,10 @@ export const QUESTIONS_PART_2 = [
     "type": "method",
     "question": "Để giảm thiểu sai lệch hồi tưởng và sai lệch quan sát trong nghiên cứu bệnh chứng, biện pháp nào sau đây hiệu quả nhất khi thu thập số liệu? (Trang 90 & 124)",
     "options": [
-      "Chỉ phỏng vấn nhóm bệnh bằng câu hỏi mở, còn nhóm chứng dùng bảng câu hỏi đóng",
       "Tăng số lượng câu hỏi về yếu tố nguy cơ ở nhóm bệnh nhiều gấp đôi nhóm chứng",
+      "Thông báo trước giả thuyết nghiên cứu cho người trả lời phỏng vấn",
       "Sử dụng hồ sơ ghi chép có sẵn từ trước khi mắc bệnh (số liệu thứ cấp khách quan), dùng câu hỏi đóng chuẩn hóa, và làm mù người phỏng vấn về tình trạng bệnh/chứng nếu có thể",
-      "Thông báo trước giả thuyết nghiên cứu cho người trả lời phỏng vấn"
+      "Chỉ phỏng vấn nhóm bệnh bằng câu hỏi mở, còn nhóm chứng dùng bảng câu hỏi đóng"
     ],
     "answer": 2,
     "explanation": "Trang 90 & 124: Áp dụng phương pháp thu thập giống nhau cho bệnh và chứng, dùng công cụ khách quan/câu hỏi đóng, sử dụng nhiều nguồn thông tin và làm mù người thu thập."
@@ -938,9 +1238,9 @@ export const QUESTIONS_PART_2 = [
     "type": "calc",
     "question": "So sánh giữa nhóm chứng dân số chung (ưu điểm: khả năng so sánh cao) và nhóm chứng bệnh viện (ưu điểm: sẵn có, ít tốn kém, giảm sai lệch hồi tưởng): trong một nghiên cứu bệnh chứng có 80 ca bệnh, dùng tỷ số Bệnh:Chứng = 1:3 thì cần bao nhiêu người trong nhóm chứng?",
     "options": [
+      "80 người",
       "160 người",
       "320 người",
-      "80 người",
       "240 người"
     ],
     "answer": 3,
@@ -968,10 +1268,10 @@ export const QUESTIONS_PART_2 = [
     "type": "calc",
     "question": "Một nghiên cứu bệnh chứng về yếu tố nguy cơ đột quỵ não có 50 ca bệnh và 50 ca chứng. Tỷ lệ tăng huyết áp ở nhóm bệnh là 70% và ở nhóm chứng là 30%. Tính OR:",
     "options": [
-      "OR = 2,33",
-      "OR = 5,44",
       "OR = 4,00",
-      "OR = 1,75"
+      "OR = 5,44",
+      "OR = 1,75",
+      "OR = 2,33"
     ],
     "answer": 1,
     "explanation": "Số liệu tuyệt đối: a = 35, c = 15 (bệnh); b = 15, d = 35 (chứng). OR = (35×35)/(15×15) = 1.225/225 = 5,44."
@@ -983,10 +1283,10 @@ export const QUESTIONS_PART_2 = [
     "type": "case",
     "question": "Nghiên cứu trên tạp chí cho thấy OR = 2,8 với Khoảng tin cậy 95% là [0,95 – 8,20]. Kết luận thống kê nào là chính xác?",
     "options": [
+      "Mối liên quan có ý nghĩa thống kê với p < 0,05 vì OR > 2",
       "Phơi nhiễm là yếu tố bảo vệ vì cận dưới < 1",
-      "Chứng minh được nguyên nhân tuyệt đối",
       "Chưa có ý nghĩa thống kê (p > 0,05) vì Khoảng tin cậy 95% của OR bao gồm giá trị 1 (và khoảng rộng)",
-      "Mối liên quan có ý nghĩa thống kê với p < 0,05 vì OR > 2"
+      "Chứng minh được nguyên nhân tuyệt đối"
     ],
     "answer": 2,
     "explanation": "Đối với số đo tỷ số (RR hoặc OR), giá trị vô hiệu (không liên quan) là 1. Vì 95% CI [0,95 – 8,20] chứa giá trị 1 nên không thể bác bỏ giả thuyết H₀ (p > 0,05)."
@@ -1005,6 +1305,306 @@ export const QUESTIONS_PART_2 = [
     ],
     "answer": 3,
     "explanation": "Trang 91: Nhược điểm của NC bệnh chứng là \"Khó xác định mối quan hệ thời gian\" khi đo hồi cứu, nhất là với yếu tố phơi nhiễm thay đổi theo thời gian hoặc bệnh khởi phát âm ỉ dài."
+  },
+  {
+    "id": "b6-31",
+    "lesson": 6,
+    "source": "slide",
+    "type": "recall",
+    "question": "Trong 6 nghiên cứu bệnh chứng lịch sử được nêu ở trang 85, nghiên cứu nào đã tìm ra mối liên quan giữa truyền máu và Viêm gan B (1947), và nghiên cứu nào về băng vệ sinh gây Hội chứng sốc nhiễm độc (1978)?",
+    "options": [
+      "Sartwell (1947) và Davis J.P. et al. (1978)",
+      "Lane-Clayton (1926) và MacMahon (1981)",
+      "John Snow (1854) và John Graunt (1662)",
+      "Doll & Hill (1950) và Herbst (1971)"
+    ],
+    "answer": 0,
+    "explanation": "Trang 85: Sartwell (1947): truyền máu → VGB; Davis (1978): Hội chứng sốc nhiễm độc → dùng băng vệ sinh."
+  },
+  {
+    "id": "b6-32",
+    "lesson": 6,
+    "source": "slide",
+    "type": "recall",
+    "question": "So sánh nguồn chọn Nhóm bệnh từ BỆNH VIỆN và từ CỘNG ĐỒNG trong nghiên cứu bệnh chứng (Trang 88): Ưu điểm và nhược điểm của việc chọn Nhóm bệnh tại cộng đồng là gì?",
+    "options": [
+      "Chỉ thu thập được các ca bệnh nặng nhất tử vong tại ICU",
+      "Ưu điểm: mô tả bệnh toàn dân số và giảm sai lệch lựa chọn; Nhược điểm: tốn kém hơn chọn tại bệnh viện",
+      "Ưu điểm: rất rẻ và sẵn có tại phòng khám; Nhược điểm: không đại diện",
+      "Không bao giờ chọn được nhóm chứng tương ứng"
+    ],
+    "answer": 1,
+    "explanation": "Bảng trang 88: Bệnh viện (Dễ chọn, Đảm bảo cỡ mẫu); Cộng đồng (Mô tả bệnh toàn dân số, Giảm sai lệch lựa chọn, nhưng Tốn kém)."
+  },
+  {
+    "id": "b6-33",
+    "lesson": 6,
+    "source": "slide",
+    "type": "recall",
+    "question": "So sánh việc chọn Nhóm chứng từ DÂN SỐ CHUNG với chọn Nhóm chứng từ BỆNH VIỆN (Trang 88–89), đặc điểm nào thuộc về Nhóm chứng từ dân số chung?",
+    "options": [
+      "Sẵn có ngay trong bệnh viện, ít tốn kém, giảm sai lệch hồi tưởng",
+      "Không cần quan tâm đến tiêu chí đưa vào và loại ra",
+      "Khả năng so sánh cao, nhưng tốn thời gian, tốn tiền, người khỏe ít nhiệt tình tham gia và sai lệch hồi tưởng cao",
+      "Có tỷ lệ phơi nhiễm thấp giả tạo do nằm viện"
+    ],
+    "answer": 2,
+    "explanation": "Trang 88–89: Chứng dân số chung có khả năng so sánh cao nhất nhưng tốn tiền/thời gian, ít nhiệt tình và dễ sai lệch hồi tưởng cao (người khỏe ít nhớ kỹ tiền sử phơi nhiễm bằng người bệnh)."
+  },
+  {
+    "id": "b6-34",
+    "lesson": 6,
+    "source": "slide",
+    "type": "calc",
+    "question": "Kiểm tra ý nghĩa thống kê bài toán thuốc trừ sâu và sinh non tại Đắk Lắk (Trang 92: 500 sinh non có 90 PN, 410 không PN; 1.000 chứng có 50 PN, 950 không PN; OR = 4,17): Tính sai số chuẩn SE(ln OR) = √(1/a + 1/b + 1/c + 1/d) và Khoảng tin cậy 95% của OR:",
+    "options": [
+      "SE ≈ 0,050 ; 95% CI ≈ [3,80 ; 4,58]",
+      "Không tính được KTC 95% trong nghiên cứu bệnh chứng",
+      "SE ≈ 0,500 ; 95% CI ≈ [0,85 ; 10,5] → Không có ý nghĩa thống kê",
+      "SE ≈ 0,183 ; 95% CI ≈ [2,91 ; 5,97] → Không chứa 1 nên tỷ lệ phơi nhiễm giữa bệnh và chứng thực sự khác nhau (p < 0,05)"
+    ],
+    "answer": 3,
+    "explanation": "v = 1/90 + 1/50 + 1/410 + 1/950 = 0,0111 + 0,0200 + 0,0024 + 0,0011 = 0,0346 ⇒ SE = √0,0346 = 0,186. 95% CI = 4,17 × exp(±1,96×0,186) ≈ [2,90 ; 6,01]. KTC 95% hoàn toàn > 1 nên khác biệt có ý nghĩa thống kê rõ rệt."
+  },
+  {
+    "id": "b6-35",
+    "lesson": 6,
+    "source": "slide",
+    "type": "recall",
+    "question": "Theo bài giảng (Trang 89–90), khi thu thập số liệu phơi nhiễm trong nghiên cứu bệnh chứng, nguyên tắc bắt buộc về định nghĩa và phương pháp thu thập giữa nhóm bệnh và nhóm chứng là gì?",
+    "options": [
+      "Phải định nghĩa phơi nhiễm rõ ràng từ trước và áp dụng PHƯƠNG PHÁP thu thập giống nhau cho cả nhóm bệnh và nhóm chứng",
+      "Cho người phỏng vấn biết rõ ai là ca bệnh để hỏi kỹ hơn",
+      "Dùng hồ sơ bệnh án cho nhóm bệnh và phỏng vấn điện thoại cho nhóm chứng",
+      "Chỉ định nghĩa phơi nhiễm sau khi đã phỏng vấn xong hết"
+    ],
+    "answer": 0,
+    "explanation": "Trang 90: Định nghĩa Phơi nhiễm rõ ràng; Nguồn thứ cấp/sơ cấp; Phương pháp giống nhau cho bệnh và chứng."
+  },
+  {
+    "id": "b6-36",
+    "lesson": 6,
+    "source": "exam",
+    "type": "calc",
+    "question": "Tính cỡ mẫu nghiên cứu bệnh chứng (1:1) với p₀ = 0,30 (tỷ lệ phơi nhiễm ở nhóm chứng), OR kỳ vọng = 2,0, α = 0,05 (Z = 1,96) và độ mạnh Power = 80% (Z_(1−β) = 0,842):",
+    "options": [
+      "p₁ = 0,6000 ; n = 82 ca bệnh và 82 ca chứng",
+      "p₁ = 0,4615 ; n = 141 ca bệnh và 141 ca chứng",
+      "p₁ = 0,3846 ; n = 187 ca bệnh và 187 ca chứng",
+      "p₁ = 0,5000 ; n = 200 ca bệnh và 200 ca chứng"
+    ],
+    "answer": 1,
+    "explanation": "p₁ = (0,30×2)/(1 + 0,30×1) = 0,60/1,30 = 0,4615; p̄ = (0,4615+0,30)/2 = 0,3808. Thay vào công thức trang 94 ra n = 140,4 ≈ 141 cho mỗi nhóm."
+  },
+  {
+    "id": "b6-37",
+    "lesson": 6,
+    "source": "exam",
+    "type": "calc",
+    "question": "Trong một nghiên cứu bệnh chứng tìm hiểu mối liên quan giữa tiêm vắc-xin cúm mùa và nhập viện vì viêm phổi nặng: trong 120 ca bệnh có 20 ca đã tiêm vắc-xin; trong 240 ca chứng có 80 ca đã tiêm vắc-xin. Tính OR và nhận xét:",
+    "options": [
+      "OR = 0,50 → Chỉ giảm 50%",
+      "OR = 0,25 → Không tính được vì 1:2",
+      "OR = 0,40 → Tiêm vắc-xin cúm mùa là yếu tố bảo vệ (giảm 60% odds nhập viện vì viêm phổi nặng)",
+      "OR = 2,50 → Vắc-xin làm tăng nguy cơ nhập viện"
+    ],
+    "answer": 2,
+    "explanation": "a = 20, c = 100 (bệnh); b = 80, d = 160 (chứng). OR = (20×160)/(80×100) = 3.200/8.000 = 0,40 (< 1: bảo vệ)."
+  },
+  {
+    "id": "b6-38",
+    "lesson": 6,
+    "source": "exam",
+    "type": "calc",
+    "question": "Một nghiên cứu bệnh chứng có 80 ca bệnh và 80 ca chứng cho kết quả OR = 3,0. Biết ở nhóm bệnh có 48 người phơi nhiễm (a = 48, c = 32). Hỏi trong 80 ca chứng có bao nhiêu người phơi nhiễm (b)?",
+    "options": [
+      "b = 53 người",
+      "b = 40 người",
+      "b = 16 người",
+      "b = 27 người (xấp xỉ 26,7)"
+    ],
+    "answer": 3,
+    "explanation": "OR = (48 × (80 − b)) / (b × 32) = 3,0 ⇒ 1,5 × (80 − b) / b = 3,0 ⇒ 80 − b = 2b ⇒ 3b = 80 ⇒ b = 26,7 ≈ 27 người."
+  },
+  {
+    "id": "b6-39",
+    "lesson": 6,
+    "source": "exam",
+    "type": "case",
+    "question": "Vì sao khi nghiên cứu yếu tố nguy cơ của một bệnh hiếm bằng phương pháp bệnh chứng, người ta thường chọn tỷ lệ Bệnh : Chứng là 1 : 2 đến 1 : 4 chứ ít khi chọn 1 : 20?",
+    "options": [
+      "Vì tăng số chứng giúp tăng lực thống kê khi số ca bệnh bị giới hạn, nhưng vượt quá tỷ lệ 1 : 4 thì độ tăng lực mẫu không còn đáng kể mà lại tốn rất nhiều công sức thu thập",
+      "Vì tỷ lệ 1 : 20 làm cho OR đổi dấu thành âm",
+      "Vì công thức OR = ad/bc không áp dụng được nếu d > 4a",
+      "Vì mỗi bệnh nhân chỉ được phép ghép với tối đa 1 người chứng"
+    ],
+    "answer": 0,
+    "explanation": "Tỷ lệ 1 : 2 đến 1 : 4 là ngưỡng tối ưu kinh tế – thống kê cho bệnh hiếm (Trang 89)."
+  },
+  {
+    "id": "b6-40",
+    "lesson": 6,
+    "source": "exam",
+    "type": "case",
+    "question": "Trong nghiên cứu bệnh chứng về yếu tố nguy cơ ung thư vú ở phụ nữ, một học viên định đưa cả nam giới vào nhóm chứng để tăng cỡ mẫu. Sai lầm này vi phạm nguyên tắc nào trong chọn nhóm chứng?",
+    "options": [
+      "Hiệu ứng Hawthorne",
+      "Nguyên tắc cốt lõi chọn nhóm chứng (cùng tiêu chí đưa vào/loại ra và phải có nguy cơ mắc bệnh nghiên cứu: nam giới hầu như không thuộc quần thể nguy cơ tương đương của phụ nữ và không thỏa tiêu chí hợp lệ)",
+      "Mất dấu theo dõi > 10%",
+      "Sai lệch do dùng chứng dân số chung"
+    ],
+    "answer": 1,
+    "explanation": "Trang 87–88: Cả nhóm bệnh và nhóm chứng phải thỏa mãn tiêu chí hợp lệ (khả năng phơi nhiễm & khả năng mắc bệnh nghiên cứu trong quần thể nguồn)."
+  },
+  {
+    "id": "b6-41",
+    "lesson": 6,
+    "source": "exam",
+    "type": "method",
+    "question": "Khi muốn nghiên cứu xem một loại bệnh mới có liên quan đến 15 yếu tố phơi nhiễm tiềm tàng khác nhau (ăn uống, thuốc men, nghề nghiệp, di truyền, môi trường sống) trong thời gian chỉ 6 tháng với kinh phí hạn chế, thiết kế nào khả thi nhất?",
+    "options": [
+      "Thử nghiệm thực địa 10 năm",
+      "Nghiên cứu thuần tập tiến cứu",
+      "Nghiên cứu bệnh chứng",
+      "Thử nghiệm lâm sàng mù đôi"
+    ],
+    "answer": 2,
+    "explanation": "Ưu điểm trang 91: Nghiên cứu bệnh chứng thực hiện nhanh, ít tốn kém và cho phép khảo sát CÙNG LÚC NHIỀU NGUYÊN NHÂN (phơi nhiễm) cho 1 bệnh."
+  },
+  {
+    "id": "b6-42",
+    "lesson": 6,
+    "source": "exam",
+    "type": "case",
+    "question": "Nếu tỷ lệ phơi nhiễm thật sự trong dân số rất thấp (ví dụ chỉ 0,1% dân số từng tiếp xúc với hóa chất Z), vì sao nghiên cứu bệnh chứng KHÔNG phải là thiết kế tối ưu để đánh giá tác hại của hóa chất Z?",
+    "options": [
+      "Vì bệnh chứng chỉ nghiên cứu được hóa chất Z ở động vật",
+      "Vì hóa chất Z luôn gây sai lệch hồi tưởng dương tính",
+      "Vì bệnh chứng không tính được OR",
+      "Vì với phơi nhiễm cực hiếm, hầu như tất cả ca bệnh lẫn ca chứng chọn được đều không có phơi nhiễm hóa chất Z (ô a và b gần bằng 0), nên không đủ lực thống kê; lúc này thuần tập ở nhóm đặc biệt tốt hơn"
+    ],
+    "answer": 3,
+    "explanation": "Trang 91 (Nhược điểm NC bệnh chứng): \"Không thích hợp: Phơi nhiễm hiếm\"."
+  },
+  {
+    "id": "b6-43",
+    "lesson": 6,
+    "source": "exam",
+    "type": "case",
+    "question": "Trong nghiên cứu bệnh chứng về yếu tố nguy cơ gây dị tật tim bẩm sinh, nếu chọn nhóm bệnh là tất cả các trẻ đang sống chung với dị tật tim bẩm sinh tại cộng đồng (ca hiện mắc 0–15 tuổi) thay vì các trẻ mới sinh bị dị tật (ca mới mắc), sai lệch nào dễ nảy sinh?",
+    "options": [
+      "Sai lệch sống sót (Neyman bias): những trẻ dị tật nặng tử vong sớm không còn có mặt trong nhóm hiện mắc, khiến yếu tố nguy cơ gắn với thể nặng bị đánh giá sai lệch",
+      "Ngụy biện sinh thái",
+      "Hiệu ứng placebo",
+      "Hiệu ứng công nhân khỏe mạnh"
+    ],
+    "answer": 0,
+    "explanation": "Đó là lý do trang 87 khuyên trong nghiên cứu bệnh chứng nên ưu tiên chọn ca MỚI MẮC hơn là ca hiện mắc lâu năm."
+  },
+  {
+    "id": "b6-44",
+    "lesson": 6,
+    "source": "exam",
+    "type": "calc",
+    "question": "Cho KTC 95% của một tỷ số số chênh là OR = 1,85 (95% CI: 1,20 – 2,85). Nhận định nào đúng?",
+    "options": [
+      "Cỡ mẫu quá nhỏ nên phải bác bỏ OR",
+      "Có ý nghĩa thống kê (p < 0,05) vì KTC 95% không chứa giá trị 1, đồng thời ước lượng khá chụm/tin cậy",
+      "Không có ý nghĩa thống kê vì cận dưới < 2",
+      "Là yếu tố bảo vệ vì cận trên < 3"
+    ],
+    "answer": 1,
+    "explanation": "KTC 95% [1,20 ; 2,85] nằm hoàn toàn bên phải số 1 (không chứa 1) → mối liên quan dương có ý nghĩa thống kê với p < 0,05."
+  },
+  {
+    "id": "b6-45",
+    "lesson": 6,
+    "source": "exam",
+    "type": "calc",
+    "question": "Một nghiên cứu bệnh chứng có kết quả: Bệnh nhân (n=60) có 15 người phơi nhiễm; Chứng (n=180) có 15 người phơi nhiễm. Tính OR:",
+    "options": [
+      "OR = 3,00",
+      "OR = 1,00",
+      "OR = 3,67",
+      "OR = 4,00"
+    ],
+    "answer": 2,
+    "explanation": "a = 15, c = 60 − 15 = 45; b = 15, d = 180 − 15 = 165. OR = (15 × 165) / (15 × 45) = 165 / 45 = 3,67."
+  },
+  {
+    "id": "b6-46",
+    "lesson": 6,
+    "source": "exam",
+    "type": "recall",
+    "question": "Khác biệt về mặt thống kê giữa phân tích 2 nhóm độc lập trong bệnh chứng (OR = ad/bc) và phân tích bệnh chứng ghép cặp 1:1 (OR = b/c) là gì?",
+    "options": [
+      "Ghép cặp luôn cho OR nhỏ hơn phân tích không ghép cặp",
+      "Phân tích ghép cặp không tính được trong nghiên cứu bệnh chứng",
+      "Ở ghép cặp 1:1 chỉ dùng 2 ô đồng thuận a và d để tính OR = a/d",
+      "Ở ghép cặp 1:1, đơn vị phân tích là TỪNG CẶP (bệnh–chứng) và chỉ có các cặp bất đồng phơi nhiễm (b và c) đóng góp vào ước lượng OR = b/c"
+    ],
+    "answer": 3,
+    "explanation": "Trang 129: Trong bảng 2×2 ghép cặp, a (cả 2 cùng E+) và d (cả 2 cùng E−) là các cặp tương đồng không mang thông tin khác biệt; chỉ dùng 2 ô bất đồng b và c: OR = b/c."
+  },
+  {
+    "id": "b6-47",
+    "lesson": 6,
+    "source": "exam",
+    "type": "case",
+    "question": "Để tránh sai lệch lựa chọn khi chọn chứng bệnh viện (ví dụ nghiên cứu mối liên quan giữa nghiện rượu và viêm tụy mạn), nhóm bệnh nhân nào sau đây KHÔNG NÊN được chọn làm nhóm chứng tại bệnh viện?",
+    "options": [
+      "Bệnh nhân nhập viện vì xơ gan do rượu hoặc tai nạn giao thông liên quan say rượu (vì có cùng yếu tố phơi nhiễm rượu)",
+      "Bệnh nhân gãy xương do trượt ngã tại nhà hoàn toàn tỉnh táo",
+      "Bệnh nhân phẫu thuật thoát vị bẹn hoặc đục thủy tinh thể không liên quan rượu",
+      "Bệnh nhân cắt ruột thừa cấp"
+    ],
+    "answer": 0,
+    "explanation": "Nguyên tắc trang 89: \"không chọn bệnh có cùng yếu tố PN để làm nhóm chứng\". Nếu chọn xơ gan/chấn thương do rượu làm chứng, tỷ lệ uống rượu ở nhóm chứng bị đẩy lên cao giả tạo."
+  },
+  {
+    "id": "b6-48",
+    "lesson": 6,
+    "source": "exam",
+    "type": "recall",
+    "question": "Trong nghiên cứu bệnh chứng, ta có thể trực tiếp tính được số đo nào sau đây ngay từ bảng 2×2 của mẫu nghiên cứu (khi không có dữ kiện tỷ lệ bệnh của quần thể nguồn)?",
+    "options": [
+      "Tỷ lệ mới mắc tích lũy ở nhóm phơi nhiễm (r₁)",
+      "Tỷ lệ phơi nhiễm ở nhóm bệnh P(E+|D+), tỷ lệ phơi nhiễm ở nhóm chứng P(E+|D−) và Tỷ số số chênh OR",
+      "Mật độ mới mắc (ID)",
+      "Nguy cơ quy trách dân số thực tế (PAR)"
+    ],
+    "answer": 1,
+    "explanation": "Trang 85–86: NC bệnh chứng so sánh P(E+|D+) với P(E+|D−) và tính OR = ad/bc; không tính trực tiếp được số mới mắc r₁, r₀."
+  },
+  {
+    "id": "b6-49",
+    "lesson": 6,
+    "source": "exam",
+    "type": "case",
+    "question": "Hai nghiên cứu bệnh chứng cùng tìm hiểu về ô nhiễm thuốc trừ sâu và ung thư máu ở nông dân: Nghiên cứu 1 dùng 100 ca bệnh – 100 chứng lấy ở bệnh viện với phỏng vấn trực tiếp; Nghiên cứu 2 dùng 100 ca bệnh – 300 chứng lấy từ sổ đăng ký hộ tịch địa phương và tra cứu hồ sơ hợp đồng mua thuốc bảo vệ thực vật từ 10 năm trước. Nghiên cứu nào hạn chế tốt hơn sai lệch hồi tưởng?",
+    "options": [
+      "Cả hai mắc sai lệch hồi tưởng nặng như nhau",
+      "Nghiên cứu 2 không phải bệnh chứng vì có 300 chứng",
+      "Nghiên cứu 2, vì sử dụng hồ sơ khách quan ghi chép từ trước (số liệu thứ cấp từ 10 năm trước) không phụ thuộc trí nhớ của người bệnh và người chứng",
+      "Nghiên cứu 1, vì chứng bệnh viện hỏi trực tiếp không bao giờ sai lệch"
+    ],
+    "answer": 2,
+    "explanation": "Dùng nguồn dữ liệu khách quan được ghi nhận trước khi bệnh xảy ra (sổ sách, hồ sơ) giúp tránh hoàn toàn sai lệch hồi tưởng từ trí nhớ chủ quan."
+  },
+  {
+    "id": "b6-50",
+    "lesson": 6,
+    "source": "exam",
+    "type": "calc",
+    "question": "Áp dụng công thức cỡ mẫu bệnh chứng (Trang 94): Nếu tỷ lệ phơi nhiễm ở nhóm chứng p₀ = 0,25 và OR kỳ vọng = 3,0, hãy tính tỷ lệ phơi nhiễm dự kiến ở nhóm bệnh p₁:",
+    "options": [
+      "p₁ = 0,60 (60%)",
+      "p₁ = 0,75 (75%)",
+      "p₁ = 0,33 (33%)",
+      "p₁ = 0,50 (50%)"
+    ],
+    "answer": 3,
+    "explanation": "p₁ = (p₀ × OR) / [1 + p₀(OR − 1)] = (0,25 × 3) / [1 + 0,25×(3 − 1)] = 0,75 / (1 + 0,50) = 0,75 / 1,50 = 0,50 (50%)."
   },
   {
     "id": "b7-01",
@@ -1028,10 +1628,10 @@ export const QUESTIONS_PART_2 = [
     "type": "method",
     "question": "Phân biệt ba loại nghiên cứu can thiệp (Trang 97): Nghiên cứu đánh giá một loại vaccine mới trên nhóm NGƯỜI KHỎE MẠNH ngoài cộng đồng để dự phòng bệnh thuộc loại nào?",
     "options": [
-      "Can thiệp cộng đồng (Community intervention)",
-      "Thử nghiệm thực địa (Field trial)",
       "Nghiên cứu thuần tập",
-      "Thử nghiệm lâm sàng (Clinical trial)"
+      "Thử nghiệm thực địa (Field trial)",
+      "Thử nghiệm lâm sàng (Clinical trial)",
+      "Can thiệp cộng đồng (Community intervention)"
     ],
     "answer": 1,
     "explanation": "Trang 97: Thử nghiệm lâm sàng làm trên BỆNH NHÂN (điều trị/dự phòng biến chứng); Thử nghiệm thực địa làm trên NGƯỜI KHỎE (dự phòng mắc bệnh mới, như thử vaccine); Can thiệp cộng đồng tác động cả cộng đồng (như fluor hóa nước)."
@@ -1043,10 +1643,10 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Về Y đức trong nghiên cứu can thiệp (Trang 96): Nhóm so sánh chỉ được phép sử dụng giả dược (Placebo) trong điều kiện nào? Và vì sao thử nghiệm \"β-blocker Heart Attack Trial\" phải ngưng trước thời hạn sau 9 tháng (R_β : R_so sánh = 0,29; p = 0,005)?",
     "options": [
+      "Dùng placebo cho cả bệnh ung thư giai đoạn cuối dù đã có thuốc đặc hiệu",
       "Không bao giờ được phép ngưng nghiên cứu trước thời hạn dù thuốc mới gây hại",
-      "Dùng placebo bất cứ lúc nào để tiết kiệm chi phí; ngưng vì hết kinh phí",
       "Chỉ dùng placebo khi chưa có phác đồ chuẩn nào có hiệu lực và bệnh không quá nguy hiểm; phải ngưng nghiên cứu sớm khi kết quả giữa kỳ cho thấy biện pháp can thiệp \"quá tốt\" (làm giảm rõ rệt tử vong, phi đạo đức nếu tiếp tục giữ nhóm chứng) hoặc \"quá nguy hiểm\"",
-      "Dùng placebo cho cả bệnh ung thư giai đoạn cuối dù đã có thuốc đặc hiệu"
+      "Dùng placebo bất cứ lúc nào để tiết kiệm chi phí; ngưng vì hết kinh phí"
     ],
     "answer": 2,
     "explanation": "Trang 96: Placebo chỉ dùng khi chưa có phác đồ có hiệu lực & bệnh không quá nguy hiểm. Thử nghiệm phải dừng sớm khi kết quả quá tốt (β-blocker giảm 71% tử vong, p=0,005) hoặc quá nguy hiểm."
@@ -1074,9 +1674,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Trong nghiên cứu can thiệp, phân biệt Làm mù đơn – Làm mù đôi – Làm mù ba theo bảng trang 106:",
     "options": [
       "Mù đơn: Bệnh nhân không biết; Mù đôi: Bệnh nhân + Bác sĩ điều trị không biết; Mù ba: Bệnh nhân + Bác sĩ điều trị + Người xử lý số liệu đều không biết",
-      "Mù đôi: Bệnh nhân + Người xử lý số liệu không biết, còn Bác sĩ biết",
       "Mù ba là không phân bổ ngẫu nhiên",
-      "Mù đơn: Bác sĩ không biết; Mù đôi: Bệnh nhân không biết; Mù ba: Giám đốc bệnh viện không biết"
+      "Mù đơn: Bác sĩ không biết; Mù đôi: Bệnh nhân không biết; Mù ba: Giám đốc bệnh viện không biết",
+      "Mù đôi: Bệnh nhân + Người xử lý số liệu không biết, còn Bác sĩ biết"
     ],
     "answer": 0,
     "explanation": "Bảng trang 106: Mù đơn (Bệnh nhân); Mù đôi (Bệnh nhân + BS điều trị); Mù ba (Bệnh nhân + BS điều trị + Người xử lý số liệu)."
@@ -1088,10 +1688,10 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Vai trò quan trọng nhất của \"Phân bổ ngẫu nhiên\" (Randomization) trong thử nghiệm lâm sàng là gì? (Trang 103 & 128)",
     "options": [
-      "Đảm bảo 100% bệnh nhân tuân thủ điều trị suốt thử nghiệm",
+      "Thay thế hoàn toàn việc cần nhóm đối chứng",
       "Đảm bảo mọi đối tượng có cơ hội như nhau, không tiên đoán được phác đồ tiếp theo, loại bỏ sai lệch lựa chọn và phân bố đều CẢ những yếu tố nhiễu tiềm ẩn chưa biết giữa các nhóm",
-      "Loại bỏ hoàn toàn sai số cơ hội khi cỡ mẫu rất nhỏ (n = 10)",
-      "Thay thế hoàn toàn việc cần nhóm đối chứng"
+      "Đảm bảo 100% bệnh nhân tuân thủ điều trị suốt thử nghiệm",
+      "Loại bỏ hoàn toàn sai số cơ hội khi cỡ mẫu rất nhỏ (n = 10)"
     ],
     "answer": 1,
     "explanation": "Trang 103 & 128: Phân bổ ngẫu nhiên là cách tốt nhất kiểm soát nhiễu (kể cả nhiễu không nhận ra/không đo lường được) và loại bỏ sai lệch lựa chọn."
@@ -1118,9 +1718,9 @@ export const QUESTIONS_PART_2 = [
     "type": "calc",
     "question": "Bài tập bài giảng (Trang 100 - Vấn đề thuốc A và B): Thuốc A có tỷ lệ khỏi 30% (0,30). Muốn phát hiện sự khác biệt nếu thuốc B đạt tỷ lệ khỏi ≥ 40% (0,40) với α = 0,05 và β = 0,05 (tra bảng F = 13,0), cỡ mẫu cần thiết của mỗi nhóm là bao nhiêu? Và nếu thuốc B chỉ đạt ≥ 35% thì cần bao nhiêu?",
     "options": [
-      "Với p_B = 40%: n = 473/nhóm ; Với p_B = 35%: n = 1.840/nhóm",
       "Với p_B = 40%: n = 356/nhóm ; Với p_B = 35%: n = 1.383/nhóm",
       "Với p_B = 40%: n = 263/nhóm ; Với p_B = 35%: n = 585/nhóm",
+      "Với p_B = 40%: n = 473/nhóm ; Với p_B = 35%: n = 1.840/nhóm",
       "Với p_B = 40%: n = 585/nhóm ; Với p_B = 35%: n = 2.275/nhóm"
     ],
     "answer": 3,
@@ -1134,9 +1734,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Bài tập bài giảng (Trang 101 - Cỡ mẫu biến liên tục): Thuốc hạ áp mới A hạ huyết áp tâm thu mạnh hơn thuốc cũ B là 10 mmHg, độ lệch chuẩn SD = 15 mmHg, α = 0,05 và β = 0,10 (F(α,β) = 10,5). Cỡ mẫu cần cho MỖI NHÓM là:",
     "options": [
       "n = 48",
+      "n = 96",
       "n = 263",
-      "n = 24",
-      "n = 96"
+      "n = 24"
     ],
     "answer": 0,
     "explanation": "n = 2·SD² / (x̄₁ − x̄₂)² × F(α,β) = 2 × 15² / 10² × 10,5 = 450 / 100 × 10,5 = 4,5 × 10,5 = 47,25 ≈ 48 người cho mỗi nhóm."
@@ -1163,10 +1763,10 @@ export const QUESTIONS_PART_2 = [
     "type": "calc",
     "question": "Bài tập bài giảng (Trang 109): Trong thử nghiệm lâm sàng pha 3 đánh giá Remdesivir điều trị COVID-19: Nhóm điều trị bằng Remdesivir có tỷ lệ tử vong 6,7%; Nhóm dùng giả dược có tỷ lệ tử vong 11,9%. Tính RR, ARR, RRR và NNT:",
     "options": [
-      "RR = 0,563 ; ARR = 43,7% ; RRR = 5,2% ; NNT = 8",
       "RR = 0,437 ; ARR = 6,7% ; RRR = 11,9% ; NNT = 15",
+      "RR = 1,78 ; ARR = 5,2% ; RRR = 56,3% ; NNT = 12,5",
       "RR = 0,563 ; ARR = 5,2% (0,052) ; RRR = 43,7% ; NNT ≈ 19,2 (cần điều trị 20 người)",
-      "RR = 1,78 ; ARR = 5,2% ; RRR = 56,3% ; NNT = 12,5"
+      "RR = 0,563 ; ARR = 43,7% ; RRR = 5,2% ; NNT = 8"
     ],
     "answer": 2,
     "explanation": "RR = R₁/R₀ = 6,7 / 11,9 = 0,563. ARR = R₀ − R₁ = 11,9% − 6,7% = 5,2% (0,052). RRR = 1 − RR = 1 − 0,563 = 43,7%. NNT = 1 / ARR = 1 / 0,052 = 19,23 → cần điều trị ~20 bệnh nhân bằng Remdesivir để giảm được 1 ca tử vong."
@@ -1178,9 +1778,9 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Trong mô hình \"Bánh nguyên nhân của Rothman\" (Rothman’s Causal Pies – Trang 112–113), phát biểu nào ĐÚNG về Nguyên nhân cần, Nguyên nhân đủ và Nguyên nhân thành phần?",
     "options": [
+      "Bắt buộc phải tìm ra hết mọi nguyên nhân thành phần và cơ chế phân tử sâu xa mới được tiến hành phòng ngừa",
       "Nguyên nhân thành phần là yếu tố một mình nó chắc chắn gây ra bệnh",
       "Nguyên nhân đủ giống nhau hoàn toàn ở mọi bệnh nhân mắc cùng một bệnh",
-      "Bắt buộc phải tìm ra hết mọi nguyên nhân thành phần và cơ chế phân tử sâu xa mới được tiến hành phòng ngừa",
       "Nguyên nhân cần là yếu tố luôn xuất hiện ở TẤT CẢ các ca bệnh (không có nó, bệnh không phát triển, VD trực khuẩn lao, virus dại); Nguyên nhân đủ là 1 hoặc phối hợp yếu tố mà hễ có đủ tập hợp đó thì bệnh CHẮC CHẮN xảy ra"
     ],
     "answer": 3,
@@ -1208,10 +1808,10 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "So sánh sự khác biệt cốt lõi giữa Sai số do cơ hội (Chance) và Sai lệch (Bias) (Trang 121–124):",
     "options": [
-      "Sai lệch có thể kiểm soát bằng cách tính giá trị p và khoảng tin cậy",
-      "Tăng cỡ mẫu giúp giảm sai số cơ hội, nhưng KHÔNG giảm được sai lệch hệ thống (Bias); Cơ hội làm kết quả kém tin cậy (thiếu precision), còn Sai lệch làm kết quả không đúng (thiếu accuracy)",
       "Sai số cơ hội nghiêm trọng hơn sai lệch vì không áp dụng được thống kê",
-      "Tăng cỡ mẫu triệt tiêu được cả cơ hội lẫn sai lệch"
+      "Tăng cỡ mẫu giúp giảm sai số cơ hội, nhưng KHÔNG giảm được sai lệch hệ thống (Bias); Cơ hội làm kết quả kém tin cậy (thiếu precision), còn Sai lệch làm kết quả không đúng (thiếu accuracy)",
+      "Tăng cỡ mẫu triệt tiêu được cả cơ hội lẫn sai lệch",
+      "Sai lệch có thể kiểm soát bằng cách tính giá trị p và khoảng tin cậy"
     ],
     "answer": 1,
     "explanation": "Trang 121 & 124: Sai số cơ hội là sai số ngẫu nhiên (giảm khi tăng cỡ mẫu, đánh giá bằng KTC 95% và p). Sai lệch là sai số hệ thống, tăng cỡ mẫu không giảm được Bias và làm lệch giá trị thật."
@@ -1223,10 +1823,10 @@ export const QUESTIONS_PART_2 = [
     "type": "case",
     "question": "Đọc biểu đồ Khoảng tin cậy 95% trên thang lợi ích/tác hại lâm sàng (vùng lợi ích đáng kể RR < 0,9; vùng tác hại đáng kể RR > 1,1 – Trang 117–119): Trong thử nghiệm thuốc mới Glitazone (A) so với Metformin (B) trên kết cục suy tim, 95% CI là [1,1 ; 1,2]; còn trong thử nghiệm Gemcitabine + Cisplatin (A) so với Gemcitabine (B) trên tử vong 5 năm, 95% CI là [0,9 ; 1,3]. Diễn giải nào đúng?",
     "options": [
+      "Gemcitabine+Cisplatin tốt hơn rõ rệt vì cận dưới là 0,9",
       "Glitazone không có ý nghĩa thống kê vì khoảng tin cậy hẹp",
-      "Cả hai thuốc đều an toàn vì không vượt quá 1,5",
       "Glitazone tăng nguy cơ suy tim có ý nghĩa thống kê và đáng kể lâm sàng (ít nhất 10%); Gemcitabine+Cisplatin tuy không có ý nghĩa thống kê (chứa 1) nhưng KTC quá rộng vươn tới vùng tăng tử vong 30% nên chưa thể khuyến nghị",
-      "Gemcitabine+Cisplatin tốt hơn rõ rệt vì cận dưới là 0,9"
+      "Cả hai thuốc đều an toàn vì không vượt quá 1,5"
     ],
     "answer": 2,
     "explanation": "Trang 118–119: KTC [1,1 ; 1,2] nằm hoàn toàn > 1 và ≥ ngưỡng tác hại 1,1 (p < 0,05, ngừng/hạn chế Glitazone). KTC [0,9 ; 1,3] chứa 1 nên chưa ý nghĩa thống kê, nhưng bao phủ khả năng tăng nguy cơ tử vong 30% nên không khuyến nghị dùng."
@@ -1254,9 +1854,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Ba tiêu chuẩn bắt buộc để một biến C được xem là YẾU TỐ GÂY NHIỄU (Confounder – Trang 125) là gì?",
     "options": [
       "(1) Phải là yếu tố nguy cơ của bệnh D; (2) Có liên quan đến phơi nhiễm E nhưng không phụ thuộc E; (3) KHÔNG phải là yếu tố trung gian nằm trên con đường nhân quả giữa E và D",
-      "(1) Chỉ xuất hiện ở nhóm chứng; (2) Không liên quan đến phơi nhiễm; (3) Làm sai lệch giảm về 0",
       "Bất kỳ biến số nào có mặt trong bảng câu hỏi đều là yếu tố gây nhiễu",
-      "(1) Là yếu tố trung gian giữa E và D; (2) Không liên quan đến bệnh; (3) Biến mất khi tăng cỡ mẫu"
+      "(1) Là yếu tố trung gian giữa E và D; (2) Không liên quan đến bệnh; (3) Biến mất khi tăng cỡ mẫu",
+      "(1) Chỉ xuất hiện ở nhóm chứng; (2) Không liên quan đến phơi nhiễm; (3) Làm sai lệch giảm về 0"
     ],
     "answer": 0,
     "explanation": "Trang 125 & 81: Yếu tố nhiễu C phải liên quan đến cả D (là YTNC của D) và E, nhưng KHÔNG nằm trên đường nhân quả E → C → D (tức không phải biến trung gian)."
@@ -1268,10 +1868,10 @@ export const QUESTIONS_PART_2 = [
     "type": "case",
     "question": "Ví dụ bài giảng (Trang 126): Một nghiên cứu cho thấy nhóm máu O có liên quan ung thư vú (RR = 2,04). Xét xem \"Giới tính\" có phải là yếu tố gây nhiễu giữa nhóm máu O và ung thư vú không?",
     "options": [
-      "Không xác định được nếu không phân bổ ngẫu nhiên giới tính",
+      "Có, vì nhóm máu O quyết định giới tính",
       "Không, vì tuy Giới tính liên quan đến K vú, nhưng KHÔNG có sự khác biệt tỷ lệ nhóm máu O giữa nam và nữ (không liên quan phơi nhiễm)",
-      "Có, vì ung thư vú chủ yếu gặp ở phụ nữ",
-      "Có, vì nhóm máu O quyết định giới tính"
+      "Không xác định được nếu không phân bổ ngẫu nhiên giới tính",
+      "Có, vì ung thư vú chủ yếu gặp ở phụ nữ"
     ],
     "answer": 1,
     "explanation": "Trang 126: Giới nữ là YTNC của K vú (Có), nhưng tỷ lệ nhóm máu O ở nam và nữ không khác nhau (Không liên quan phơi nhiễm) → Giới KHÔNG phải yếu tố nhiễu!"
@@ -1321,9 +1921,9 @@ export const QUESTIONS_PART_2 = [
     "type": "calc",
     "question": "Trong thiết kế ghép cặp (Matched case-control – Trang 129), bảng 2×2 ghép cặp giữa Nhóm bệnh và Nhóm chứng ghi nhận: a = 2 cặp (cả bệnh và chứng đều E+), b = 5 cặp (Bệnh E+, Chứng E−), c = 1 cặp (Bệnh E−, Chứng E+), d = 2 cặp (cả hai đều E−). Tính OR ghép cặp:",
     "options": [
-      "OR = c / b = 1 / 5 = 0,2",
       "OR = (2+5)/(1+2) = 2,33",
       "OR = (2×2)/(5×1) = 0,8",
+      "OR = c / b = 1 / 5 = 0,2",
       "OR = b / c = 5 / 1 = 5,0"
     ],
     "answer": 3,
@@ -1337,9 +1937,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Khi muốn kiểm soát ĐỒNG THỜI nhiều biến gây nhiễu (ví dụ giới 2 mức, tuổi 5 mức, hút thuốc 3 mức, BMI 4 mức = 96 tầng làm phân tầng bị mẫu nhỏ), phương pháp phân tích số liệu nào được ưu tiên sử dụng và tương ứng loại biến kết cuộc nào? (Trang 130)",
     "options": [
       "Phân tích đa biến: Biến kết cuộc nhị phân dùng Hồi quy logistic (Logistic regression); Biến kết cuộc liên tục dùng Hồi quy tuyến tính (Linear regression)",
+      "Bắt buộc quay lại làm lại thiết kế ghép cặp cho cả 4 biến",
       "Dùng chuẩn hóa trực tiếp cho cả 96 tầng",
-      "Chỉ dùng phương pháp hạn chế chọn 1 nhóm duy nhất",
-      "Bắt buộc quay lại làm lại thiết kế ghép cặp cho cả 4 biến"
+      "Chỉ dùng phương pháp hạn chế chọn 1 nhóm duy nhất"
     ],
     "answer": 0,
     "explanation": "Trang 130: Phân tầng bất lợi khi kiểm soát nhiều biến nhiễu (cỡ mẫu mỗi tầng quá nhỏ). Phân tích đa biến khắc phục điểm này: biến kết cuộc nhị phân → Logistic regression; biến kết cuộc liên tục → Linear regression."
@@ -1366,10 +1966,10 @@ export const QUESTIONS_PART_2 = [
     "type": "case",
     "question": "Bảng số liệu tỷ lệ giảm thính lực tăng dần theo cả Mức ồn trung bình (từ < 80 dB tăng lên 115 dB) và Thời gian phơi nhiễm (5 năm → 10 năm → 40 năm: ở mức 100 dB là 12% → 29% → 41% – Trang 133) minh họa tiêu chí nào của Bradford Hill?",
     "options": [
-      "Tính tương tự",
       "Sự hợp lý về khía cạnh sinh học",
+      "Tính đặc hiệu",
       "Mối liên quan liều lượng – đáp ứng (Dose-response relationship)",
-      "Tính đặc hiệu"
+      "Tính tương tự"
     ],
     "answer": 2,
     "explanation": "Trang 133: Nguy cơ giảm thính lực tăng tỷ lệ thuận theo cường độ (dB) và thời gian tiếp xúc (năm) → Tiêu chí số 4: Mối liên quan liều lượng – đáp ứng."
@@ -1381,9 +1981,9 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Trong 9 tiêu chí Bradford Hill, tiêu chí \"Tính đặc hiệu\" (một nguyên nhân chỉ dẫn đến một kết cục bệnh duy nhất) có giá trị như thế nào đối với các bệnh không lây mạn tính? (Trang 134)",
     "options": [
+      "Là tiêu chí bắt buộc phải thỏa mãn để chứng minh thuốc lá gây K phổi",
       "Chỉ áp dụng trong định đề Koch",
       "Rất hữu ích cho bệnh không lây mạn tính",
-      "Là tiêu chí bắt buộc phải thỏa mãn để chứng minh thuốc lá gây K phổi",
       "Có giá trị cao với bệnh truyền nhiễm đơn tác nhân, nhưng rất hạn chế đối với bệnh không lây mạn tính đa nguyên nhân (như thuốc lá gây cả K phổi, BMV, COPD...)"
     ],
     "answer": 3,
@@ -1411,10 +2011,10 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Cấu trúc câu hỏi nghiên cứu can thiệp chuẩn PICO (Trang 98) gồm bốn thành tố nào?",
     "options": [
-      "Person – Place – Period – Prevention",
-      "Population/Patient – Intervention – Comparison/Control – Outcome",
       "Power – Intention – Criteria – Observation",
-      "Prevalence – Incidence – Confounder – Odds"
+      "Population/Patient – Intervention – Comparison/Control – Outcome",
+      "Prevalence – Incidence – Confounder – Odds",
+      "Person – Place – Period – Prevention"
     ],
     "answer": 1,
     "explanation": "Trang 98: P (Population/Patient/Problem), I (Intervention), C (Comparison/Control), O (Outcome)."
@@ -1426,10 +2026,10 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Khi ghép cặp để kiểm soát yếu tố gây nhiễu (ví dụ ghép cặp 1:1 theo tuổi và giới trong nghiên cứu bệnh chứng – Trang 129), nhược điểm của phương pháp này là gì?",
     "options": [
+      "Luôn làm tăng sai số ngẫu nhiên lên gấp đôi",
       "Chỉ áp dụng được cho biến kết cuộc liên tục",
-      "Không thể tính được OR bằng công thức b/c",
       "Tốn kém kinh phí và thời gian, khó đạt cỡ mẫu, và KHÔNG thể đánh giá được tác động của chính yếu tố đã đem ra ghép cặp (vì đã bị loại trừ)",
-      "Luôn làm tăng sai số ngẫu nhiên lên gấp đôi"
+      "Không thể tính được OR bằng công thức b/c"
     ],
     "answer": 2,
     "explanation": "Trang 129: Khi đã ghép cặp theo tuổi/giới thì tỷ lệ tuổi/giới ở nhóm bệnh và chứng giống nhau hoàn toàn, nên không còn đánh giá được vai trò của tuổi/giới đối với bệnh nữa."
@@ -1457,9 +2057,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Bài tập trang 116 (Ước lượng khoảng): Khảo sát 400 trẻ sơ sinh ở Đắk Lắk thu được cân nặng trung bình x̄ = 3.121 g và độ lệch chuẩn SD = 435 g. Khoảng tin cậy 95% của cân nặng trung bình (95% CI = x̄ ± 1,96·SD/√n) là bao nhiêu?",
     "options": [
       "3.078 – 3.164 g",
-      "3.100 – 3.142 g",
       "2.900 – 3.342 g",
-      "2.686 – 3.556 g"
+      "2.686 – 3.556 g",
+      "3.100 – 3.142 g"
     ],
     "answer": 0,
     "explanation": "SE = 435 / √400 = 435 / 20 = 21,75 g. Sai số biên = 1,96 × 21,75 = 42,63 ≈ 43 g. 95% CI = 3.121 ± 43 = [3.078 ; 3.164] g (khớp chính xác slide trang 116)."
@@ -1471,13 +2071,313 @@ export const QUESTIONS_PART_2 = [
     "type": "case",
     "question": "Trong nghiên cứu kiểm định giả thuyết, nếu nhà nghiên cứu mắc sai lầm loại I (α) và sai lầm loại II (β) thì ý nghĩa tương ứng của chúng là gì? (Trang 99)",
     "options": [
-      "Power là xác suất chấp nhận H₀ sai",
+      "Sai lầm α là lỗi nhập liệu; Sai lầm β là mất dấu theo dõi",
       "Sai lầm α: \"nói CÓ khác biệt khi thực tế KHÔNG có\" (ngưỡng thường ≤ 0,05); Sai lầm β: \"nói KHÔNG có khác biệt khi thực tế CÓ\" (ngưỡng thường ≤ 0,20; Power 1−β = nói có khi có)",
-      "Sai lầm α: nói không khi có; Sai lầm β: nói có khi không",
-      "Sai lầm α là lỗi nhập liệu; Sai lầm β là mất dấu theo dõi"
+      "Power là xác suất chấp nhận H₀ sai",
+      "Sai lầm α: nói không khi có; Sai lầm β: nói có khi không"
     ],
     "answer": 1,
     "explanation": "Bảng trang 99: α = nói có khi thực tế không ≠ (dương tính giả); β = nói không khi thực tế có ≠ (âm tính giả); Power (1−β) = nói có khi thực tế có ≠."
+  },
+  {
+    "id": "b7-31",
+    "lesson": 7,
+    "source": "slide",
+    "type": "recall",
+    "question": "Kỹ thuật \"Block chuyển vị ngẫu nhiên\" (Random permuted block – Trang 102–103) với cỡ block = 4 có 6 hoán vị (AABB, ABAB, ABBA, BBAA, BABA, BAAB) mang lại lợi ích đặc biệt nào so với tung đồng xu đơn thuần?",
+    "options": [
+      "Cho phép bác sĩ biết trước bệnh nhân tiếp theo chắc chắn uống thuốc gì ở đầu block",
+      "Loại bỏ hoàn toàn nhu cầu dùng giả dược",
+      "Đảm bảo số lượng bệnh nhân phân bổ vào hai nhóm A và B luôn cân bằng ở từng chặng 4 người (và tổng cỡ mẫu cuối cùng bằng nhau) mà vẫn giữ tính ngẫu nhiên theo thứ tự bảng số",
+      "Không cần kiểm tra sự đồng ý của bệnh nhân"
+    ],
+    "answer": 2,
+    "explanation": "Trang 102–103: Random permuted block giúp cân bằng kích thước 2 nhóm liên tục trong suốt quá trình thu tuyển, đồng thời tránh lệch cỡ mẫu khi dừng thử nghiệm sớm."
+  },
+  {
+    "id": "b7-32",
+    "lesson": 7,
+    "source": "slide",
+    "type": "case",
+    "question": "Nghiên cứu thử nghiệm lâm sàng so sánh điều trị viêm phổi nhẹ trẻ em bằng Amoxicillin 3 ngày và 5 ngày (Trang 106–107) cho kết quả: Khỏi bệnh ngày 5 là 89,5% (3 ngày) vs 89,9% (5 ngày), p > 0,05; Tái phát sau ngày 5 là 5,3% vs 4,4%, p > 0,05. Hai nhóm tương đồng về tuổi, cân nặng, triệu chứng ban đầu. Kết luận lâm sàng rút ra là:",
+    "options": [
+      "Nghiên cứu thất bại vì các đặc tính mẫu ban đầu giống nhau",
+      "Không nên dùng Amoxicillin cho trẻ em",
+      "Phác đồ 5 ngày hiệu quả vượt trội hẳn với p < 0,001",
+      "Phác đồ Amoxicillin 3 ngày có hiệu quả tương đương phác đồ 5 ngày trong điều trị viêm phổi nhẹ trẻ em (chưa có sự khác biệt có ý nghĩa thống kê)"
+    ],
+    "answer": 3,
+    "explanation": "Các đặc tính nền giống nhau (nhờ phân bổ ngẫu nhiên tốt) và kết quả p > 0,05 ở cả tỷ lệ khỏi lẫn tái phát cho thấy phác đồ 3 ngày tương đương 5 ngày."
+  },
+  {
+    "id": "b7-33",
+    "lesson": 7,
+    "source": "slide",
+    "type": "case",
+    "question": "Trong nghiên cứu Aspirin Myocardial Infarction Study (Trang 105): Tỷ lệ biến cố tác dụng phụ viêm loét dạ dày ở nhóm dùng Aspirin (ASA) là 23,7% và ở nhóm Placebo là 14,9%. Số đo AR = 8,8% nói lên điều gì?",
+    "options": [
+      "Trong số những người dùng Aspirin, có thêm 8,8% (8,8 ca trên 100 người dùng) bị viêm loét dạ dày là thực sự quy kết cho tác dụng phụ của Aspirin so với nhóm giả dược",
+      "Đây là số đo độ mạnh RR",
+      "8,8% bệnh nhân không uống Aspirin bị loét dạ dày",
+      "Aspirin làm giảm 8,8% nguy cơ loét dạ dày"
+    ],
+    "answer": 0,
+    "explanation": "Trang 105: AR = 23,7% − 14,9% = 8,8% phản ánh nguy cơ tác dụng phụ (biến cố bất lợi) gia tăng quy kết cho thuốc Aspirin (giúp đo lường cả kết quả không mong đợi như trang 104 nêu)."
+  },
+  {
+    "id": "b7-34",
+    "lesson": 7,
+    "source": "slide",
+    "type": "recall",
+    "question": "Phân biệt hai hiệu ứng tâm lý–quan sát trong thu thập số liệu nghiên cứu can thiệp (Trang 104): \"Hiệu ứng Rosenthal\" và \"Hiệu ứng Hawthorne\" khác nhau ở đối tượng nào bị tác động?",
+    "options": [
+      "Hiệu ứng Rosenthal xảy ra ở bệnh nhân; Hiệu ứng Hawthorne chỉ xảy ra trên chuột thí nghiệm",
+      "Hiệu ứng Rosenthal là kỳ vọng của NGƯỜI NGHIÊN CỨU ảnh hưởng lên kết quả/đánh giá (ví dụ chuột thông minh vs chuột đần độn); Hiệu ứng Hawthorne là ĐỐI TƯỢNG THAM GIA thay đổi hành vi/tâm lý chỉ vì biết mình đang được quan tâm theo dõi (liên quan placebo effect)",
+      "Cả hai đều là lỗi sai của máy xét nghiệm",
+      "Làm mù đơn kiểm soát tốt hơn làm mù ba đối với hiệu ứng Rosenthal"
+    ],
+    "answer": 1,
+    "explanation": "Trang 104: Rosenthal (người đánh giá/nghiên cứu kỳ vọng thiên lệch); Hawthorne (người tham gia thay đổi đáp ứng khi được quan tâm theo dõi)."
+  },
+  {
+    "id": "b7-35",
+    "lesson": 7,
+    "source": "slide",
+    "type": "case",
+    "question": "Trong sơ đồ phân tích \"Lưu ý: không tuân thủ\" (Trang 107): Ban đầu phân bổ ngẫu nhiên 100 người vào nhóm thuốc và 100 người vào nhóm chứng; sau đó có 10 người ở nhóm chứng tự ý bỏ/không tuân thủ. Phân tích theo ITT (Intention-To-Treat) và PP (Per-Protocol) sẽ dùng mẫu số hai nhóm lần lượt là:",
+    "options": [
+      "ITT: 110 và 90 ; PP: 100 và 100",
+      "Cả hai đều dùng 90 và 90",
+      "ITT: 100 và 100 ; PP: 100 và 90",
+      "ITT: 100 và 90 ; PP: 100 và 100"
+    ],
+    "answer": 2,
+    "explanation": "Trang 107: Đáp án A (100 – 100) là ITT (phân tích theo chủ định điều trị ban đầu); Đáp án B (100 – 90) là PP (chỉ tính những người tuân thủ đúng đề cương)."
+  },
+  {
+    "id": "b7-36",
+    "lesson": 7,
+    "source": "slide",
+    "type": "case",
+    "question": "Đọc biểu đồ KTC 95% trang 117–119: Thử nghiệm vaccine HPV so với giả dược ngăn ngừa tiền ung thư cổ tử cung cho 95% CI là [0,75 ; 0,85] (vùng lợi ích lâm sàng < 0,9); còn thử nghiệm kháng sinh mới Cefazoline so với chuẩn Cefuroxime trong phẫu thuật sạch cho 95% CI là [0,98 ; 1,12] (vùng tác hại > 1,1). Diễn giải nào đúng?",
+    "options": [
+      "Vaccine HPV không có ý nghĩa lâm sàng vì cận trên = 0,85",
+      "Cả hai đều chưa có ý nghĩa thống kê nên không khuyến nghị dùng",
+      "Cefazoline tốt hơn Cefuroxime vì cận dưới < 1",
+      "Vaccine HPV có bằng chứng mạnh mẽ giảm 15%–25% nguy cơ (p < 0,05, khuyến nghị dùng); Cefazoline không có ý nghĩa thống kê (chứa 1) nhưng KTC vượt ngưỡng tác hại > 1,1 nên thận trọng, không nên thay thế phác đồ chuẩn"
+    ],
+    "answer": 3,
+    "explanation": "Trang 117 & 119: HPV [0,75; 0,85] nằm trọn trong vùng lợi ích đáng kể (< 0,9); Cefazoline [0,98; 1,12] vừa chứa 1 vừa vượt qua ngưỡng tác hại > 1,1 nên không loại trừ tăng nhẹ nhiễm trùng."
+  },
+  {
+    "id": "b7-37",
+    "lesson": 7,
+    "source": "slide",
+    "type": "case",
+    "question": "Nghiên cứu so sánh thuốc generic Aspirin với thuốc biệt dược Aspirin (Trang 118) thu được 95% CI của RR là [0,90 ; 1,10] (nằm gọn trong khoảng tương đương giữa vùng lợi ích < 0,9 và tác hại > 1,1). Quyết định hợp lý nhất là gì?",
+    "options": [
+      "Không có sự khác biệt thống kê hay lâm sàng giữa thuốc biệt dược và generic; yếu tố chi phí là cơ sở quyết định lựa chọn (ưu tiên generic rẻ hơn)",
+      "Cần nghiên cứu thêm 100.000 bệnh nhân nữa vì khoảng tin cậy quá rộng",
+      "Biệt dược chắc chắn tốt hơn vì có giá thành cao",
+      "Loại bỏ cả hai thuốc"
+    ],
+    "answer": 0,
+    "explanation": "Trang 118: KTC hẹp nằm gọn quanh 1 [0,9; 1,1] chứng tỏ hai thuốc tương đương nhau → chi phí là yếu tố quyết định."
+  },
+  {
+    "id": "b7-38",
+    "lesson": 7,
+    "source": "slide",
+    "type": "case",
+    "question": "Ví dụ nghịch lý tử vong do tiểu đường theo mức độ lệ thuộc insulin (Trang 124–125): Số liệu thô cho thấy nhóm KHÔNG lệ thuộc insulin chết 40% (218/544) cao hơn nhóm CÓ lệ thuộc insulin chết 29% (105/358). Nhưng khi phân tầng theo tuổi: nhóm ≤ 40 tuổi chết 0% (không) vs 1% (có); nhóm > 40 tuổi chết 41% (không) vs 46% (có). Hiện tượng này chứng minh điều gì?",
+    "options": [
+      "Không cần phân tầng theo tuổi khi đánh giá bệnh tiểu đường",
+      "Tuổi là yếu tố gây nhiễu làm ĐẢO CHIỀU kết quả thô: trong cả hai tầng tuổi, nhóm lệ thuộc insulin đều có tỷ lệ chết cao hơn (1% > 0% và 46% > 41%), nhưng vì người trẻ ≤ 40 tuổi chiếm đa số ở nhóm lệ thuộc insulin nên kéo tỷ lệ chết thô xuống",
+      "Do sai lệch mất dấu theo dõi",
+      "Insulin thực sự làm giảm tỷ lệ tử vong ở mọi lứa tuổi"
+    ],
+    "answer": 1,
+    "explanation": "Đây là nghịch lý Simpson kinh điển trên trang 124–125: Tuổi gây nhiễu hoàn toàn đảo ngược chiều kết hợp thô (từ có vẻ bảo vệ thành yếu tố nguy cơ ở từng tầng)."
+  },
+  {
+    "id": "b7-39",
+    "lesson": 7,
+    "source": "slide",
+    "type": "recall",
+    "question": "Trên hình bia bắn phân biệt Cơ hội (Precision – độ chụm) và Sai lệch (Accuracy – độ đúng) ở trang 123: Nếu các phát bắn chụm sát vào một điểm nhưng lệch hẳn ra khỏi tâm hồng tâm, trường hợp này tương ứng với tình huống nào?",
+    "options": [
+      "Không có cả sai lệch lẫn cơ hội",
+      "Đạt cả độ đúng lẫn độ chụm (Accuracy and Precision)",
+      "Chỉ có độ chụm (Precision only) – ít sai số cơ hội (cỡ mẫu lớn) nhưng mắc SAI LỆCH hệ thống (Bias) cao",
+      "Chỉ có độ đúng (Accuracy only) – không bias nhưng sai số cơ hội cao"
+    ],
+    "answer": 2,
+    "explanation": "Trang 123: Hình C (Precision only) các điểm tụ sát nhau (cơ hội thấp, tin cậy cao) nhưng lệch tâm (sai lệch hệ thống cao, kết quả không đúng)."
+  },
+  {
+    "id": "b7-40",
+    "lesson": 7,
+    "source": "slide",
+    "type": "recall",
+    "question": "Bốn điều kiện trong \"Định đề Koch\" dùng để xác định nguyên nhân bệnh truyền nhiễm (như bệnh than – Trang 131) bao gồm những yêu cầu nào?",
+    "options": [
+      "Chỉ cần có RR > 2 và tính tương tự là đủ",
+      "Phải làm mù ba trên bệnh nhân",
+      "Chỉ cần phát hiện kháng thể trong máu người khỏe",
+      "Tác nhân có mặt ở mọi ca bệnh; biệt lập/nuôi cấy thuần khiết được khỏi người bệnh; gây lại bệnh đặc hiệu khi tiêm vào súc vật nhạy cảm; và phân lập lại được tác nhân từ súc vật đó"
+    ],
+    "answer": 3,
+    "explanation": "Trang 131 liệt kê đủ 4 định đề Koch. (Định đề Koch phù hợp bệnh truyền nhiễm đơn tác nhân nhưng không áp dụng được cho bệnh không lây mạn tính đa nguyên nhân)."
+  },
+  {
+    "id": "b7-41",
+    "lesson": 7,
+    "source": "exam",
+    "type": "calc",
+    "question": "Tính cỡ mẫu cho nghiên cứu can thiệp biến nhị phân dùng bảng F(α,β) (Trang 99–100): Phác đồ cũ có tỷ lệ khỏi p₁ = 60%, phác đồ mới kỳ vọng p₂ = 80%, chọn α = 0,05 và β = 0,20 (tra bảng F(0,05; 0,20) = 7,9). Cỡ mẫu cần cho MỖI NHÓM là:",
+    "options": [
+      "n = 79 bệnh nhân mỗi nhóm",
+      "n = 130 bệnh nhân mỗi nhóm",
+      "n = 64 bệnh nhân mỗi nhóm",
+      "n = 105 bệnh nhân mỗi nhóm"
+    ],
+    "answer": 0,
+    "explanation": "n = [0,60×0,40 + 0,80×0,20] / (0,80 − 0,60)² × 7,9 = (0,24 + 0,16) / 0,04 × 7,9 = 10 × 7,9 = 79 bệnh nhân mỗi nhóm."
+  },
+  {
+    "id": "b7-42",
+    "lesson": 7,
+    "source": "exam",
+    "type": "calc",
+    "question": "Tính cỡ mẫu cho nghiên cứu can thiệp biến liên tục dùng bảng F(α,β) (Trang 101): Kỳ vọng thuốc mới giảm đường huyết trung bình nhiều hơn thuốc cũ là 6 mg/dL, độ lệch chuẩn SD = 12 mg/dL, α = 0,05 và β = 0,20 (F = 7,9). Cỡ mẫu tối thiểu cho mỗi nhóm là:",
+    "options": [
+      "n = 32 người mỗi nhóm",
+      "n = 64 người mỗi nhóm",
+      "n = 48 người mỗi nhóm",
+      "n = 79 người mỗi nhóm"
+    ],
+    "answer": 1,
+    "explanation": "n = 2·SD² / (x̄₁ − x̄₂)² × F = 2 × 12² / 6² × 7,9 = 288 / 36 × 7,9 = 8 × 7,9 = 63,2 ≈ 64 người mỗi nhóm."
+  },
+  {
+    "id": "b7-43",
+    "lesson": 7,
+    "source": "exam",
+    "type": "calc",
+    "question": "Một nghiên cứu bệnh chứng ghép cặp 1:1 đánh giá phơi nhiễm E trên 60 cặp (120 người): 20 cặp cả hai cùng E+; 18 cặp Bệnh E+ / Chứng E−; 6 cặp Bệnh E− / Chứng E+; 16 cặp cả hai cùng E−. Tính tỷ số số chênh ghép cặp OR:",
+    "options": [
+      "OR = 1,25",
+      "OR = 0,33",
+      "OR = 3,0",
+      "OR = 2,40"
+    ],
+    "answer": 2,
+    "explanation": "OR ghép cặp = b / c = 18 / 6 = 3,0."
+  },
+  {
+    "id": "b7-44",
+    "lesson": 7,
+    "source": "exam",
+    "type": "calc",
+    "question": "Một thử nghiệm lâm sàng ngẫu nhiên đánh giá thuốc X phòng ngừa đột quỵ tái phát trong 3 năm: nhóm dùng thuốc X có tỷ lệ tái phát R₁ = 8%; nhóm đối chứng có tỷ lệ tái phát R₀ = 12%. Tính RR, ARR, RRR và NNT:",
+    "options": [
+      "RR = 0,67 ; ARR = 33,3% ; RRR = 4% ; NNT = 3",
+      "RR = 0,33 ; ARR = 8% ; RRR = 12% ; NNT = 12,5",
+      "RR = 1,50 ; ARR = 4% ; RRR = 66,7% ; NNT = 25",
+      "RR = 0,67 ; ARR = 4% ; RRR = 33,3% ; NNT = 25"
+    ],
+    "answer": 3,
+    "explanation": "RR = 8%/12% = 0,667 ≈ 0,67; ARR = 12% − 8% = 4% (0,04); RRR = 1 − 0,667 = 33,3%; NNT = 1/0,04 = 25 bệnh nhân."
+  },
+  {
+    "id": "b7-45",
+    "lesson": 7,
+    "source": "exam",
+    "type": "calc",
+    "question": "Từ bảng trị số F(α,β) ở trang 100, nếu tiến hành thử nghiệm lâm sàng với yêu cầu khắt khe hơn: α = 0,01 và β = 0,05 (F = 17,8), cần cỡ mẫu mỗi nhóm là bao nhiêu khi p₁ = 0,50 và p₂ = 0,70?",
+    "options": [
+      "n = 205 người mỗi nhóm",
+      "n = 121 người mỗi nhóm",
+      "n = 91 người mỗi nhóm",
+      "n = 150 người mỗi nhóm"
+    ],
+    "answer": 0,
+    "explanation": "n = [0,50×0,50 + 0,70×0,30] / (0,70 − 0,50)² × 17,8 = (0,25 + 0,21) / 0,04 × 17,8 = 11,5 × 17,8 = 204,7 ≈ 205 người mỗi nhóm."
+  },
+  {
+    "id": "b7-46",
+    "lesson": 7,
+    "source": "exam",
+    "type": "method",
+    "question": "Trong 5 biện pháp kiểm soát nhiễu (Trang 127–130), những biện pháp nào thực hiện ở giai đoạn THIẾT KẾ NGHIÊN CỨU và những biện pháp nào thực hiện ở giai đoạn PHÂN TÍCH SỐ LIỆU?",
+    "options": [
+      "Thiết kế: Phân tầng và Hồi quy; Phân tích: Phân bổ ngẫu nhiên và Ghép cặp",
+      "Thiết kế: Phân bổ ngẫu nhiên, Hạn chế/giới hạn, Ghép cặp; Phân tích: Phân tầng (Mantel–Haenszel) và Phân tích đa biến (Hồi quy)",
+      "Cả 5 biện pháp đều chỉ làm sau khi đã thu thập xong số liệu",
+      "Phân bổ ngẫu nhiên áp dụng được trong cả nghiên cứu bệnh chứng"
+    ],
+    "answer": 1,
+    "explanation": "Sơ đồ trang 127: Thiết kế nghiên cứu gồm Phân bổ ngẫu nhiên (chỉ dùng cho can thiệp), Hạn chế, Ghép cặp; Phân tích số liệu gồm Phân tầng và Phân tích đa biến."
+  },
+  {
+    "id": "b7-47",
+    "lesson": 7,
+    "source": "exam",
+    "type": "recall",
+    "question": "Phương pháp \"Hạn chế / giới hạn\" (Restriction – Trang 128) trong kiểm soát nhiễu ở nghiên cứu quan sát (ví dụ chỉ tuyển người không hút thuốc vào nghiên cứu để loại nhiễu hút thuốc lá) có hạn chế lớn nhất là gì?",
+    "options": [
+      "Làm tăng tỷ lệ sai lầm loại I",
+      "Không tính được tỷ suất mới mắc",
+      "Khó chọn đủ cỡ mẫu, không loại hết nhiễu nếu giới hạn chưa đủ hẹp và chỉ cho phép đánh giá mối kết hợp E → D trong nhóm đối tượng hẹp đó (hạn chế ngoại suy)",
+      "Tốn kém hơn phân bổ ngẫu nhiên vì phải dùng máy tính"
+    ],
+    "answer": 2,
+    "explanation": "Trang 128 nêu đủ 3 hạn chế của phương pháp hạn chế: khó đủ cỡ mẫu, chưa hết nhiễu nếu khoảng giới hạn rộng, và chỉ suy luận được ở nhóm hẹp đã chọn."
+  },
+  {
+    "id": "b7-48",
+    "lesson": 7,
+    "source": "exam",
+    "type": "case",
+    "question": "Theo tiêu chí Bradford Hill (Trang 131–135): Khi các chương trình cai thuốc lá giúp giảm tỷ suất ung thư phổi rõ rệt trong những thập kỷ sau đó, bằng chứng này đáp ứng tiêu chí nào; còn việc biết cơ chế sinh học các chất sinh ung trong khói thuốc gây đột biến DNA tế bào phế quản đáp ứng tiêu chí nào?",
+    "options": [
+      "Chỉ là sai số cơ hội",
+      "Tính đặc hiệu (tiêu chí 8) và Tính tương tự (tiêu chí 9)",
+      "Độ mạnh kết hợp (tiêu chí 2) và Tính nhất quán (tiêu chí 3)",
+      "Bằng chứng thực nghiệm / can thiệp (tiêu chí 7) và Sự hợp lý về khía cạnh sinh học (tiêu chí 5)"
+    ],
+    "answer": 3,
+    "explanation": "Chủ động loại bỏ/giảm phơi nhiễm làm tỷ suất bệnh giảm theo sau là Bằng chứng thực nghiệm/can thiệp (số 7); phù hợp kiến thức cơ chế sinh học là Sự hợp lý sinh học (số 5)."
+  },
+  {
+    "id": "b7-49",
+    "lesson": 7,
+    "source": "exam",
+    "type": "case",
+    "question": "Theo lưu ý ở trang 116–117, giá trị p trong kiểm định thống kê phụ thuộc vào hai yếu tố nào, và tại sao \"Khoảng tin cậy 95% (95% CI)\" cung cấp nhiều thông tin hữu ích hơn giá trị p đơn thuần?",
+    "options": [
+      "Giá trị p phụ thuộc vào mức độ liên quan và cỡ mẫu (cỡ mẫu cực lớn có thể biến liên quan rất nhỏ thành p < 0,05); KTC 95% cho biết đồng thời độ lớn ước lượng, độ chính xác/sai số cơ hội (bề rộng khoảng) và ý nghĩa thống kê/lâm sàng",
+      "Giá trị p chỉ phụ thuộc vào tuổi tác của đối tượng",
+      "KTC 95% luôn bằng 1 trừ p",
+      "Giá trị p > 0,05 chứng minh chắc chắn hai nhóm hoàn toàn bằng nhau"
+    ],
+    "answer": 0,
+    "explanation": "Trang 116–119: Giá trị p phụ thuộc độ mạnh liên quan và cỡ mẫu; KTC 95% vừa cho thấy có chứa giá trị vô hiệu 1 hay không vừa cho biết độ chụm (rộng/hẹp) và ngưỡng ý nghĩa lâm sàng."
+  },
+  {
+    "id": "b7-50",
+    "lesson": 7,
+    "source": "exam",
+    "type": "recall",
+    "question": "Trong nghiên cứu thử nghiệm lâm sàng ngẫu nhiên có đối chứng (RCT), ai là người cần phải đồng ý tham gia (Informed consent) và phân bổ ngẫu nhiên chỉ được thực hiện vào thời điểm nào? (Trang 101)",
+    "options": [
+      "Chỉ cần ý kiến của người xử lý số liệu",
+      "Việc phân bổ ngẫu nhiên chỉ được thực hiện SAU KHI đã kiểm tra sự phù hợp (tiêu chuẩn chọn/loại) và ĐÃ ĐƯỢC sự đồng ý tham gia của bệnh nhân",
+      "Bệnh nhân không được phép biết mình đang tham gia nghiên cứu",
+      "Phân bổ ngẫu nhiên trước khi hỏi ý kiến bệnh nhân rồi mới chọn bệnh nhân vào"
+    ],
+    "answer": 1,
+    "explanation": "Slide trang 101: \"Việc phân bổ ngẫu nhiên chỉ được thực hiện khi đã kiểm tra sự phù hợp và được sự đồng ý của bệnh nhân\"."
   },
   {
     "id": "b8-01",
@@ -1486,10 +2386,10 @@ export const QUESTIONS_PART_2 = [
     "type": "formula",
     "question": "Phân biệt ba đặc tính của tác nhân gây nhiễm (Trang 140–141): Khả năng gây nhiễm (Infectivity), Khả năng sinh bệnh (Pathogenicity) và Độc lực (Virulence) được đo lường tương ứng bằng công thức nào?",
     "options": [
+      "Độc lực = Ca không triệu chứng / Tổng ca nhiễm",
       "Gây nhiễm = Ca chết / Ca mắc; Sinh bệnh = Ca tiếp xúc / Dân số; Độc lực = Ca nhiễm / Ca tiếp xúc",
-      "Cả ba đều lấy mẫu số là tổng dân số trung bình giữa năm",
       "Gây nhiễm = Ca mới ở người tiếp xúc / Tổng người tiếp xúc (×100); Sinh bệnh = Ca có triệu chứng lâm sàng / Tổng ca nhiễm; Độc lực = Ca chết / Ca mắc (CFR)",
-      "Độc lực = Ca không triệu chứng / Tổng ca nhiễm"
+      "Cả ba đều lấy mẫu số là tổng dân số trung bình giữa năm"
     ],
     "answer": 2,
     "explanation": "Trang 140–141: Infectivity là tỷ suất tấn công thứ phát; Pathogenicity là tỷ lệ ca nhiễm biểu hiện lâm sàng; Virulence đo khả năng gây bệnh nặng/chết (CFR = số chết / số mắc)."
@@ -1517,9 +2417,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Sắp xếp thứ tự 6 mắt xích trong \"Dây chuyền lây\" của bệnh truyền nhiễm (Trang 142):",
     "options": [
       "Tác nhân gây nhiễm → Nguồn truyền nhiễm → Đường bài xuất → Cách thức lây → Đường xâm nhập → Vật chủ cảm thụ",
-      "Vật chủ → Môi trường → Không khí → Miễn dịch → Cách ly → Thanh toán",
       "Nguồn truyền nhiễm → Tác nhân → Vật chủ cảm thụ → Vector → Môi trường → Tử vong",
-      "Đường xâm nhập → Đường bài xuất → Nguồn truyền nhiễm → Tác nhân → Vật chủ"
+      "Đường xâm nhập → Đường bài xuất → Nguồn truyền nhiễm → Tác nhân → Vật chủ",
+      "Vật chủ → Môi trường → Không khí → Miễn dịch → Cách ly → Thanh toán"
     ],
     "answer": 0,
     "explanation": "Sơ đồ vòng tròn 6 mắt xích trang 142: Tác nhân gây nhiễm → Nguồn truyền nhiễm → Đường bài xuất → Cách thức lây → Đường xâm nhập → Vật chủ cảm thụ."
@@ -1531,10 +2431,10 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Phân biệt ba đối tượng nguồn truyền nhiễm là người (Trang 143): Trường hợp bệnh nhân đã qua giai đoạn hồi phục nhưng vẫn mang và thải mầm bệnh rất lâu (điển hình là Mary Mallon – Typhoid Mary mang Salmonella typhi, hoặc Viêm gan B) gọi là gì?",
     "options": [
-      "Người lành mang trùng (Healthy carrier)",
+      "Vật chủ trung gian cơ học",
       "Người mang trùng mạn tính (Chronic carrier)",
-      "Người bệnh thời kỳ cuối ủ bệnh",
-      "Vật chủ trung gian cơ học"
+      "Người lành mang trùng (Healthy carrier)",
+      "Người bệnh thời kỳ cuối ủ bệnh"
     ],
     "answer": 1,
     "explanation": "Trang 143: Người lành mang trùng (nhiễm hoàn toàn không có triệu chứng như bại liệt, VGB, TCM); Người mang trùng mạn tính (mang trùng rất lâu sau hồi phục như thương hàn – Mary Mallon, VGB)."
@@ -1561,9 +2461,9 @@ export const QUESTIONS_PART_2 = [
     "type": "method",
     "question": "Trong phân loại Cách thức lây truyền (Trang 145–147), bệnh lây qua \"Giọt nhỏ (droplet)\" (ho, hắt hơi, nói chuyện trong phạm vi < 2m như Ho gà, Não mô cầu, COVID-19) được xếp vào nhóm lây TRỰC TIẾP hay GIÁN TIẾP, còn bệnh Sởi qua hạt rất nhỏ lơ lửng không khí đi xa được xếp vào nhóm nào?",
     "options": [
-      "Giọt nhỏ xếp vào GIÁN TIẾP qua vector; Sởi xếp vào TRỰC TIẾP",
       "Cả hai đều xếp vào lây truyền GIÁN TIẾP qua không khí",
       "Cả hai đều xếp vào lây truyền TRỰC TIẾP",
+      "Giọt nhỏ xếp vào GIÁN TIẾP qua vector; Sởi xếp vào TRỰC TIẾP",
       "Giọt nhỏ (< 2m) xếp vào TRỰC TIẾP; Không khí (hạt nhỏ lơ lửng đi xa như Sởi, bào tử nấm) xếp vào GIÁN TIẾP"
     ],
     "answer": 3,
@@ -1577,9 +2477,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Phân biệt vai trò truyền bệnh của Vector sinh học và Vector cơ học (Trang 146):",
     "options": [
       "Vector sinh học: tác nhân có giai đoạn sinh trưởng/phát triển bên trong vector (bọ chét truyền dịch hạch, muỗi truyền sốt rét); Vector cơ học: chỉ mang mầm bệnh thụ động từ nơi này sang nơi khác (ruồi truyền lỵ trực khuẩn)",
+      "Bệnh truyền qua đường da–niêm mạc bắt buộc phải qua vector sinh học",
       "Vector sinh học chỉ bám ở chân ruồi; Vector cơ học là muỗi Anopheles",
-      "Vật chuyên chở (vehicle) như thức ăn, máu được gọi là vector sinh học",
-      "Bệnh truyền qua đường da–niêm mạc bắt buộc phải qua vector sinh học"
+      "Vật chuyên chở (vehicle) như thức ăn, máu được gọi là vector sinh học"
     ],
     "answer": 0,
     "explanation": "Trang 146: Vector sinh học (bọ chét/dịch hạch, muỗi/sốt rét) có chu kỳ sinh học của mầm bệnh trong vector; Vector cơ học (ruồi/lỵ trực khuẩn) chỉ vận chuyển cơ học."
@@ -1606,10 +2506,10 @@ export const QUESTIONS_PART_2 = [
     "type": "calc",
     "question": "Áp dụng công thức f > 1 − 1/R₀: Nếu bệnh sởi có R₀ = 10 trong một quần thể, cần bao nhiêu phần trăm dân số có miễn dịch để đạt miễn dịch cộng đồng ngăn bùng phát dịch?",
     "options": [
-      "Trên 50%",
       "Trên 85%",
+      "Trên 75%",
       "Trên 90%",
-      "Trên 75%"
+      "Trên 50%"
     ],
     "answer": 2,
     "explanation": "f > 1 − 1/10 = 0,90 (trên 90%)."
@@ -1621,9 +2521,9 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Phân biệt các hình thái và mức độ dịch (Trang 149–150): Dạng bệnh luôn tồn tại thường xuyên ở một địa phương hay nhóm dân số với tỷ suất mắc tương đối cao hơn vùng khác (ví dụ sốt rét vùng Tây Nguyên) gọi là gì; còn các ca rời rạc không liên hệ không gian – thời gian gọi là gì?",
     "options": [
+      "Tháng dịch và Mùa dịch",
       "Đại dịch (Pandemic) và Dịch theo mùa",
       "Dịch bùng phát và Năm dịch",
-      "Tháng dịch và Mùa dịch",
       "Dịch địa phương (Endemic) và Các trường hợp tản phát (Sporadic)"
     ],
     "answer": 3,
@@ -1651,10 +2551,10 @@ export const QUESTIONS_PART_2 = [
     "type": "calc",
     "question": "Áp dụng công thức Hệ số mùa dịch (HSMD – Trang 150): Trong năm có 730 ca bệnh tiêu chảy (trung bình ngày = 730/365 = 2 ca/ngày). Tháng 7 (31 ngày) ghi nhận 124 ca bệnh. Tính HSMD tháng 7 và kết luận:",
     "options": [
-      "HSMD = 124 / 365 = 0,34",
-      "HSMD = (124/31) / (730/365) = 4 / 2 = 2,0 > 1 → Tháng 7 là tháng dịch",
       "HSMD = 124 / 730 = 0,17 < 1 → Không phải tháng dịch",
-      "HSMD = 2 / 4 = 0,5 < 1 → Bình thường"
+      "HSMD = (124/31) / (730/365) = 4 / 2 = 2,0 > 1 → Tháng 7 là tháng dịch",
+      "HSMD = 2 / 4 = 0,5 < 1 → Bình thường",
+      "HSMD = 124 / 365 = 0,34"
     ],
     "answer": 1,
     "explanation": "HSMD = (Số ca tháng / số ngày tháng đó) / (Số ca 1 năm / 365) = (124/31) / (730/365) = 4 / 2 = 2,0 > 1 → Tháng 7 là tháng dịch (nhiều tháng dịch liền nhau tạo thành mùa dịch)."
@@ -1666,10 +2566,10 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Về khả năng tồn tại của tác nhân gây bệnh bên ngoài cơ thể (Trang 151), nhóm vi sinh vật nào tồn tại LÂU, nhóm nào KHÁ LÂU và nhóm nào MAU CHẾT?",
     "options": [
+      "Tất cả virus đường hô hấp đều tồn tại lâu ngoài môi trường như nha bào uốn ván",
       "Lâu: Sởi, cúm, dại; Mau: Uốn ván, trực khuẩn than",
-      "Lâu: Bệnh lậu, giang mai; Khá lâu: Lao, uốn ván",
       "Lâu: Lao, trực khuẩn than, uốn ván; Khá lâu: Virus viêm gan, thương hàn, bạch hầu, bại liệt; Mau: Sởi, cúm, dại, tác nhân lây qua tình dục",
-      "Tất cả virus đường hô hấp đều tồn tại lâu ngoài môi trường như nha bào uốn ván"
+      "Lâu: Bệnh lậu, giang mai; Khá lâu: Lao, uốn ván"
     ],
     "answer": 2,
     "explanation": "Trang 151: Tồn tại LÂU: Lao, than, uốn ván; KHÁ LÂU: virus viêm gan, thương hàn, bạch hầu, bại liệt; MAU: sởi, cúm, dại và STIs."
@@ -1697,9 +2597,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Phân loại các cấp độ dự phòng (Trang 152–153): Hoạt động sàng lọc phát hiện sớm ung thư cổ tử cung (Pap smear), tầm soát tăng huyết áp, hoặc khám phát hiện sớm K vú thuộc cấp độ dự phòng nào? Còn việc điều trị sớm và triệt để một bệnh nhân lao phổi có ý nghĩa đặc biệt gì?",
     "options": [
       "Sàng lọc bệnh không lây là Dự phòng cấp II; Điều trị sớm bệnh nhân truyền nhiễm vừa là Dự phòng cấp II cho người bệnh vừa là Dự phòng cấp I (loại bỏ nguồn lây) cho cộng đồng",
-      "Cả hai đều là Dự phòng cấp III",
       "Sàng lọc là Dự phòng cấp I; Điều trị sớm là Dự phòng cấp III",
-      "Sàng lọc là Dự phòng cấp III; Tiêm vaccine là Dự phòng cấp II"
+      "Sàng lọc là Dự phòng cấp III; Tiêm vaccine là Dự phòng cấp II",
+      "Cả hai đều là Dự phòng cấp III"
     ],
     "answer": 0,
     "explanation": "Trang 153: Dự phòng cấp II nhằm phát hiện sớm & điều trị kịp thời (sàng lọc THA, K vú, K CTC, K TTL). Với BTN, điều trị sớm triệt để vừa là cấp 2 (giảm hậu quả cho BN) vừa là cấp 1 (loại bỏ nguồn truyền nhiễm cho cộng đồng)."
@@ -1711,10 +2611,10 @@ export const QUESTIONS_PART_2 = [
     "type": "method",
     "question": "Trong kiểm soát 4 nhóm bệnh truyền nhiễm (Trang 155–161), chiến lược ƯU TIÊN tác động vào mắt xích nào cho từng nhóm bệnh là ĐÚNG NHẤT?",
     "options": [
-      "Hô hấp: Mắt xích 2 (Diệt ruồi); Tiêu hóa: Mắt xích 3 (Vaccine bắt buộc mọi bệnh)",
+      "Cả 4 nhóm đều chỉ ưu tiên duy nhất mắt xích 1",
       "Hô hấp: Mắt xích 3 (TCMR/Vaccine); Tiêu hóa: Mắt xích 2 (Yếu tố trung gian phân-nước-rác-VSATTP-ruồi); Máu: Mắt xích 2 (Diệt vector/muỗi, an toàn tiêm truyền); Da-niêm mạc: Mắt xích 3 (Truyền thông GDSK)",
-      "Máu: Mắt xích 1 (Cách ly tuyệt đối mọi động vật hoang dã); Da-niêm mạc: Mắt xích 2 (Phun hóa chất diệt muỗi)",
-      "Cả 4 nhóm đều chỉ ưu tiên duy nhất mắt xích 1"
+      "Hô hấp: Mắt xích 2 (Diệt ruồi); Tiêu hóa: Mắt xích 3 (Vaccine bắt buộc mọi bệnh)",
+      "Máu: Mắt xích 1 (Cách ly tuyệt đối mọi động vật hoang dã); Da-niêm mạc: Mắt xích 2 (Phun hóa chất diệt muỗi)"
     ],
     "answer": 1,
     "explanation": "Ghi nhớ khung màu xanh dương ở cuối mỗi nhóm trên các trang 156, 157, 159, 161: Hô hấp → Mắt xích 3 (TCMR); Tiêu hóa → Mắt xích 2 (trung gian); Máu → Mắt xích 2 (trung gian); Da-niêm mạc → Mắt xích 3 (TT-GDSK)."
@@ -1741,9 +2641,9 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Đặc điểm miễn dịch và tính cảm thụ của nhóm bệnh lây qua ĐƯỜNG DA – NIÊM MẠC (như Uốn ván, Lậu, Giun móc – Trang 160) khác biệt với nhóm ĐƯỜNG HÔ HẤP ở điểm nào?",
     "options": [
-      "Đường hô hấp không có miễn dịch thu được",
       "Đường da–niêm mạc lây chủ yếu qua muỗi đốt và tạo miễn dịch bền vững suốt đời",
       "Đường hô hấp chỉ xảy ra vào mùa hè; Đường da–niêm mạc chỉ xảy ra vào mùa đông",
+      "Đường hô hấp không có miễn dịch thu được",
       "Đường hô hấp có tính cảm thụ cao và miễn dịch thường bền vững; Đường da–niêm mạc không cần vector, tính cảm thụ cao nhưng miễn dịch KHÔNG bền vững và phụ thuộc nhiều vào ý thức vệ sinh"
     ],
     "answer": 3,
@@ -1757,9 +2657,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Trong một lớp học có 40 học sinh chưa có miễn dịch với bệnh sởi. Một học sinh (ca nguyên phát) bị sởi đi học và lây cho 18 bạn khác trong lớp, trong đó 16 bạn có biểu hiện sốt phát ban đặc trưng và 2 bạn chỉ xét nghiệm dương tính không triệu chứng (không có ca tử vong). Tính Khả năng gây nhiễm (tấn công thứ phát) và Khả năng sinh bệnh của sởi trong ổ dịch này:",
     "options": [
       "Gây nhiễm = 18/39 = 46,2% ; Sinh bệnh = 16/18 = 88,9%",
+      "Gây nhiễm = 2/18 = 11,1% ; Sinh bệnh = 16/40 = 40,0%",
       "Gây nhiễm = 16/40 = 40,0% ; Sinh bệnh = 18/39 = 46,2%",
-      "Gây nhiễm = 18/40 = 45,0% ; Sinh bệnh = 16/39 = 41,0%",
-      "Gây nhiễm = 2/18 = 11,1% ; Sinh bệnh = 16/40 = 40,0%"
+      "Gây nhiễm = 18/40 = 45,0% ; Sinh bệnh = 16/39 = 41,0%"
     ],
     "answer": 0,
     "explanation": "Trừ 1 ca nguyên phát, còn 39 người tiếp xúc. Tấn công thứ phát (Khả năng gây nhiễm) = 18 / 39 = 46,15% ≈ 46,2%. Khả năng sinh bệnh = Ca có triệu chứng lâm sàng / Tổng số ca nhiễm = 16 / 18 = 88,9%."
@@ -1786,10 +2686,10 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Trong hai mô hình \"Tam giác dịch tễ\" và \"Đòn cân dịch tễ\" (Trang 139), ba yếu tố tương tác tạo nên quá trình sinh bệnh truyền nhiễm là:",
     "options": [
-      "Cấp I – Cấp II – Cấp III",
       "Con người – Nơi chốn – Thời gian",
+      "Sai lệch – Nhiễu – Cơ hội",
       "Tác nhân – Vật chủ – Môi trường",
-      "Sai lệch – Nhiễu – Cơ hội"
+      "Cấp I – Cấp II – Cấp III"
     ],
     "answer": 2,
     "explanation": "Trang 139: Tam giác dịch tễ và Đòn cân dịch tễ (Môi trường là điểm tựa giữ cân bằng giữa Vật chủ và Tác nhân) đều gồm 3 yếu tố: Tác nhân, Vật chủ và Môi trường."
@@ -1801,9 +2701,9 @@ export const QUESTIONS_PART_2 = [
     "type": "case",
     "question": "Một nhà hàng thuê một đầu bếp mới; 3 tuần sau có 12 thực khách mắc bệnh thương hàn dù đầu bếp này hoàn toàn khỏe mạnh, chưa từng có triệu chứng sốt tiêu chảy gần đây (nhưng từng mắc thương hàn nhiều năm trước và vẫn thải Salmonella typhi qua phân). Đầu bếp này đóng vai trò nào trong dây chuyền lây?",
     "options": [
+      "Đường xâm nhập",
       "Vector sinh học",
       "Vật chủ cảm thụ",
-      "Đường xâm nhập",
       "Người mang trùng mạn tính (hoặc người lành mang trùng – nguồn truyền nhiễm đặc biệt nguy hiểm cần chú ý ở nhóm đầu bếp chế biến thực phẩm)"
     ],
     "answer": 3,
@@ -1831,10 +2731,10 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Khái niệm \"Kiểm soát (Control) bệnh truyền nhiễm\" trong Dịch tễ học được định nghĩa là gì? (Trang 153)",
     "options": [
-      "Chỉ tập trung dự phòng cấp III ở bệnh viện tuyến trung ương",
-      "Giảm số mới mắc và số hiện mắc của bệnh truyền nhiễm xuống ở mức thấp không còn là vấn đề sức khỏe cộng đồng",
       "Tiêu diệt vĩnh viễn tác nhân gây bệnh trên toàn cầu như bệnh đậu mùa",
-      "Cách ly 100% dân số trong 3 năm"
+      "Giảm số mới mắc và số hiện mắc của bệnh truyền nhiễm xuống ở mức thấp không còn là vấn đề sức khỏe cộng đồng",
+      "Cách ly 100% dân số trong 3 năm",
+      "Chỉ tập trung dự phòng cấp III ở bệnh viện tuyến trung ương"
     ],
     "answer": 1,
     "explanation": "Trang 153: Kiểm soát (Control) là giảm số mới mắc và số hiện mắc xuống mức thấp không còn là vấn đề sức khỏe cộng đồng, dựa trên 3 nguyên tắc: tác động đồng thời cả 3 mắt xích (có trọng tâm), phối hợp cả 3 cấp dự phòng (cấp I làm trọng tâm, cấp II làm quan trọng) và kết hợp giám sát chủ động với chống dịch."
@@ -1846,10 +2746,10 @@ export const QUESTIONS_PART_2 = [
     "type": "recall",
     "question": "Hình thức miễn dịch đặc hiệu thu được khi trẻ sơ sinh nhận kháng thể IgG qua nhau thai từ mẹ hoặc khi người bị chó dại cắn được tiêm huyết thanh kháng dại (SAR) được phân loại là gì? (Trang 142)",
     "options": [
+      "Miễn dịch tập thể nhân tạo",
       "Miễn dịch thu được đặc hiệu CHỦ ĐỘNG",
-      "Miễn dịch không đặc hiệu do yếu tố di truyền",
       "Miễn dịch thu được đặc hiệu THỤ ĐỘNG",
-      "Miễn dịch tập thể nhân tạo"
+      "Miễn dịch không đặc hiệu do yếu tố di truyền"
     ],
     "answer": 2,
     "explanation": "Trang 142: Miễn dịch thu được đặc hiệu gồm: Chủ động (đáp ứng kháng thể do nhiễm tự nhiên hoặc chủng ngừa vaccine) và Thụ động (nhận kháng thể có sẵn từ mẹ hoặc tiêm kháng độc tố/huyết thanh)."
@@ -1877,9 +2777,9 @@ export const QUESTIONS_PART_2 = [
     "question": "Trong phòng chống các bệnh lây qua ĐƯỜNG DA – NIÊM MẠC (như bệnh than từ gia súc, uốn ván, bệnh hoa liễu), biện pháp nào thuộc kiểm soát \"Nguồn truyền nhiễm\" được nêu trong bài giảng (Trang 160)?",
     "options": [
       "Phối hợp bác sĩ thú y điều trị/tiêu hủy gia súc bệnh, kiểm dịch thịt bán ngoài thị trường, thuộc da đúng quy trình, phát hiện sớm và cách ly người bệnh",
-      "Xây dựng nhà tiêu hai ngăn",
       "Đặt lưới chống muỗi toàn bộ khu dân cư",
-      "Khử trùng không khí bằng tia cực tím ở mọi hộ gia đình"
+      "Khử trùng không khí bằng tia cực tím ở mọi hộ gia đình",
+      "Xây dựng nhà tiêu hai ngăn"
     ],
     "answer": 0,
     "explanation": "Trang 160 liệt kê cụ thể biện pháp với NTN nhóm da–niêm mạc: phối hợp thú y điều trị/giết xử trí động vật bệnh, phát hiện sớm/cách ly người bệnh, kiểm dịch thịt ngoài thị trường, thuộc da đúng quy trình (tránh bào tử than)."
@@ -1891,10 +2791,10 @@ export const QUESTIONS_PART_2 = [
     "type": "calc",
     "question": "Theo công thức R₀ = (Số lần tiếp xúc / đơn vị thời gian) × (Xác suất lây / 1 lần tiếp xúc) × (Thời gian truyền nhiễm) (Trang 149): Nếu một chiến dịch đeo khẩu trang và rửa tay làm giảm xác suất lây mỗi lần tiếp xúc đi một nửa (1/2) và việc giãn cách làm giảm số lần tiếp xúc xuống còn 2/3, còn thời gian truyền nhiễm không đổi, thì R₀ mới bằng bao nhiêu phần R₀ ban đầu?",
     "options": [
-      "1/2 R₀ ban đầu",
+      "1/6 R₀ ban đầu",
       "1/3 R₀ ban đầu",
-      "2/3 R₀ ban đầu",
-      "1/6 R₀ ban đầu"
+      "1/2 R₀ ban đầu",
+      "2/3 R₀ ban đầu"
     ],
     "answer": 1,
     "explanation": "R₀ mới = (2/3) × (1/2) × 1 × R₀ = 1/3 R₀ ban đầu. Nếu R₀ ban đầu là 2,7 thì sau can thiệp R₀ mới giảm xuống 0,9 < 1, dịch tự tắt!"
@@ -1921,12 +2821,312 @@ export const QUESTIONS_PART_2 = [
     "type": "case",
     "question": "Dựa vào bảng đối chiếu cách thức lây để chọn biện pháp khống chế (Trang 147): Nếu một bệnh truyền nhiễm lây chủ yếu theo con đường TRỰC TIẾP (như giang mai, lậu, sởi tiếp xúc gần), trọng tâm khống chế khác gì so với bệnh lây GIÁN TIẾP?",
     "options": [
-      "Lây trực tiếp không thể khống chế được",
       "Lây trực tiếp: diệt muỗi và ruồi; Lây gián tiếp: không cần xử lý nước",
       "Cả hai đều không cần xử lý nguồn truyền nhiễm",
+      "Lây trực tiếp không thể khống chế được",
       "Lây trực tiếp: tập trung xử lý nguồn truyền nhiễm (phát hiện, điều trị sớm, cách ly); Lây gián tiếp: tập trung cắt đứt yếu tố trung gian (ngủ mùng, ăn sạch, uống sạch, dùng bơm kim tiêm một lần)"
     ],
     "answer": 3,
     "explanation": "Slide trang 147: \"Lây trực tiếp: xử lý nguồn truyền nhiễm; Lây gián tiếp: ngủ mùng, ăn sạch, uống sạch, cung cấp bơm kim/tiêm một lần\"."
+  },
+  {
+    "id": "b8-31",
+    "lesson": 8,
+    "source": "slide",
+    "type": "recall",
+    "question": "Bốn yếu tố chủ yếu giúp tỷ lệ bệnh truyền nhiễm suy giảm đáng kể trên thế giới trong thế kỷ qua (đặc biệt ở các nước phát triển – Trang 137) là:",
+    "options": [
+      "Tiêm chủng phòng bệnh, Liệu pháp kháng sinh, Nâng cao chế độ dinh dưỡng, và Cải thiện vệ sinh / nhà ở",
+      "Do sự xuất hiện của các bệnh mạn tính không lây",
+      "Chỉ do phát minh thuốc kháng virus mới gần đây",
+      "Chỉ do xây dựng thêm bệnh viện hồi sức"
+    ],
+    "answer": 0,
+    "explanation": "Trang 137 liệt kê 4 yếu tố: Tiêm chủng, Kháng sinh, Dinh dưỡng và Cải thiện vệ sinh/nhà ở."
+  },
+  {
+    "id": "b8-32",
+    "lesson": 8,
+    "source": "slide",
+    "type": "recall",
+    "question": "Theo phân loại tác nhân truyền nhiễm ở trang 139, cặp \"Nhóm tác nhân – Ví dụ bệnh\" nào sau đây ĐÚNG hoàn toàn?",
+    "options": [
+      "Rickettsia: Sốt rét, Amib; Đơn bào: Lao, thương hàn",
+      "Rickettsia: Sốt Q, sốt ve mò; Đơn bào: Amib, sốt rét; Vi khuẩn: Lao, thương hàn; Virus: HIV/AIDS, viêm gan, cúm, SARS-CoV-2",
+      "Vi nấm: Sốt ve mò; Rickettsia: Candida, Aspergillus",
+      "Đơn bào: Bệnh dại, sởi; Virus: Giun sán"
+    ],
+    "answer": 1,
+    "explanation": "Trang 139: Vi khuẩn (Lao, thương hàn), Virus (HIV/AIDS, viêm gan, cúm, SARS-CoV-2), Rickettsia (Sốt Q, sốt ve mò), Vi nấm (Candida, Aspergillus), Đơn bào (Amib, sốt rét), Giun sán."
+  },
+  {
+    "id": "b8-33",
+    "lesson": 8,
+    "source": "slide",
+    "type": "recall",
+    "question": "Phân biệt mức độ trầm trọng khi mắc bệnh (Trang 141): Đường phân bố mức độ trầm trọng từ \"Không biểu hiện → Nhẹ → Vừa → Nặng → Chết\" của bệnh LAO, bệnh SỞI và bệnh DẠI khác nhau như thế nào?",
+    "options": [
+      "Sởi đa số hoàn toàn không có triệu chứng",
+      "Cả 3 bệnh có mức độ trầm trọng giống hệt nhau",
+      "Lao (bại liệt, não mô cầu): đa số ở mức không biểu hiện/nhẹ; Sởi (thủy đậu): trải đều từ vừa đến nặng; Dại (Ebola, viêm não amib): hầu hết tiến triển nặng và tử vong",
+      "Lao có tỷ lệ chết gần 100% ở mọi người nhiễm; Dại chủ yếu không biểu hiện"
+    ],
+    "answer": 2,
+    "explanation": "Biểu đồ thanh trang 141 minh họa rõ: Lao (phần lớn nhẹ/ẩn), Sởi (đa số lâm sàng rõ vừa–nặng), Dại/Ebola (gần như toàn bộ dải màu sẫm chết)."
+  },
+  {
+    "id": "b8-34",
+    "lesson": 8,
+    "source": "slide",
+    "type": "recall",
+    "question": "Theo bảng so sánh Trang 141, hai bệnh truyền nhiễm nào vừa có \"Khả năng gây nhiễm\" CAO, vừa có \"Khả năng gây bệnh (sinh bệnh)\" CAO?",
+    "options": [
+      "Cúm mùa và Bệnh Phong",
+      "Bệnh Lao và Bệnh Phong",
+      "Bại liệt và Rubella",
+      "Đậu mùa và Sởi (và Thủy đậu cũng có gây nhiễm cao & sinh bệnh cao)"
+    ],
+    "answer": 3,
+    "explanation": "Bảng trang 141: Đậu mùa, Sởi và Thủy đậu đều đứng ở hàng CAO ở cả 2 cột Khả năng gây nhiễm và Khả năng gây bệnh."
+  },
+  {
+    "id": "b8-35",
+    "lesson": 8,
+    "source": "slide",
+    "type": "recall",
+    "question": "Bệnh truyền nhiễm duy nhất trong lịch sử y học chỉ có NGƯỜI là nguồn truyền nhiễm duy nhất và đã được loại trừ hoàn toàn trên toàn cầu vào năm nào? (Trang 143)",
+    "options": [
+      "Bệnh Đậu mùa, loại trừ năm 1979",
+      "Bệnh Bại liệt, loại trừ năm 1950",
+      "Bệnh Lao, loại trừ năm 2000",
+      "Bệnh Sởi, loại trừ năm 1988"
+    ],
+    "answer": 0,
+    "explanation": "Trang 143: \"Người là nguồn truyền nhiễm duy nhất cho virus đậu mùa, bệnh đậu mùa đã được loại trừ 1979\"."
+  },
+  {
+    "id": "b8-36",
+    "lesson": 8,
+    "source": "slide",
+    "type": "recall",
+    "question": "Bệnh Legionnaires (viêm phổi do vi khuẩn Legionella pneumophila) và bệnh viêm phổi do nấm Histoplasmosis là ví dụ điển hình cho loại nguồn truyền nhiễm nào? (Trang 144)",
+    "options": [
+      "Lây truyền qua vector muỗi Aedes",
+      "Nguồn truyền nhiễm từ MÔI TRƯỜNG / vật vô sinh (hệ thống nước nóng, điều hòa không khí, phun sương cho Legionella; đất cát cho nấm)",
+      "Bệnh di truyền lặn trên nhiễm sắc thể thường",
+      "Nguồn truyền nhiễm duy nhất từ người lành mang trùng"
+    ],
+    "answer": 1,
+    "explanation": "Trang 144: Thực vật, đất cát, nước là môi trường chứa/nhân lên tác nhân gây bệnh (Histoplasmosis ở đất; Legionella trong hệ thống nước nóng, điều hòa, phun sương)."
+  },
+  {
+    "id": "b8-37",
+    "lesson": 8,
+    "source": "slide",
+    "type": "method",
+    "question": "Theo bảng phân loại Cách thức lây truyền trang 147, những đường lây nào sau đây đều thuộc nhóm TRỰC TIẾP?",
+    "options": [
+      "Qua bụi mịn lơ lửng truyền xa > 10m trong tòa nhà",
+      "Qua vector muỗi đốt và qua nguồn nước ô nhiễm",
+      "Sờ, hôn, giao hợp, sinh con/cho bú, không khí (tiếp xúc gần < 2m), truyền máu, qua nhau thai, ghép tạng",
+      "Qua ruồi nhặng và thực phẩm để nguội"
+    ],
+    "answer": 2,
+    "explanation": "Danh sách cột Trực tiếp trang 147: Sờ, Hôn, Giao hợp, Tiếp xúc khác (sinh con, cho bú, vật dụng y khoa), Không khí (tiếp xúc gần), Truyền máu, Nhau thai, Ghép tạng."
+  },
+  {
+    "id": "b8-38",
+    "lesson": 8,
+    "source": "slide",
+    "type": "recall",
+    "question": "Thông số dây chuyền lây chuẩn của bệnh CÚM (Trang 155) và bệnh THƯƠNG HÀN (Trang 157) tương ứng là:",
+    "options": [
+      "Cúm: Flavivirus; ủ bệnh 8–14 ngày | Thương hàn: Clostridium tetani; ủ bệnh 1–2 ngày",
+      "Cả hai đều có ổ chứa tự nhiên ở ruột động vật đất cát",
+      "Cúm ưu tiên mắt xích 2; Thương hàn ưu tiên mắt xích 3",
+      "Cúm: Myxovirus A, B, C; ủ bệnh 1–2 ngày; bài xuất & xâm nhập đường hô hấp (giọt nhỏ) | Thương hàn: Salmonella typhi; ủ bệnh 8–14 ngày (3–60 ngày); lây phân–miệng"
+    ],
+    "answer": 3,
+    "explanation": "Trang 155 & 157: Cúm (Myxovirus A, B, C; ủ bệnh 1–2 ngày; giọt nhỏ tiếp xúc gần); Thương hàn (Salmonella typhi; ủ bệnh 8–14 ngày, dao động 3–60 ngày; phân–miệng)."
+  },
+  {
+    "id": "b8-39",
+    "lesson": 8,
+    "source": "slide",
+    "type": "recall",
+    "question": "Dây chuyền lây của bệnh UỐN VÁN (Trang 160) có điểm gì đặc biệt so với Cúm và Thương hàn?",
+    "options": [
+      "Tác nhân Clostridium tetani cư trú ở ruột động vật, bài xuất theo phân ra đất cát chứa mầm bệnh và xâm nhập qua VẾT THƯƠNG DA/NIÊM MẠC (ủ bệnh 1–2 tuần), không lây trực tiếp từ người bệnh sang người lành và miễn dịch sau mắc không bền",
+      "Lây qua muỗi Aedes truyền bệnh",
+      "Tạo miễn dịch bền vững suốt đời sau 1 lần nhiễm tự nhiên không cần tiêm nhắc",
+      "Lây qua giọt nhỏ đường hô hấp dưới 2m"
+    ],
+    "answer": 0,
+    "explanation": "Trang 160: Uốn ván (Clostridium tetani, nguồn ruột động vật/đất cát, xâm nhập vết thương da niêm mạc, ủ bệnh 1–2 tuần)."
+  },
+  {
+    "id": "b8-40",
+    "lesson": 8,
+    "source": "exam",
+    "type": "calc",
+    "question": "Áp dụng công thức ngưỡng miễn dịch cộng đồng f > 1 − 1/R₀: Với các tác nhân có R₀ lần lượt bằng 2, 4, 8 và 12, tỷ lệ tối thiểu dân số cần có miễn dịch để ngăn dịch bùng phát lần lượt là:",
+    "options": [
+      "66,7% ; 80,0% ; 90,0% và 99,0%",
+      "50,0% ; 75,0% ; 87,5% và 91,7%",
+      "20,0% ; 40,0% ; 80,0% và 95,0%",
+      "50,0% ; 25,0% ; 12,5% và 8,3%"
+    ],
+    "answer": 1,
+    "explanation": "1 - 1/2 = 50,0%; 1 - 1/4 = 75,0%; 1 - 1/8 = 87,5%; 1 - 1/12 = 91,67% ≈ 91,7%."
+  },
+  {
+    "id": "b8-41",
+    "lesson": 8,
+    "source": "exam",
+    "type": "calc",
+    "question": "Trong 5 năm (60 tháng), huyện M ghi nhận 4.800 ca bệnh tay chân miệng. Riêng năm 2025 ghi nhận 1.200 ca. Tính Hệ số năm dịch (HSND) năm 2025 và kết luận:",
+    "options": [
+      "HSND = 80 / 100 = 0,80 < 1 → Không phải năm dịch",
+      "HSND = 1.200 / 4.800 = 0,25 < 1 → Bình thường",
+      "HSND = (1.200/12) / (4.800/60) = 100 / 80 = 1,25 > 1 → Năm 2025 là năm dịch",
+      "HSND = 120 / 60 = 2,0"
+    ],
+    "answer": 2,
+    "explanation": "Trung bình tháng năm 2025 = 1.200/12 = 100 ca/tháng; Trung bình tháng 5 năm = 4.800/60 = 80 ca/tháng. HSND = 100/80 = 1,25 > 1 → Năm dịch."
+  },
+  {
+    "id": "b8-42",
+    "lesson": 8,
+    "source": "exam",
+    "type": "calc",
+    "question": "Một tỉnh có 730 ca sốt xuất huyết trong cả năm (trung bình 2 ca/ngày). Riêng tháng 6 (30 ngày) có 90 ca bệnh mới. Tính Hệ số mùa dịch (HSMD) tháng 6:",
+    "options": [
+      "HSMD = 2 / 3 = 0,67",
+      "HSMD = 90 / 365 = 0,25",
+      "HSMD = 90 / 730 = 0,12 < 1 → Không phải tháng dịch",
+      "HSMD = (90/30) / (730/365) = 3 / 2 = 1,50 > 1 → Tháng 6 là tháng dịch"
+    ],
+    "answer": 3,
+    "explanation": "Số ca trung bình ngày tháng 6 = 90/30 = 3 ca/ngày. Trung bình ngày cả năm = 730/365 = 2 ca/ngày. HSMD = 3/2 = 1,50 > 1 → Tháng dịch."
+  },
+  {
+    "id": "b8-43",
+    "lesson": 8,
+    "source": "exam",
+    "type": "calc",
+    "question": "Trong một gia đình có 6 người chưa từng tiêm vắc-xin thủy đậu. Một trẻ đi học mắc thủy đậu về lây cho 4 người khác trong nhà; cả 4 người bị lây đều nổi bóng nước điển hình (không ai tử vong). Tính Khả năng gây nhiễm (tấn công thứ phát), Khả năng sinh bệnh và Độc lực (CFR) trong ổ dịch gia đình này:",
+    "options": [
+      "Gây nhiễm = 4/5 = 80% ; Sinh bệnh = 4/4 = 100% ; Độc lực (CFR) = 0%",
+      "Gây nhiễm = 4/4 = 100% ; Sinh bệnh = 4/5 = 80% ; Độc lực = 0%",
+      "Gây nhiễm = 4/6 = 66,7% ; Sinh bệnh = 5/6 = 83,3% ; Độc lực = 0%",
+      "Gây nhiễm = 5/6 = 83,3% ; Sinh bệnh = 4/5 = 80% ; Độc lực = 20%"
+    ],
+    "answer": 0,
+    "explanation": "Trừ 1 ca nguyên phát đầu tiên, có 5 người tiếp xúc cảm thụ: lây 4/5 = 80% (tấn công thứ phát); cả 4 ca nhiễm đều có triệu chứng = 100% (sinh bệnh); 0 tử vong = 0% (CFR)."
+  },
+  {
+    "id": "b8-44",
+    "lesson": 8,
+    "source": "exam",
+    "type": "case",
+    "question": "Tại một khu vực trước đây chưa từng ghi nhận ca bệnh sốt vàng nào, nay bất ngờ xuất hiện 3 ca bệnh sốt vàng nội địa trong vòng 2 tuần. Theo tiêu chí xác định dịch ở trang 149, tình huống này có được xem là CÓ DỊCH không?",
+    "options": [
+      "Không, vì 3 ca quá ít so với 1.000 dân",
+      "Có dịch — vì đối với bệnh trước đây địa phương hoàn toàn chưa từng có, đôi khi chỉ cần một số ít trường hợp xảy ra tại chỗ cũng đủ kết luận là có dịch",
+      "Không, phải đợi trên 100 ca mới được công bố dịch",
+      "Chỉ gọi là dịch khi lan sang ít nhất 3 châu lục"
+    ],
+    "answer": 1,
+    "explanation": "Trang 149: \"Đôi khi chỉ cần một số ít trường hợp bệnh xảy ra ở một địa phương mà trước đây bệnh không có cũng đủ kết luận là có dịch\"."
+  },
+  {
+    "id": "b8-45",
+    "lesson": 8,
+    "source": "exam",
+    "type": "case",
+    "question": "Tình huống truyền bệnh: Một bệnh nhân bị viêm gan B làm phơi nhiễm cho nhân viên y tế qua kim tiêm dính máu; một trẻ sơ sinh lây Rubella từ mẹ qua bánh nhau trong thai kỳ; một người bị sốt rét do muỗi Anopheles đốt. Đường bài xuất chung của tác nhân ở nguồn lây trong cả ba tình huống trên là từ đâu? (Trang 144)",
+    "options": [
+      "Từ dịch tiết hầu họng",
+      "Từ vảy da bong tróc",
+      "Từ MÁU (mầm bệnh trong máu thoát ra qua kim tiêm/vết cắt, qua nhau thai hoặc qua động vật hút máu)",
+      "Từ phân và chất nôn"
+    ],
+    "answer": 2,
+    "explanation": "Trang 144 (Đường bài xuất): Mầm bệnh trong máu có thể thoát ra qua nhau thai (rubella, giang mai, toxoplasmosis), qua vết cắt/kim tiêm (VGB) hoặc động vật hút máu (sốt rét)."
+  },
+  {
+    "id": "b8-46",
+    "lesson": 8,
+    "source": "exam",
+    "type": "method",
+    "question": "Một huyện miền núi bùng phát dịch sốt xuất huyết Dengue. Khi lập kế hoạch khống chế dịch dựa vào đặc điểm nhóm bệnh lây đường máu (Trang 158–159), biện pháp nào cần được ưu tiên tập trung nhất?",
+    "options": [
+      "Cho cả huyện uống kháng sinh dự phòng",
+      "Cách ly tuyệt đối người bệnh như bệnh lao kháng thuốc suốt 6 tháng",
+      "Khử trùng không khí trường học bằng hóa chất",
+      "Tác động vào mắt xích 2 (đường truyền nhiễm): tiêu diệt lăng quăng/bọ gậy, phá hủy nơi sinh sản và diệt muỗi Aedes trưởng thành, kết hợp giám sát chỉ số muỗi/lăng quăng"
+    ],
+    "answer": 3,
+    "explanation": "Nhóm bệnh lây đường máu ưu tiên tác động vào mắt xích thứ 2: yếu tố trung gian truyền nhiễm (diệt vector, phá môi trường sống của muỗi, giám sát chỉ số vector)."
+  },
+  {
+    "id": "b8-47",
+    "lesson": 8,
+    "source": "exam",
+    "type": "case",
+    "question": "Trong chiến dịch phòng chống dịch tả và thương hàn sau bão lũ, bên cạnh điều trị bệnh nhân, ngành y tế ưu tiên cung cấp nước sạch, xử lý phân, đảm bảo vệ sinh an toàn thực phẩm và diệt ruồi. Đây là chiến lược tác động vào mắt xích nào của nhóm bệnh đường tiêu hóa?",
+    "options": [
+      "Ưu tiên mắt xích 2 (Yếu tố trung gian truyền nhiễm: phân – nước – rác – thực phẩm – ruồi)",
+      "Ưu tiên mắt xích 3 (Tiêm vaccine cho ruồi)",
+      "Chỉ tập trung dự phòng cấp III phục hồi chức năng",
+      "Chỉ xử lý không khí buồng bệnh"
+    ],
+    "answer": 0,
+    "explanation": "Trang 157: Bệnh lây đường tiêu hóa ưu tiên tác động vào mắt xích thứ 2 (yếu tố trung gian truyền nhiễm: phân, nước, rác, VSATTP, diệt ruồi)."
+  },
+  {
+    "id": "b8-48",
+    "lesson": 8,
+    "source": "exam",
+    "type": "case",
+    "question": "Hoạt động \"Bú sữa mẹ hoàn toàn trong 6 tháng đầu\" và \"Khám sàng lọc ung thư vú bằng nhũ ảnh định kỳ ở phụ nữ trung niên\" tương ứng với các cấp độ dự phòng nào? (Trang 152–153)",
+    "options": [
+      "Cả hai đều là Dự phòng cấp I",
+      "Bú sữa mẹ là Dự phòng cấp I (nâng cao sức khỏe & miễn dịch ban đầu); Sàng lọc nhũ ảnh là Dự phòng cấp II (phát hiện sớm)",
+      "Cả hai đều là Dự phòng cấp III",
+      "Bú sữa mẹ là Dự phòng cấp II; Sàng lọc nhũ ảnh là Dự phòng cấp III"
+    ],
+    "answer": 1,
+    "explanation": "Trang 152 ghi rõ \"Ví dụ: bú sữa mẹ\" dưới Dự phòng cấp I; Trang 153 ghi rõ \"Tăng huyết áp / K vú / K cổ tử cung / K tuyến tiền liệt\" dưới Dự phòng cấp II."
+  },
+  {
+    "id": "b8-49",
+    "lesson": 8,
+    "source": "exam",
+    "type": "recall",
+    "question": "Trong phòng chống bệnh truyền nhiễm bằng cách kết hợp cả 3 cấp độ dự phòng (Trang 153), nguyên tắc chung xác định vai trò của Dự phòng cấp I và Dự phòng cấp II như thế nào?",
+    "options": [
+      "Chỉ làm Dự phòng cấp II khi dịch đã tắt",
+      "Chỉ làm Dự phòng cấp III ở bệnh viện, không cần cấp I",
+      "Áp dụng cả 3 cấp độ, trong đó Dự phòng cấp I làm TRỌNG TÂM và Dự phòng cấp II làm QUAN TRỌNG",
+      "Dự phòng cấp III làm trọng tâm hàng đầu"
+    ],
+    "answer": 2,
+    "explanation": "Trang 153 (Nguyên tắc chung): \"Áp dụng các biện pháp dự phòng ở cả 3 cấp độ, trong đó dự phòng cấp I làm trọng tâm, dự phòng cấp II làm quan trọng.\""
+  },
+  {
+    "id": "b8-50",
+    "lesson": 8,
+    "source": "exam",
+    "type": "case",
+    "question": "Trong phòng chống các bệnh lây đường hô hấp (như sởi, bạch hầu, ho gà, cúm), vì sao tiêm chủng mở rộng (chủ động gây miễn dịch đặc hiệu nhân tạo cho khối cảm thụ – mắt xích 3) được chọn làm biện pháp ưu tiên hàng đầu thay vì chỉ vệ sinh không khí?",
+    "options": [
+      "Vì các tác nhân đường hô hấp không lây từ người sang người",
+      "Vì bệnh đường hô hấp không có thuốc điều trị hỗ trợ nào",
+      "Vì vệ sinh môi trường không khí hoàn toàn vô tác dụng",
+      "Vì bệnh lây đường hô hấp lây lan cực nhanh qua giọt nhỏ/không khí, khó cắt đứt hoàn toàn đường lây trong giao tiếp hàng ngày, trong khi miễn dịch tạo ra ở nhóm này thường bền vững giúp bảo vệ cá nhân và tạo miễn dịch tập thể"
+    ],
+    "answer": 3,
+    "explanation": "Trang 155–156: Đường hô hấp rất dễ lây qua không khí/tiếp xúc gần, tính cảm thụ cao và miễn dịch thường bền vững → ưu tiên mắt xích 3 (chủ động gây miễn dịch đặc hiệu nhân tạo – TCMR)."
   }
 ];

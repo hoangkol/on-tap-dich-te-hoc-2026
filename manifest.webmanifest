@@ -1,0 +1,36 @@
+{
+  "id": "./",
+  "name": "Ôn tập Trắc nghiệm Dịch tễ học 2026",
+  "short_name": "Dịch tễ 2026",
+  "description": "Ứng dụng ôn tập trắc nghiệm Dịch tễ học 2026 (8 chuyên đề, 240 câu hỏi, thi thử và máy tính dịch tễ học hoạt động ngoại tuyến). Tác giả: Nguyễn Lê Hoàng.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f1f6fc",
+  "theme_color": "#1d4ed8",
+  "lang": "vi",
+  "dir": "ltr",
+  "categories": ["education", "medical"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

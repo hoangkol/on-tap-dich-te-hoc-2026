@@ -233,13 +233,35 @@ code, pre, .mono {
   white-space: nowrap;
 }
 
-.theme-toggle-btn {
+.theme-toggle-btn, .install-app-btn {
   display: inline-flex;
   align-items: center;
   gap: 5px;
   white-space: nowrap;
 }
+.install-app-btn.is-ready {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  border-color: var(--accent-border);
+}
 .theme-icon { font-size: 14px; line-height: 1; }
+
+.install-guide-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 12px 0;
+}
+.install-guide-item {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 11px 13px;
+  font-size: 13.5px;
+}
+.install-guide-item strong { color: var(--accent-text); }
+.install-guide-item ol { margin: 6px 0 0; padding-left: 18px; }
+.install-guide-item li { margin-bottom: 4px; }
 
 /* Main */
 .main-wrap {
@@ -1245,6 +1267,6 @@ code, pre, .mono {
 }
 
 @media (max-width: 400px) {
-  .theme-label { display: none; }
+  .theme-label, .install-label { display: none; }
   .nav-btn { font-size: 11.5px; padding: 6px 4px; }
 }

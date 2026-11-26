@@ -11,7 +11,7 @@ import {
 } from './lessons.js';
 import { QUESTIONS_PART_1 } from './questions-part1.js';
 import { QUESTIONS_PART_2 } from './questions-part2.js';
-import { renderCalculator } from './calculator.js?v=20261126c';
+import { renderCalculator } from './calculator.js?v=20261126d';
 
 const ALL_QUESTIONS = [...QUESTIONS_PART_1, ...QUESTIONS_PART_2];
 const QUESTION_MAP = new Map(ALL_QUESTIONS.map((q) => [q.id, q]));
@@ -991,7 +991,62 @@ function applyTheme(theme) {
   if (labelEl) labelEl.textContent = next === 'dark' ? 'Sáng' : 'Tối';
 }
 
+let deferredInstallPrompt = null;
+
+function isStandaloneMode() {
+  return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+}
+
+function setupPwa() {
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  }
+
+  const installBtn = document.getElementById('installAppBtn');
+  const installModal = document.getElementById('installModal');
+  if (!installBtn) return;
+
+  if (isStandaloneMode()) {
+    installBtn.classList.add('is-hidden');
+    return;
+  }
+
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredInstallPrompt = e;
+    installBtn.classList.add('is-ready');
+  });
+
+  window.addEventListener('appinstalled', () => {
+    deferredInstallPrompt = null;
+    installBtn.classList.add('is-hidden');
+    installModal?.classList.add('is-hidden');
+  });
+
+  installBtn.addEventListener('click', async () => {
+    if (deferredInstallPrompt) {
+      deferredInstallPrompt.prompt();
+      try {
+        await deferredInstallPrompt.userChoice;
+      } catch {
+        // Ignore
+      }
+      deferredInstallPrompt = null;
+      installBtn.classList.remove('is-ready');
+    } else {
+      installModal?.classList.remove('is-hidden');
+    }
+  });
+
+  document.getElementById('closeInstallModal')?.addEventListener('click', () => installModal?.classList.add('is-hidden'));
+  document.getElementById('okInstallModal')?.addEventListener('click', () => installModal?.classList.add('is-hidden'));
+  installModal?.addEventListener('click', (e) => {
+    if (e.target.id === 'installModal') installModal.classList.add('is-hidden');
+  });
+}
+
 function init() {
+  setupPwa();
   const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
   applyTheme(currentTheme);
 

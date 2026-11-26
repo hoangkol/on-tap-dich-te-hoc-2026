@@ -8,10 +8,10 @@ import {
   F_TABLE,
   DESIGN_COMPARE,
   BTN_GROUPS_SUMMARY
-} from './lessons.js';
-import { QUESTIONS_PART_1 } from './questions-part1.js';
-import { QUESTIONS_PART_2 } from './questions-part2.js';
-import { renderCalculator } from './calculator.js?v=20261126e';
+} from './lessons.js?v=20261126f';
+import { QUESTIONS_PART_1 } from './questions-part1.js?v=20261126f';
+import { QUESTIONS_PART_2 } from './questions-part2.js?v=20261126f';
+import { renderCalculator } from './calculator.js?v=20261126f';
 
 const ALL_QUESTIONS = [...QUESTIONS_PART_1, ...QUESTIONS_PART_2];
 const QUESTION_MAP = new Map(ALL_QUESTIONS.map((q) => [q.id, q]));

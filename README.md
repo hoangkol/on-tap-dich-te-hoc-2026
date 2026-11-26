@@ -15,3 +15,8 @@ Trang web ôn tập trắc nghiệm tương tác môn **Dịch tễ học**, bi�
   - Máy tính trực tiếp: Bảng $2\times 2$ ($RR, OR, 95\%CI, AR, AR\%, PAR, PAR\%, ARR, RRR, NNT$), Tính cỡ mẫu, Phân tầng Mantel–Haenszel kiểm tra nhiễu ($\text{\%}\Delta$), Ngưỡng miễn dịch tập thể ($R_0$) & Hệ số năm/mùa dịch.
 - **Câu sai & Đã lưu + Quản lý tiến độ:**
   - Lưu tự động trên `localStorage`, hỗ trợ xuất/nhập file `.json` và mã chuyển nhanh giữa các thiết bị.
+- **Giao diện xanh dương & đa thiết bị:**
+  - Hỗ trợ chuyển đổi chế độ **Sáng / Tối** (lưu tự động), tối ưu hiển thị và thao tác chạm cho **Máy tính**, **iPad** và **Điện thoại**.
+
+---
+Copyright © 2026 **Nguyễn Lê Hoàng** · `0911119512`

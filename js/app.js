@@ -11,12 +11,13 @@ import {
 } from './lessons.js';
 import { QUESTIONS_PART_1 } from './questions-part1.js';
 import { QUESTIONS_PART_2 } from './questions-part2.js';
-import { renderCalculator } from './calculator.js';
+import { renderCalculator } from './calculator.js?v=20261126c';
 
 const ALL_QUESTIONS = [...QUESTIONS_PART_1, ...QUESTIONS_PART_2];
 const QUESTION_MAP = new Map(ALL_QUESTIONS.map((q) => [q.id, q]));
 const LESSON_MAP = new Map(LESSONS.map((l) => [l.id, l]));
 const STORAGE_KEY = 'dich_te_hoc_2026_progress_v1';
+const THEME_KEY = 'dich_te_hoc_2026_theme';
 const LETTERS = ['A', 'B', 'C', 'D'];
 
 const DEFAULT_STATE = {
@@ -973,7 +974,32 @@ function showModalStatus(msg, isError = false) {
   el.classList.remove('is-hidden');
 }
 
+function applyTheme(theme) {
+  const next = theme === 'dark' ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', next);
+  try {
+    localStorage.setItem(THEME_KEY, next);
+  } catch {
+    // Ignore storage quota errors
+  }
+  const meta = document.getElementById('metaThemeColor');
+  if (meta) meta.setAttribute('content', next === 'dark' ? '#0b1324' : '#f1f6fc');
+
+  const iconEl = document.getElementById('themeIcon');
+  const labelEl = document.getElementById('themeLabel');
+  if (iconEl) iconEl.textContent = next === 'dark' ? '☀️' : '🌙';
+  if (labelEl) labelEl.textContent = next === 'dark' ? 'Sáng' : 'Tối';
+}
+
 function init() {
+  const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
+  applyTheme(currentTheme);
+
+  document.getElementById('themeToggleBtn')?.addEventListener('click', () => {
+    const active = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+    applyTheme(active === 'dark' ? 'light' : 'dark');
+  });
+
   // Nav buttons
   document.querySelectorAll('.nav-btn').forEach((btn) => {
     btn.addEventListener('click', () => switchTab(btn.dataset.tab));

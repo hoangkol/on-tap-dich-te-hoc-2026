@@ -262,7 +262,7 @@ export function renderCalculator(container) {
 
   container.querySelectorAll('[data-preset-2x2]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const p = btn.dataset.preset2x2;
+      const p = btn.getAttribute('data-preset-2x2');
       const presets = {
         chol: { a: 51, b: 371, c: 16, d: 438, pop: 0.33 },
         hpv: { a: 22, b: 8, c: 10, d: 50, pop: 0.2 },

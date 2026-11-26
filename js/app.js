@@ -8,17 +8,21 @@ import {
   F_TABLE,
   DESIGN_COMPARE,
   BTN_GROUPS_SUMMARY
-} from './lessons.js?v=20261126f';
-import { QUESTIONS_PART_1 } from './questions-part1.js?v=20261126f';
-import { QUESTIONS_PART_2 } from './questions-part2.js?v=20261126f';
-import { renderCalculator } from './calculator.js?v=20261126f';
+} from './lessons.js?v=20261126g';
+import { QUESTIONS_PART_1 } from './questions-part1.js?v=20261126g';
+import { QUESTIONS_PART_2 } from './questions-part2.js?v=20261126g';
+import { QUESTIONS_PART_3 } from './questions-part3.js?v=20261126g';
+import { QUESTIONS_PART_4 } from './questions-part4.js?v=20261126g';
+import { renderCalculator } from './calculator.js?v=20261126g';
 
-const ALL_QUESTIONS = [...QUESTIONS_PART_1, ...QUESTIONS_PART_2];
+const ALL_QUESTIONS = [...QUESTIONS_PART_1, ...QUESTIONS_PART_2, ...QUESTIONS_PART_3, ...QUESTIONS_PART_4];
 const QUESTION_MAP = new Map(ALL_QUESTIONS.map((q) => [q.id, q]));
 const LESSON_MAP = new Map(LESSONS.map((l) => [l.id, l]));
 const STORAGE_KEY = 'dich_te_hoc_2026_progress_v1';
 const THEME_KEY = 'dich_te_hoc_2026_theme';
 const LETTERS = ['A', 'B', 'C', 'D'];
+const LIST_PAGE_SIZE = 50;
+const DOT_BLOCK_SIZE = 50;
 
 const DEFAULT_STATE = {
   answers: {},      // { [qId]: { chosen: number, isCorrect: boolean } }
@@ -31,6 +35,7 @@ const DEFAULT_STATE = {
   viewMode: 'single',
   revealAllList: false,
   singleIndex: 0,
+  listPage: 0,
   exam: null        // active or finished exam state
 };
 
@@ -139,6 +144,7 @@ function renderSidebar() {
     btn.addEventListener('click', () => {
       state.selectedLesson = Number(btn.dataset.lessonId);
       state.singleIndex = 0;
+      state.listPage = 0;
       saveState();
       renderPractice();
     });
@@ -320,7 +326,49 @@ function attachPracticeHandlers(container, list) {
         renderPractice();
       });
     });
+    container.querySelectorAll('[data-jump-block]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.singleIndex = Number(btn.dataset.jumpBlock);
+        saveState();
+        renderPractice();
+      });
+    });
+  } else {
+    container.querySelectorAll('[data-list-page]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.listPage = Number(btn.dataset.listPage);
+        saveState();
+        renderPractice();
+        document.getElementById('practiceContainer')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+    container.querySelectorAll('[data-list-page-select]').forEach((sel) => {
+      sel.addEventListener('change', () => {
+        state.listPage = Number(sel.value);
+        saveState();
+        renderPractice();
+        document.getElementById('practiceContainer')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
   }
+}
+
+function renderListPaginationBar(totalPages, currentPage, startIdx, endIdx, totalItems, isBottom = false) {
+  const optionsHtml = Array.from({ length: totalPages }, (_, p) => {
+    const from = p * LIST_PAGE_SIZE + 1;
+    const to = Math.min((p + 1) * LIST_PAGE_SIZE, totalItems);
+    return `<option value="${p}" ${p === currentPage ? 'selected' : ''}>Trang ${p + 1}/${totalPages} (Câu ${from}–${to})</option>`;
+  }).join('');
+  return `
+    <div class="q-pagination ${isBottom ? 'is-bottom' : ''}">
+      <span class="q-page-info">Hiển thị câu ${startIdx + 1}–${endIdx} / ${totalItems}</span>
+      <div class="q-page-controls">
+        <button type="button" class="btn-secondary btn-sm" data-list-page="${Math.max(0, currentPage - 1)}" ${currentPage === 0 ? 'disabled' : ''}>← Trang trước</button>
+        <select class="select-input select-sm" data-list-page-select aria-label="Chọn trang">${optionsHtml}</select>
+        <button type="button" class="btn-primary btn-sm" data-list-page="${Math.min(totalPages - 1, currentPage + 1)}" ${currentPage >= totalPages - 1 ? 'disabled' : ''}>Trang sau →</button>
+      </div>
+    </div>
+  `;
 }
 
 function renderPractice() {
@@ -350,6 +398,7 @@ function renderPractice() {
       state.typeFilter = 'all';
       state.statusFilter = 'all';
       state.singleIndex = 0;
+      state.listPage = 0;
       saveState();
       renderPractice();
     });
@@ -360,7 +409,22 @@ function renderPractice() {
     if (state.singleIndex >= list.length) state.singleIndex = 0;
     const q = list[state.singleIndex];
     const hasAns = Boolean(state.answers[q.id]);
-    const dotsHtml = list.map((item, idx) => {
+
+    const currentBlock = Math.floor(state.singleIndex / DOT_BLOCK_SIZE);
+    const totalBlocks = Math.ceil(list.length / DOT_BLOCK_SIZE);
+    const blockStart = currentBlock * DOT_BLOCK_SIZE;
+    const blockEnd = Math.min(list.length, blockStart + DOT_BLOCK_SIZE);
+
+    const blocksHtml = totalBlocks > 1
+      ? `<div class="q-dot-blocks">${Array.from({ length: totalBlocks }, (_, b) => {
+          const from = b * DOT_BLOCK_SIZE + 1;
+          const to = Math.min(list.length, (b + 1) * DOT_BLOCK_SIZE);
+          return `<button type="button" class="q-block-btn ${b === currentBlock ? 'is-active' : ''}" data-jump-block="${b * DOT_BLOCK_SIZE}">${from}–${to}</button>`;
+        }).join('')}</div>`
+      : '';
+
+    const dotsHtml = list.slice(blockStart, blockEnd).map((item, offset) => {
+      const idx = blockStart + offset;
       const a = state.answers[item.id];
       const cls = [
         'q-dot',
@@ -370,6 +434,10 @@ function renderPractice() {
       ].filter(Boolean).join(' ');
       return `<button type="button" class="${cls}" data-jump-idx="${idx}">${idx + 1}</button>`;
     }).join('');
+
+    const navStripHtml = totalBlocks > 1
+      ? `<div class="q-dot-panel">${blocksHtml}<div class="q-dot-strip">${dotsHtml}</div></div>`
+      : `<div class="q-dot-strip">${dotsHtml}</div>`;
 
     container.innerHTML = `
       ${renderQuestionCard(q, `Câu ${state.singleIndex + 1}/${list.length} · Bài ${q.lesson}`)}
@@ -381,12 +449,20 @@ function renderPractice() {
         </div>
         <span class="kbd-hint">Phím tắt: 1–4 chọn đáp án · N/P chuyển câu · S lưu câu</span>
       </div>
-      <div class="q-dot-strip">${dotsHtml}</div>
+      ${navStripHtml}
     `;
   } else {
-    container.innerHTML = list
-      .map((q, idx) => renderQuestionCard(q, `Câu ${idx + 1}/${list.length} · Bài ${q.lesson}`, { reveal: state.revealAllList }))
+    const totalPages = Math.max(1, Math.ceil(list.length / LIST_PAGE_SIZE));
+    state.listPage = Math.min(Math.max(0, Number(state.listPage) || 0), totalPages - 1);
+    const startIdx = state.listPage * LIST_PAGE_SIZE;
+    const endIdx = Math.min(list.length, startIdx + LIST_PAGE_SIZE);
+    const pageItems = list.slice(startIdx, endIdx);
+    const topPager = totalPages > 1 ? renderListPaginationBar(totalPages, state.listPage, startIdx, endIdx, list.length, false) : '';
+    const bottomPager = totalPages > 1 ? renderListPaginationBar(totalPages, state.listPage, startIdx, endIdx, list.length, true) : '';
+    const cardsHtml = pageItems
+      .map((q, offset) => renderQuestionCard(q, `Câu ${startIdx + offset + 1}/${list.length} · Bài ${q.lesson}`, { reveal: state.revealAllList }))
       .join('');
+    container.innerHTML = `${topPager}${cardsHtml}${bottomPager}`;
   }
 
   attachPracticeHandlers(container, list);
@@ -518,6 +594,8 @@ function renderExam() {
                 <option value="30" selected>30 câu (25 phút)</option>
                 <option value="50">50 câu (45 phút)</option>
                 <option value="80">80 câu (70 phút)</option>
+                <option value="100">100 câu (85 phút)</option>
+                <option value="120">120 câu (100 phút)</option>
               </select>
             </label>
             <button type="button" class="btn-primary" id="startCustomExamBtn">Bắt đầu thi tùy chỉnh</button>
@@ -548,7 +626,7 @@ function renderExam() {
       const chosenLessons = [...container.querySelectorAll('.custom-lesson-chk:checked')].map((c) => Number(c.value));
       if (!chosenLessons.length) return alert('Hãy chọn ít nhất 1 bài học!');
       const count = Number(container.querySelector('#customExamCount').value);
-      const mins = { 15: 15, 30: 25, 50: 45, 80: 70 }[count] || 30;
+      const mins = { 15: 15, 30: 25, 50: 45, 80: 70, 100: 85, 120: 100 }[count] || 30;
       const pool = ALL_QUESTIONS.filter((q) => chosenLessons.includes(q.lesson));
       const picked = shuffleArray(pool).slice(0, Math.min(count, pool.length));
       startExam(picked.map((q) => q.id), mins, `Đề tùy chỉnh (${picked.length} câu)`);
@@ -1064,6 +1142,7 @@ function init() {
   document.getElementById('selectAllLessonsBtn').addEventListener('click', () => {
     state.selectedLesson = 0;
     state.singleIndex = 0;
+    state.listPage = 0;
     saveState();
     renderPractice();
   });
@@ -1071,6 +1150,7 @@ function init() {
   document.getElementById('mobileLessonSelect').addEventListener('change', (e) => {
     state.selectedLesson = Number(e.target.value);
     state.singleIndex = 0;
+    state.listPage = 0;
     saveState();
     renderPractice();
   });
@@ -1079,6 +1159,7 @@ function init() {
     btn.addEventListener('click', () => {
       state.sourceFilter = btn.dataset.filterSource;
       state.singleIndex = 0;
+      state.listPage = 0;
       saveState();
       renderPractice();
     });
@@ -1087,6 +1168,7 @@ function init() {
   document.getElementById('filterType').addEventListener('change', (e) => {
     state.typeFilter = e.target.value;
     state.singleIndex = 0;
+    state.listPage = 0;
     saveState();
     renderPractice();
   });
@@ -1094,6 +1176,7 @@ function init() {
   document.getElementById('filterStatus').addEventListener('change', (e) => {
     state.statusFilter = e.target.value;
     state.singleIndex = 0;
+    state.listPage = 0;
     saveState();
     renderPractice();
   });
